@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .panel {
+    position:absolute; inset:0; width:58%; height:100%;
+    background:#F5F4F2;
+    clip-path: polygon(0 0, 100% 0, 76% 100%, 0 100%);
+    padding:96px 64px 64px 64px;
+    z-index:1;
+  }
+  .title { font-family:'Anton',sans-serif; font-size:66px; line-height:1.05; color:#191A1A; }
+  .title .accent { color:#E11B22; }
+  .dash { width:90px; height:8px; background:#E11B22; border-radius:4px; margin:22px 0 30px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:27px; line-height:1.5; color:#3C3C3B; max-width:420px; }
+  .list { margin-top:56px; display:flex; flex-direction:column; gap:26px; max-width:420px; }
+  .item { display:flex; align-items:center; gap:18px; }
+  .marker {
+    width:38px; height:38px; min-width:38px;
+    background:linear-gradient(135deg, #E11B22 0%, #7D1715 100%);
+    transform:rotate(45deg); border-radius:4px;
+  }
+  .item-text .label { font-family:'Poppins',sans-serif; font-weight:700; font-size:20px; letter-spacing:0.04em; color:#191A1A; text-transform:uppercase; }
+  .item-text .sub { font-family:'Poppins',sans-serif; font-weight:400; font-size:16px; color:#717578; margin-top:2px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide03.png" alt="">
+    <div class="panel">
+      <div class="title">UM SISTEMA,<br><span class="accent">NÃO SÓ UMA PLACA.</span></div>
+      <div class="dash"></div>
+      <div class="body-text">Uma parede de drywall é um sistema completo: estrutura de aço por dentro, isolamento no meio, e a placa como fechamento por fora.</div>
+      <div class="list">
+        <div class="item">
+          <div class="marker"></div>
+          <div class="item-text"><div class="label">Aço</div><div class="sub">estrutura, o esqueleto</div></div>
+        </div>
+        <div class="item">
+          <div class="marker"></div>
+          <div class="item-text"><div class="label">Lã</div><div class="sub">isolamento, o recheio</div></div>
+        </div>
+        <div class="item">
+          <div class="marker"></div>
+          <div class="item-text"><div class="label">Placa</div><div class="sub">vedação, o fechamento</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

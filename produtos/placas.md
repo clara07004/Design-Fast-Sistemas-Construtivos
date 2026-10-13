@@ -48,7 +48,26 @@ Chapa de gesso de **alta densidade** (gesso + água + aditivos entre duas lâmin
 
 ### Placas especiais acústicas/decorativas (Placo)
 - **Rigitone** — placa perfurada para absorção acústica. Ex.: Rigitone Quadrado 12/25 (1,20 × 2,00 m); Rigitone Redondo 8/15/20 (1,20 × 1,96 m).
-- **Gyptone** — placa perfurada decorativa. Ex.: Gyptone Big Quatro (1,20 × 2,40 m).
+- **Gyptone** — placa perfurada decorativa. Ex.: Gyptone Big Quatro 41 (1,20 × 1,80 m — ver dados abaixo).
+
+#### Gyptone Big Quattro 41 — dados técnicos (adicionado 2026-09-03, dimensão corrigida em 2026-09-06)
+> Fonte: ficha técnica Placo "Gyptone Big Quattro 41", versão 03, revisada jul/2023.
+
+> ⚠️ **Identificação visual (crítico pra curadoria de imagem):** a perfuração é **QUADRADA** (12×12 mm),
+> organizada em blocos/quadrantes na placa — **não é perfuração redonda**. Um erro de curadoria em
+> 2026-09-03 usou fotos reais do Drive com furo redondo (na verdade `Rigitone Redondo`, produto
+> diferente) pra ilustrar esta placa; corrigido depois que o usuário apontou. Antes de usar qualquer
+> foto "Gyptone Big Quatro/Quattro", conferir visualmente que o furo é quadrado, não redondo. As duas
+> fotos oficiais do fabricante (aplicação real em auditório + peça isolada) estão na própria ficha
+> técnica e são a referência mais segura de aparência real do produto.
+
+- **Forro acústico contínuo (monolítico)** fabricado em chapa de gesso com perfurações quadradas 12×12 mm (área perfurada 16%), revestido em papel cartão branco. Espessura 12,5 mm; **1.200×1.800 mm** (tolerância +0/-4 mm largura, +0/-5 mm comprimento) — não confundir com a dimensão de 1,20×2,40 m usada em outras placas Placo. Peso 7,0–9,0 kg/m²; borda rebaixada.
+- **Desempenho acústico:** NRC 0,70 e αw 0,70 (com lã de 50 mm) — valores da placa isolada, variam conforme plenum/lã do sistema montado (ver curva de absorção por frequência na ficha).
+- **Reação ao fogo:** Classe IIA, d0 (IT N.10/2011, Corpo de Bombeiros SP); produto não inflamável nem explosivo (ISO 1182); não é considerado tóxico. Classificação ABNT NBR 16831:2020: Tipo P.
+- **✅ Tecnologia ACTIV'Air (citável):** tecnologia patenteada que melhora a qualidade do ar do ambiente através da **decomposição de compostos orgânicos voláteis (COVs)**, como formaldeído, em compostos inertes não prejudiciais. **Pode reduzir em até 70% a concentração de formaldeído no cômodo.** Isso é redução de COV/formaldeído (ar mais saudável), **não é eliminação de odor de banheiro/umidade** — não confundir os dois benefícios em conteúdo.
+- **⚠️ Restrição de aplicação (crítica pra conteúdo):** recomendado para **forros internos de áreas secas**. **As placas Gyptone são inadequadas para uso em áreas sujeitas a condições continuamente úmidas acima de 70% UR** — isso exclui banheiros e áreas molhadas/úmidas contínuas. Não usar em conteúdo publicitário fotos ou claims de aplicação em banheiro/área úmida para esta linha.
+- Núcleo de gesso 100% reciclável. Validade indeterminada; armazenar em local seco sobre superfície plana, máximo 3 paletes empilhados sem pontaletes.
+- Fabricante: Placo do Brasil (Mogi das Cruzes/SP e Feira de Santana/BA).
 
 ---
 
@@ -61,7 +80,6 @@ Painel prensado e impermeabilizado de **cimento + celulose/fibras + fio sintéti
 
 **Fabricantes de cimentícia (cada um define seu sistema de acabamento):**
 - **Brasilit** — placa e acabamento (Massa Cimentícia Única 4/5/15 kg, Selamax, Cordão delimitador, Adesivo Selamax)
-- **Knauf Aquapanel** — placa e acabamento
 - **Glasroc / Glasroc X** — placa e acabamento
 - **Decorlit** — única cimentícia brasileira com impermeabilização em massa e superficial (tecnologia CRFS — celulose reforçada com fibras sintéticas)
 - **Infibra** — placa

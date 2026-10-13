@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to bottom, rgba(10,10,10,0.90) 0%, rgba(10,10,10,0.45) 40%, rgba(10,10,10,0.02) 62%);
+  }
+  .badge {
+    position:absolute; top:78px; left:64px; z-index:1;
+    display:inline-block; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.4);
+    border-radius:9999px; padding:10px 22px;
+    font-family:'Poppins',sans-serif; font-weight:700; font-size:15px; letter-spacing:0.1em; color:#FFFFFF; text-transform:uppercase;
+  }
+  .stat { position:absolute; top:190px; left:60px; z-index:1; font-family:'Anton',sans-serif; font-size:150px; line-height:0.95; color:#FFFFFF; }
+  .stat .accent { color:#E11B22; }
+  .stat-label { position:absolute; top:360px; left:68px; z-index:1; font-family:'Poppins',sans-serif; font-weight:700; font-size:20px; letter-spacing:0.06em; color:#E11B22; text-transform:uppercase; }
+  .content { position:absolute; left:64px; right:64px; top:440px; z-index:1; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:29px; line-height:1.5; color:rgba(255,255,255,0.92); max-width:820px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide07.png" alt="">
+    <div class="overlay"></div>
+    <div class="badge">ENSAIO IPT</div>
+    <div class="stat">&gt;120 <span class="accent">KGF</span></div>
+    <div class="stat-label">Por ponto de fixação, com reforço</div>
+    <div class="content">
+      <div class="body-text">Dá pra pendurar TV ou armário numa parede de drywall? Dá, sim, com o reforço e a fixação corretos, comprovados em ensaio de laboratório.</div>
+    </div>
+  </div>
+</body>
+</html>

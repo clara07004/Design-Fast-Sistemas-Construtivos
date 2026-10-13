@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#F5F4F2; }
+
+  .bg {
+    position:absolute; inset:0; width:1080px; height:1350px;
+    background-color:#F5F4F2;
+    background-image: radial-gradient(#00000012 1.6px, transparent 1.6px);
+    background-size: 28px 28px;
+    background-position: -8px -8px;
+  }
+
+  .red-edge {
+    position:absolute; top:0; left:0; width:1080px; height:1350px;
+    clip-path: polygon(0% 0%, 45% 0%, 37% 100%, 0% 100%);
+    background:#D21217;
+    z-index:2;
+  }
+  .photo {
+    position:absolute; top:0; left:0; width:1080px; height:1350px;
+    clip-path: polygon(0% 0%, 43.5% 0%, 35.5% 100%, 0% 100%);
+    z-index:3;
+  }
+  .photo img {
+    position:absolute; inset:0; width:1080px; height:1350px; object-fit:cover;
+    object-position: 68% 30%;
+  }
+
+  .logo-chip {
+    position:absolute; top:56px; left:56px; z-index:5;
+    background:rgba(8,8,8,0.55); border-radius:14px; padding:14px 18px;
+  }
+  .logo-chip img { height:60px; object-fit:contain; display:block; }
+
+  .content {
+    position:absolute; right:64px; top:580px; width:520px; z-index:5;
+  }
+  .punch {
+    font-family:'Anton'; font-weight:700; font-size:66px; line-height:1.16;
+    color:#191A1A; text-transform:uppercase; letter-spacing:0.014em;
+  }
+  .punch .hl { color:#D21217; }
+  .dash { width:96px; height:10px; background:#D21217; margin:26px 0 24px 0; border-radius:2px; }
+  .subhead {
+    font-family:'Poppins'; font-weight:500; font-size:29px; line-height:1.4;
+    color:#3C3C3B;
+  }
+
+  .swipe {
+    position:absolute; right:64px; bottom:70px; z-index:5;
+    display:flex; align-items:center; gap:12px; flex-direction:row-reverse;
+    border:2px solid #191A1A; border-radius:9999px;
+    padding:12px 18px 12px 26px;
+  }
+  .swipe .circle {
+    width:34px; height:34px; border-radius:50%; background:#D21217;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .swipe .circle span { color:#fff; font-size:16px; }
+  .swipe .label { font-family:'Poppins'; font-weight:700; font-size:20px; color:#191A1A; letter-spacing:0.02em; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="red-edge"></div>
+  <div class="photo"><img src="./img-slide01.jpg"></div>
+
+  <div class="logo-chip"><img src="../../../../../marca/logos/logo-branco.png"></div>
+
+  <div class="content">
+    <div class="punch">QUANTOS <span class="hl">PAVIMENTOS</span> DÁ PRA CONSTRUIR EM STEEL FRAME?</div>
+    <div class="dash"></div>
+    <div class="subhead">Tem mais variável nessa conta do que parece.</div>
+  </div>
+
+  <div class="swipe">
+    <div class="circle"><span>&#9654;</span></div>
+    <div class="label">ARRASTA</div>
+  </div>
+</body>
+</html>

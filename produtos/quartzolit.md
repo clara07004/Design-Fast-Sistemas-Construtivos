@@ -31,6 +31,7 @@
 - **Tecplus Top** · **Tecplus Lastic 7000** · **Antimofo Quartzolit**
 - **Reboco Impermeável** · **Parede Premium**
 - Rendimento (referência): GL 3,6 L ≈ 30 m²/demão · BD 18 L ≈ 150 m²/demão
+- **Restrição confirmada:** Super Manta Líquida **não deve ser usada em banheiro/box**. Aplicação em conteúdo deve ficar restrita a laje descoberta, terraço, floreira e jardineira (ver `biblioteca-tecnica/weber-quartzolit.md`).
 
 ## Sistema de instalação de piso vinílico
 1. **Primer** — preparo/aderência da base

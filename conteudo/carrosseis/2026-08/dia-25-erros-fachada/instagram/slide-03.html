@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+</style>
+</head>
+<body>
+<div style="position:relative;width:1080px;height:1350px;overflow:hidden;background:#F5F4F2;">
+
+  <!-- zona da imagem (diagrama) à esquerda, contida por inteiro, sem cortar -->
+  <div style="position:absolute;top:0;left:0;width:560px;height:1350px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#F5F4F2;">
+    <img src="./img-slide03.png" style="width:100%;height:100%;object-fit:contain;padding:32px;">
+  </div>
+
+  <!-- cunha vermelha decorativa na costura -->
+  <div style="position:absolute;left:528px;top:0;width:64px;height:1350px;background:#D21217;clip-path:polygon(100% 0, 100% 100%, 0 100%);z-index:2;"></div>
+
+  <!-- painel vermelho à direita -->
+  <div style="position:absolute;right:0;top:0;width:520px;height:1350px;background:#D21217;z-index:1;"></div>
+
+  <!-- conteúdo do painel -->
+  <div style="position:absolute;right:0;top:50%;transform:translateY(-50%);width:520px;padding:0 56px;z-index:3;">
+    <div style="font-family:'Anton';font-size:52px;line-height:1.2;letter-spacing:0.015em;color:#FFFFFF;text-transform:uppercase;">
+      O sistema<br>completo
+    </div>
+    <div style="width:64px;height:6px;background:#FFFFFF;margin-top:20px;border-radius:3px;"></div>
+    <div style="font-family:'Poppins';font-weight:400;font-size:25px;line-height:1.5;color:#FFFFFF;margin-top:24px;">
+      O sistema de fachada tem cinco camadas, e cada uma cumpre uma função que as outras não substituem. A placa <b>Glasroc X</b> repele água e não pega fogo. A <b>membrana hidrófuga</b> barra a umidade antes que ela chegue na placa. A <b>malha de fibra de vidro</b> segura a dilatação térmica sob o <b>basecoat</b>, evitando que ela vire trinca no acabamento. E o <b>tratamento de junta</b> fecha o sistema, ponto por ponto.
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

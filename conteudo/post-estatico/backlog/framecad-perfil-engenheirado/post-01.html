@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; background:#191A1A; overflow:hidden; }
+
+  .photo {
+    position:absolute; inset:0; width:100%; height:100%;
+    object-fit:cover; object-position:50% 55%;
+  }
+  .scrim {
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(8,8,8,0.96) 0%, rgba(8,8,8,0.72) 36%, rgba(8,8,8,0.10) 64%, rgba(8,8,8,0.35) 100%);
+  }
+
+  .logo { position:absolute; top:64px; left:64px; height:48px; object-fit:contain; }
+
+  .content {
+    position:absolute; left:64px; right:64px; bottom:186px;
+    display:flex; flex-direction:column; align-items:flex-start;
+  }
+
+  .headline {
+    font-family:'Anton'; font-size:76px; line-height:1.14;
+    color:#fff; text-transform:uppercase; letter-spacing:0.01em;
+  }
+  .headline .red { color:#E11B22; }
+
+  .dash { width:96px; height:10px; background:#E11B22; margin-top:24px; border-radius:4px; }
+
+  .sub {
+    margin-top:28px;
+    font-family:'Poppins'; font-weight:400; font-size:30px; line-height:1.45;
+    color:#EAEAEA; max-width:920px;
+  }
+
+  .cta {
+    margin-top:36px;
+    display:inline-flex; align-items:center;
+    background:#D21217; color:#fff;
+    font-family:'Poppins'; font-weight:700; font-size:24px;
+    padding:16px 32px; border-radius:9999px;
+  }
+
+  .specbar {
+    position:absolute; left:0; right:0; bottom:0; height:126px;
+    background:#191A1A;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:0 56px;
+    border-top:2px solid #E11B22;
+  }
+  .specbar .item {
+    font-family:'Poppins'; font-weight:700; font-size:24px; color:#fff;
+    letter-spacing:0.02em; white-space:nowrap;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="./img-post.jpg">
+    <div class="scrim"></div>
+    <img class="logo" src="../../../../marca/logos/logo-branco.png">
+    <div class="content">
+      <div class="headline">Seu projeto já <span class="red">calculado</span> antes de chegar na obra</div>
+      <div class="dash"></div>
+      <div class="sub">Perfil engenheirado Framecad: cada peça sai fabricada sob medida, com conectores certificados por norma internacional.</div>
+      <div class="cta">Fale com um especialista</div>
+    </div>
+    <div class="specbar">
+      <div class="item">Aço G350</div>
+      <div class="item">Galvanização Z275</div>
+      <div class="item">ISO 9001</div>
+    </div>
+  </div>
+</body>
+</html>

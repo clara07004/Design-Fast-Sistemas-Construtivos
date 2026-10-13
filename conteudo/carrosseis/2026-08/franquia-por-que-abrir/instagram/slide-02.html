@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; top:0; left:0; width:100%; height:760px; object-fit:cover; object-position: 30% 55%; }
+  .fade-top {
+    position:absolute; top:0; left:0; right:0; height:760px; z-index:1;
+    background:linear-gradient(to bottom, rgba(10,10,10,0.15) 0%, rgba(10,10,10,0.75) 100%);
+  }
+  .number-box {
+    position:absolute; top:64px; left:64px; z-index:2;
+    background:#D21217; color:#FFFFFF; font-family:'Anton',sans-serif; font-size:110px; line-height:1;
+    padding:16px 28px; border-radius:16px;
+  }
+  .bottom { position:absolute; left:64px; right:64px; bottom:90px; z-index:2; }
+  .title { font-family:'Anton',sans-serif; font-size:50px; line-height:1.18; letter-spacing:0.015em; color:#FFFFFF; }
+  .dash { width:80px; height:7px; background:#D21217; border-radius:4px; margin:22px 0 22px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:27px; line-height:1.5; color:rgba(255,255,255,0.9); max-width:900px; }
+  .body-text b { color:#FFFFFF; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide02.jpg" alt="">
+    <div class="fade-top"></div>
+    <div class="number-box">1%</div>
+    <div class="bottom">
+      <div class="title">A MAIOR OPORTUNIDADE DOS PRÓXIMOS 10 ANOS</div>
+      <div class="dash"></div>
+      <div class="body-text">O franchising brasileiro cresceu 10,1% no primeiro trimestre de 2026, terceiro trimestre seguido de crescimento em dois dígitos. A Fast Sistemas Construtivos está na linha de frente dessa mudança: <b>mais de 25 anos de mercado e 45 lojas</b> espalhadas pelo Brasil.</div>
+    </div>
+  </div>
+</body>
+</html>

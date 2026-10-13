@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.44) 42%, rgba(10,10,10,0.04) 64%);
+  }
+  .content { position:absolute; left:64px; right:64px; bottom:96px; z-index:1; }
+  .title { font-family:'Anton',sans-serif; font-size:80px; line-height:1.03; color:#FFFFFF; }
+  .title .accent { color:#E11B22; }
+  .dash { width:110px; height:8px; background:#E11B22; border-radius:4px; margin:22px 0 26px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:28px; line-height:1.5; color:rgba(255,255,255,0.92); max-width:840px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide02.jpg" alt="">
+    <div class="overlay"></div>
+    <div class="content">
+      <div class="title">COMO FUNCIONA<br><span class="accent">O SISTEMA.</span></div>
+      <div class="dash"></div>
+      <div class="body-text">Steel Frame troca a alvenaria tradicional por uma estrutura de perfis de aço galvanizado. No lugar de tijolo e argamassa, a obra é montada com peças industrializadas, precisas e leves.</div>
+    </div>
+  </div>
+</body>
+</html>

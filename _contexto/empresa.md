@@ -4,6 +4,7 @@
 **CNPJ:** 40.436.034/0001-48
 **Site:** fastsistemasconstrutivos.com.br · Loja: loja.fastsistemasconstrutivos.com.br
 **Instagram:** @fastsistemasconstrutivos
+**WhatsApp de atendimento:** (21) 99288-2282 — usar como CTA direto em legendas de conteúdo (confirmado pelo usuário em 2026-07-22)
 **Origem:** Nasceu no Rio de Janeiro e hoje atende praticamente todo o Brasil.
 **Assinaturas de marca:** "Inovação Construtiva. Confiança Garantida." · "O Maior Ecossistema de Construção a Seco do Brasil."
 
@@ -28,14 +29,17 @@ A Fast não vende só material de construção a seco — entrega **método, pad
 **Frentes:** VAREJO · ATACADO · INDÚSTRIA · ENGENHARIA · FRANQUIAS
 
 - **Fast Sistemas Construtivos (Varejo):** maior rede de lojas do Brasil com foco em steel frame e drywall — ~20 lojas próprias + ~28 franqueadas *(estimativa registrada em 2026-07 — esta é a fonte única deste número no repositório; confirmar valor atual antes de citar em conteúdo publicado)*. E-commerce próprio (loja.fastsistemasconstrutivos.com.br).
-- **Fast Franchising:** a **primeira franquia de drywall do Brasil, registrada na ABF** — maior rede de franquias certificada pela ABF do setor. Dois modelos (ver abaixo).
+- **Fast Franchising:** a **primeira franquia de drywall do Brasil, registrada na ABF** — maior rede de franquias certificada pela ABF do setor. Modelo de **franquia de loja/varejo** (ver abaixo).
 - **Fast Homes:** casas modulares em steel frame, foco em inovação e conforto.
 - **Fast Obras:** soluções completas para as maiores obras do setor (engenharia).
 - **Indústria + logística estruturada (LOG EXPRESS):** integração direta indústria → logística → ponto de venda.
 
-**Modelos de franquia (Fast Franchising):**
-1. **Franquia de varejo estruturada** — venda de produtos para o sistema de construção leve, com padronização técnica validada, gestão profissional da cadeia de suprimentos, mix de produtos, integração com indústria/logística e expansão territorial organizada. Para construtores e engenheiros que querem estruturar uma operação sólida de vendas.
-2. **Franquia de formação, gestão e geração de negócios** — transforma construtores e profissionais em **especialistas certificados em Light Steel Framing e Drywall**: academia técnica, Método 360° (técnica, gestão, precificação e operação), playbooks comerciais, leads qualificados, selo de certificação e gestão da qualidade na obra, catálogo com +50 projetos de casas.
+**Modelo de franquia (Fast Franchising):**
+**Franquia de varejo estruturada** — venda de produtos para o sistema de construção leve, com padronização técnica validada, gestão profissional da cadeia de suprimentos, mix de produtos, integração com indústria/logística e expansão territorial organizada. Para construtores e engenheiros que querem estruturar uma operação sólida de vendas (abrir uma loja Fast).
+
+> ⚠️ **Correção (2026-07-17):** o que este arquivo chamava de "2º modelo de franquia" (formação, gestão e certificação de profissionais — academia técnica, Método 360°, selo de certificação) **não é da Fast Franchising — é da Steel Conecta, uma empresa diferente**. Não confundir os dois negócios: Fast Franchising = franquia de loja/varejo da Fast Sistemas Construtivos; Steel Conecta = formação/certificação de profissionais, marca própria. Conteúdo do perfil @fastsistemasconstrutivos nunca aborda o modelo da Steel Conecta (ver `_contexto/preferencias.md` e `conteudo/calendarios/restante-julho-2026/_aprovado.md`).
+
+> 🎯 **Oferta comercial vigente — válida apenas para 2026 (2026-09-10):** isenção de royalties e de fundo de propaganda nos 12 primeiros meses de operação pro novo franqueado. Usar como gancho/argumento em conteúdo de captação de franquia enquanto a oferta estiver ativa. **Não usar em conteúdo publicado a partir de 2027** sem confirmar antes se a condição foi renovada.
 
 ---
 
@@ -49,12 +53,12 @@ Detalhamento técnico completo em [`produtos/`](../produtos/README.md).
 | **Drywall** | Guias e montantes 48/70/90, cantoneiras, perfil forro F530, tabicas, gesso, parafusos, massas (Placomix), fitas de papel/teladas/cantoneira |
 | **Steel Frame** | Montantes M90/M140, guias, perfil cartola, perfil engenheirado (Framecad), galpões, treliças, casas pré-fabricadas, fachadas industrializadas; fechamentos externos (Glasroc X, placa cimentícia, Aquapanel), lãs (vidro/rocha/PET) |
 | **Forros** | Removível/modular, gesso, PVC, minerais e acústicos (Ecophon, Forrovid) — conforto acústico e design |
-| **Pisos Vinílicos** | Linha **Biancogres** — 7 linhas (Vita, Nobile, Nuova, Massima Pró, Massima Home, Città Home, Città Pró), residencial e comercial |
+| **Pisos Vinílicos** | Linha **Ruffino**, residencial e comercial (linhas e specs pendentes de catálogo — ver `produtos/pisos-vinilicos.md`) |
 | **Quartzolit** | Argamassas (Cimentcola), rejuntes, impermeabilizantes (mantas líquidas) |
 | **Telhas** | Trapezoidal galvalume, shingle, sanduíche; manta asfáltica e acessórios |
 | **Outros** | Passagem elétrica, tirantes/arames, pinos/fincapinos, chumbadores, buchas, ferramentas, portas prontas (G-Door) |
 
-**Marcas/fornecedores parceiros presentes no mix:** Placo (Saint-Gobain), Knauf (Aquapanel), Brasilit, Decorlit, Infibra, Profort, Ecophon, Biancogres, Quartzolit, DuPont (Tyvek), Isover, LP (OSB Home Plus), Framecad.
+**Marcas/fornecedores parceiros presentes no mix:** Placo (Saint-Gobain), Knauf (Aquapanel), Brasilit, Decorlit, Infibra, Profort, Ecophon, Ruffino, Quartzolit, DuPont (Tyvek), Isover, LP (OSB Home Plus), Framecad.
 
 ---
 
@@ -105,7 +109,7 @@ A Fast ocupa o espaço de **autoridade confiável** no setor: une amplitude de p
 | "Construção a seco / drywall é frágil, não aguenta." | Explicar que a **integridade é da estrutura de aço** (norma NBR); o fechamento é vedação. Steel frame é sistema industrializado, preciso e durável, com desempenho térmico e acústico. |
 | "Parede de drywall não segura peso / TV." | Existe reforço metálico e bucha/fixação específica; especificar a solução correta (reforço 40/60cm, buchas S6, kit masterboard). |
 | "Sai mais caro que alvenaria." | Comparar custo **total** da obra: velocidade, menos desperdício, menos mão de obra, previsibilidade de prazo e preço. Não competir só no preço da placa. |
-| "Não tem mão de obra qualificada." | A Fast forma e certifica (Fast Franchising / academia técnica) e dá suporte técnico. |
+| "Não tem mão de obra qualificada." | A Fast dá suporte técnico de especificação e conteúdo educativo pra ajudar o cliente a avaliar e contratar o instalador certo. *(Correção 2026-09-06: a formação/certificação de instaladores — academia técnica, Método 360° — é da **Steel Conecta**, empresa diferente; nunca atribuir isso à Fast. Ver `_contexto/preferencias.md`.)* |
 | "Área molhada/externa não pode." | Existem placas específicas: RU (umidade), cimentícia, Glasroc X e Aquapanel para fachada/externo, com dados de desempenho reais. |
 | "Não conheço o sistema, tenho medo de errar." | Conteúdo educativo + suporte técnico + normas. A qualificação do lead é parte do conteúdo. |
 
@@ -121,9 +125,9 @@ A Fast ocupa o espaço de **autoridade confiável** no setor: une amplitude de p
 ## Frequência e dias de postagem
 
 - **Plataforma principal:** Instagram
-- **Frequência:** 2x por dia
+- **Frequência:** 1 post por dia + 2 posts de franquia por semana (terça e quinta, adicionais ao post do dia) — *alterado em 2026-08-31, antes era 2x/dia*
 - **Dias:** terça a domingo (segunda-feira sem post)
-- **Volume:** ~12 posts/semana
+- **Volume:** ~8 posts/semana (6 regulares + 2 de franquia)
 
 ---
 

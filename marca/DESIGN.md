@@ -25,6 +25,8 @@ colors:
   body: "#3C3C3B"              # Cinza escuro — corpo de texto
   accent: "#FFCE00"            # Amarelo — acento pontual
   muted: "#717578"             # Cinza médio — textos secundários, legendas
+  success: "#1E7A3D"           # Verde — ÚNICA cor de benefício/vantagem (fixado 2026-07-22, nunca vermelho)
+  on-success: "#FFFFFF"        # Texto branco sobre o verde de benefício
 
   # Paleta de suporte / secundária (Manual de Marca 2025)
   white: "#FFFFFF"
@@ -155,6 +157,19 @@ components:
 # - Cor fora da paleta oficial (uso incorreto no Manual)
 # - Alterar os HEX das cores principais
 # - Amarelo como cor de corpo de texto (baixo contraste)
+# - Vermelho para destacar benefício/vantagem — usar SEMPRE #success (verde #1E7A3D). Vermelho é
+#   reservado para herói/urgência/CTA/alerta.
+# - Vermelho de texto direto sem checar contraste antes: só sobre off-white/branco, ou dentro do
+#   próprio box vermelho com texto branco. Nunca vermelho sobre foto, textura escura ou outro
+#   vermelho — nesses casos usar #191A1A ou branco e mover o vermelho pro box/ícone.
+#
+# ESPAÇAMENTO DE TEXTO (regra obrigatória, fixada 2026-07-22):
+# - line-height mínimo 1.15 em títulos Anton (mesmo condensados/caixa-alta) — nunca comprimir
+#   pra "caber" texto; reduzir font-size ou o texto em vez de apertar a linha.
+# - letter-spacing leve positivo (~0.01–0.02em) em títulos Anton grandes, o suficiente pra
+#   acentos (áàâãéêíóôõú) não tocarem a letra vizinha.
+# - Nunca usar word-spacing negativo. Checar visualmente antes de renderizar o PNG final que
+#   nenhuma letra/acento/palavra fica sobreposta ou colada.
 
 # =============================================================================
 # ESTILO DE IMAGEM — Referência visual da marca
@@ -209,7 +224,7 @@ image_style:
       lighting: "Luz natural ampla, sombras suaves"
       color_grade: "Fiel, levemente quente; valoriza acabamento e textura do piso"
       framing: "Arquitetural, linhas retas, profundidade de ambiente"
-      brand_subjects: "Piso Biancogres instalado, forro acústico, parede de drywall acabada, fachada em steel frame"
+      brand_subjects: "Piso Ruffino instalado, forro acústico, parede de drywall acabada, fachada em steel frame"
 
     detalhe_material:
       description: "Macro do material e da estrutura — perfil galvanizado, corte de parede em camadas, textura de placa/piso"
@@ -252,9 +267,9 @@ image_style:
 
     text_highlight_box:
       description: "Retângulo sólido atrás de palavras-chave"
-      color: "Vermelho #D21217 (sobre fundo claro) ou Amarelo #FFCE00 (destaque pontual)"
-      text_color: "Branco sobre vermelho; preto sobre amarelo"
-      usage: "Destacar nome do produto (Placa Performa, Glasroc X), spec (<5% absorção), prova"
+      color: "Vermelho #D21217 (nome de produto, spec, prova, herói/urgência) · Verde #1E7A3D (benefício/vantagem — NUNCA vermelho) · Amarelo #FFCE00 (destaque pontual)"
+      text_color: "Branco sobre vermelho; branco sobre verde; preto sobre amarelo"
+      usage: "Vermelho: destacar nome do produto (Placa Performa, Glasroc X), spec (<5% absorção), prova. Verde: destacar ganho/diferencial/vantagem. Checar contraste do vermelho de texto com o fundo antes de aplicar (ver 'Regras de uso das cores')."
       style: "Padding pequeno (4-8px), sem border-radius exagerado"
 
     hand_drawn_loop:
@@ -274,9 +289,9 @@ image_style:
 
     icon_circle:
       description: "Círculo sólido com ícone de linha branco dentro"
-      fill: "Vermelho Fast #D21217"
+      fill: "Vermelho Fast #D21217 (infográfico SEM vs COM, categoria/spec) · Verde #1E7A3D (lista de vantagens/benefícios — nunca vermelho)"
       icon: "Branco, estilo outline/line"
-      usage: "Infográficos SEM vs COM, listas de vantagens"
+      usage: "Infográficos SEM vs COM (vermelho no lado 'sem'/problema); listas de vantagens (verde)"
       icon_subjects: "Perfil de aço, parede, gota (umidade), chama (fogo/RF), folha (sustentável), régua/piso, ferramenta"
 
     accent_blob:
@@ -298,7 +313,7 @@ image_style:
       description: "Barra horizontal na base com specs técnicas"
       style: "Fundo #191A1A, texto branco, labels pequenos"
       usage: "Slides de produto específico"
-      brand_specs: "Ex.: 'Glasroc X | absorção <5% | incombustível | 11 kg/m²' · 'Massima Pró | capa 0,55mm | classe até 42 | 10 anos'"
+      brand_specs: "Ex.: 'Glasroc X | absorção <5% | incombustível | 11 kg/m²' · 'Ruffino Bravo | 3mm | classe até 42 | 10+10 anos'"
 
   layout_templates:
 
@@ -375,16 +390,16 @@ image_style:
     cover_headline: "Anton ou Poppins Bold, muito grande (60-80px equiv), BICOLOR preto+vermelho sobre off-white (branco só dentro de box/painel)"
     slide_headline: "Anton 700, grande (40-56px equiv), #191A1A sobre claro"
     body_text: "Poppins 400, médio (20-24px equiv)"
-    highlight_text: "Mesma fonte/peso do entorno — só o fundo muda (box vermelho/amarelo)"
+    highlight_text: "Mesma fonte/peso do entorno — só o fundo muda (box vermelho/verde/amarelo). Verde para benefício/vantagem, nunca vermelho. line-height mínimo 1.15 e letter-spacing leve positivo em títulos Anton — acentos e letras não podem se sobrepor."
     cta_text: "Poppins 700, pequeno (14-16px equiv)"
 
   brand_adaptation:
     accent_color: "vermelho Fast #D21217"
     cta_slide: "fundo vermelho #D21217 + logo/branco"
     split_panel: "painel vermelho #D21217"
-    highlight_box: "box vermelho #D21217 (texto branco) ou amarelo #FFCE00 (texto preto)"
-    icon_circles: "círculos vermelhos #D21217 com ícone branco"
-    product_photos: "produtos Fast reais (drywall, steel frame, piso Biancogres, forro, Glasroc X)"
+    highlight_box: "box vermelho #D21217 (texto branco, produto/spec/prova/herói) · box verde #1E7A3D (texto branco, benefício/vantagem — nunca vermelho) · box amarelo #FFCE00 (texto preto, pontual)"
+    icon_circles: "círculos vermelhos #D21217 (problema/spec) ou verdes #1E7A3D (vantagem) com ícone branco"
+    product_photos: "produtos Fast reais (drywall, steel frame, piso Ruffino, forro, Glasroc X)"
     lifestyle_context: "obra brasileira real, ambiente residencial/comercial acabado a seco"
     spec_bar_values: "specs reais dos produtos (ver produtos/normas-desempenho.md)"
     infographic_contrast: "alvenaria vs. construção a seco; sem sistema de fachada vs. sistema completo"

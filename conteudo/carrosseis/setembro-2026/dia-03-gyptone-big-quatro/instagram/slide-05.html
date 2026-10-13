@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; background:#191A1A; overflow:hidden; }
+  .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: 62% 40%; }
+  .scrim { position:absolute; inset:0; background:linear-gradient(to top, rgba(15,14,13,0.95) 0%, rgba(15,14,13,0.75) 32%, rgba(15,14,13,0) 65%); }
+
+  .content { position:absolute; left:64px; right:64px; bottom:96px; }
+  .headline { font-family:'Anton', sans-serif; font-weight:400; font-size:66px; line-height:1.16; letter-spacing:0.01em; text-transform:uppercase; color:#FFFFFF; margin-bottom:32px; }
+
+  .list { display:flex; flex-direction:column; gap:18px; }
+  .item { display:flex; align-items:center; gap:20px; }
+  .dot { flex:0 0 auto; width:14px; height:14px; border-radius:50%; background:#D21217; }
+  .item-text { font-family:'Poppins',sans-serif; font-weight:600; font-size:30px; color:#FFFFFF; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="./img-slide01.jpg" alt="">
+    <div class="scrim"></div>
+    <div class="content">
+      <div class="headline">Onde faz<br>diferença</div>
+      <div class="list">
+        <div class="item"><div class="dot"></div><div class="item-text">Escritório</div></div>
+        <div class="item"><div class="dot"></div><div class="item-text">Sala de reunião</div></div>
+        <div class="item"><div class="dot"></div><div class="item-text">Recepção</div></div>
+        <div class="item"><div class="dot"></div><div class="item-text">Restaurante de hotel</div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

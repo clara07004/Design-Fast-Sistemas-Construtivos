@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; background:#191A1A; font-family:'Poppins',sans-serif; position:relative; }
+
+  .photo { position:absolute; top:0; left:0; width:1080px; height:720px; overflow:hidden; }
+  .photo img { width:100%; height:100%; object-fit:cover; object-position:50% 55%; }
+
+  .panel { position:absolute; top:660px; left:0; width:1080px; height:690px;
+    background:linear-gradient(135deg, #D21217 0%, #A91918 100%);
+    clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%); }
+
+  .logo { position:absolute; top:58px; left:64px; z-index:3; }
+  .logo img { height:52px; object-fit:contain; }
+
+  .badge { position:absolute; top:56px; right:64px; z-index:3; background:#FFCE00; color:#191A1A;
+    font-family:'Poppins'; font-weight:700; font-size:20px; letter-spacing:0.04em; padding:12px 22px; border-radius:9999px; }
+
+  .content { position:absolute; left:64px; right:64px; top:840px; z-index:2; }
+
+  .headline { font-family:'Anton'; font-size:52px; line-height:1.2; letter-spacing:0.01em; color:#FFFFFF; text-transform:uppercase; }
+
+  .rule { width:96px; height:8px; background:#FFCE00; margin: 26px 0 26px 0; }
+
+  .body { font-family:'Poppins'; font-weight:400; font-size:28px; line-height:1.5; color:#F5F4F2; max-width:920px; }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-slide02.jpg" alt=""></div>
+  <div class="panel"></div>
+
+  <div class="logo"><img src="../../../../../marca/logos/logo-branco.png" alt="Fast Sistemas Construtivos"></div>
+  <div class="badge">ABF</div>
+
+  <div class="content">
+    <div class="headline">A Fast Franchising é a primeira franquia de drywall do Brasil registrada na ABF.</div>
+    <div class="rule"></div>
+    <div class="body">E a maior rede de franquias certificada pela ABF do setor.</div>
+  </div>
+</body>
+</html>

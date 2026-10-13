@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .panel {
+    position:absolute; inset:0; width:56%; height:100%;
+    background:#F5F4F2;
+    clip-path: polygon(0 0, 100% 0, 76% 100%, 0 100%);
+    padding:96px 64px 64px 64px;
+    z-index:1;
+  }
+  .title { font-family:'Anton',sans-serif; font-size:80px; line-height:1.08; color:#191A1A; }
+  .title .accent { color:#E11B22; }
+  .dash { width:90px; height:8px; background:#E11B22; border-radius:4px; margin:22px 0 28px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:24px; line-height:1.5; color:#3C3C3B; max-width:400px; }
+  .list { margin-top:44px; display:flex; flex-direction:column; gap:20px; max-width:400px; }
+  .item { display:flex; align-items:center; gap:16px; }
+  .marker {
+    width:34px; height:34px; min-width:34px;
+    background:linear-gradient(135deg, #E11B22 0%, #7D1715 100%);
+    transform:rotate(45deg); border-radius:4px;
+  }
+  .item-text .label { font-family:'Poppins',sans-serif; font-weight:700; font-size:24px; letter-spacing:0.03em; color:#191A1A; text-transform:uppercase; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide03.jpg" alt="">
+    <div class="panel">
+      <div class="title">CAMADA POR<br><span class="accent">CAMADA.</span></div>
+      <div class="dash"></div>
+      <div class="body-text">O aço é a estrutura, a lã é o isolamento, a placa é o fechamento e a massa com fita é o acabamento. Cada camada tem uma função específica.</div>
+      <div class="list">
+        <div class="item"><div class="marker"></div><div class="item-text"><div class="label">Aço: estrutura</div></div></div>
+        <div class="item"><div class="marker"></div><div class="item-text"><div class="label">Lã: isolamento</div></div></div>
+        <div class="item"><div class="marker"></div><div class="item-text"><div class="label">Placa: fechamento</div></div></div>
+        <div class="item"><div class="marker"></div><div class="item-text"><div class="label">Massa+fita: acabamento</div></div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

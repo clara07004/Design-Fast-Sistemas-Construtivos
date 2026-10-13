@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; top:0; left:0; width:100%; height:1010px; object-fit:cover; object-position: 50% 22%; }
+  .photo-fade {
+    position:absolute; top:0; left:0; right:0; height:1010px; z-index:1;
+    background:linear-gradient(to bottom, rgba(10,10,10,0) 78%, rgba(25,26,26,0.55) 100%);
+  }
+
+  .bottom { position:absolute; left:64px; right:64px; bottom:80px; z-index:2; }
+  .title { font-family:'Anton',sans-serif; font-size:54px; line-height:1.2; letter-spacing:0.015em; color:#FFFFFF; }
+  .title .accent { color:#FF5A5F; }
+  .dash { width:80px; height:7px; background:#D21217; border-radius:4px; margin:22px 0 22px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:28px; line-height:1.5; color:rgba(255,255,255,0.82); max-width:900px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide03.png" alt="">
+    <div class="photo-fade"></div>
+
+    <div class="bottom">
+      <div class="title">TEM UMA CAMADA QUE <span class="accent">NINGUÉM VÊ</span></div>
+      <div class="dash"></div>
+      <div class="body-text">Por dentro da parede, entre a estrutura e o fechamento, essa camada é quem faz o trabalho de isolar.</div>
+    </div>
+  </div>
+</body>
+</html>

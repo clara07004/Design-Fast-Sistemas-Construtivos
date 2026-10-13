@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: 38% 42%; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(10,10,10,0.94) 0%, rgba(10,10,10,0.62) 40%, rgba(10,10,10,0.12) 66%);
+  }
+  .dash { position:absolute; left:64px; bottom:340px; width:100px; height:8px; background:#E11B22; border-radius:4px; z-index:1; }
+  .content { position:absolute; left:64px; right:64px; bottom:100px; z-index:1; }
+  .statement { font-family:'Poppins',sans-serif; font-weight:600; font-size:44px; line-height:1.4; color:#FFFFFF; }
+  .statement .accent { color:#E11B22; font-weight:700; }
+  .product-card {
+    position:absolute; top:64px; right:64px; z-index:2;
+    display:flex; align-items:center; gap:14px;
+    background:#F5F4F2; border-radius:16px; padding:12px 20px 12px 12px;
+    box-shadow: 0 16px 32px rgba(0,0,0,0.30);
+  }
+  .product-thumb {
+    width:56px; height:56px; border-radius:10px; object-fit:cover;
+    border:1px solid rgba(0,0,0,0.08);
+  }
+  .product-label { font-family:'Poppins',sans-serif; }
+  .product-label .eyebrow { font-size:13px; font-weight:600; letter-spacing:0.06em; color:#717578; text-transform:uppercase; }
+  .product-label .name { font-size:20px; font-weight:700; color:#191A1A; line-height:1.15; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide05.jpg" alt="">
+    <div class="overlay"></div>
+    <div class="dash"></div>
+    <div class="product-card">
+      <img class="product-thumb" src="./img-slide05-produto.webp" alt="Placa Performa RU">
+      <div class="product-label">
+        <div class="eyebrow">Placa usada aqui</div>
+        <div class="name">Performa RU</div>
+      </div>
+    </div>
+    <div class="content">
+      <div class="statement">Você já ouviu alguém dizer que <span class="accent">drywall não pode em banheiro?</span> Conta aqui embaixo.</div>
+    </div>
+  </div>
+</body>
+</html>

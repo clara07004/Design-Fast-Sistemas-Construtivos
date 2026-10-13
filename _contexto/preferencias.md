@@ -22,7 +22,7 @@ A Fast fala como **especialista confiável em construção a seco** — profissi
 - "Estrutura de aço" (é o esqueleto), "vedação", "fechamento", "isolamento"
 - "Especificar", "solução", "sistema" (não só "produto")
 - "Inovação construtiva", "confiança garantida"
-- Nomes reais: Placa Performa, Glasroc X, Aquapanel, Biancogres, Quartzolit, Steel Frame, Drywall
+- Nomes reais: Placa Performa, Glasroc X, Aquapanel, Ruffino, Quartzolit, Steel Frame, Drywall
 
 ## Palavras e expressões a evitar
 - "Barato" / "mais barato" — desqualifica o produto; usar "custo controlado", "economia de obra", "melhor custo total"
@@ -47,6 +47,8 @@ A Fast fala como **especialista confiável em construção a seco** — profissi
 
 Sempre decidir pelo conteúdo, nunca por hábito nem por nome de arquivo; justificar em uma linha. (Regra também no `CLAUDE.md`.)
 
+**Legenda — CTA direto e humano (regra obrigatória, 2026-07-22):** no texto da legenda (não no slide de CTA), evitar fechar com frase genérica isolada tipo "fale com um especialista" sem direcionamento. Encerrar com uma chamada objetiva que direciona pro atendimento, sempre com o **WhatsApp (21) 99288-2282** em destaque (ex.: "chama a gente agora no WhatsApp (21) 99288-2282"). Tom da legenda deve soar natural e direto, evitando frases excessivamente explicativas/repetitivas ou com cara de texto gerado por IA — cortar o que for redundante, manter só a informação técnica que importa.
+
 ---
 
 ## Substituição obrigatória de termos (setor de construção a seco)
@@ -63,7 +65,7 @@ Sempre decidir pelo conteúdo, nunca por hábito nem por nome de arquivo; justif
 
 > "90% das patologias em obra de steel frame estão na fachada. Por isso a Fast trabalha o sistema completo: placa Glasroc X (absorção de água abaixo de 5%, incombustível), membrana, malha, basecoat e tratamento de junta. Fachada não é lugar de improviso."
 
-> "Piso vinílico Massima Pró: capa de uso de 0,55 mm, classe de uso até 42 e 10 anos de garantia. Aguenta tráfego comercial intenso com cara de madeira."
+> "Piso vinílico Ruffino Bravo: espessura de 3 mm, classe de uso até industrial geral (42) e garantia de 10 anos residencial e 10 anos comercial. Aguenta tráfego intenso com cara de madeira ou pedra."
 
 ## Copy fora de estilo
 > "Os melhores produtos com a máxima qualidade e o melhor preço do mercado!" — genérico, sem dado, e apela a preço.
@@ -81,6 +83,24 @@ Sempre decidir pelo conteúdo, nunca por hábito nem por nome de arquivo; justif
 - Afirmações de superioridade exigem contexto e fonte.
 - Ao tratar de norma ABNT ou financiamento, incluir disclaimer educativo quando aplicável: "As informações têm caráter informativo e não substituem a consulta a um engenheiro ou arquiteto qualificado para o seu projeto."
 - Número de lojas/franquias muda — confirmar antes de citar valor exato.
+
+---
+
+## Escopo do perfil @fastsistemasconstrutivos (regra permanente, 2026-07-17, reforçada 2026-07-21)
+
+O perfil aborda o que diz respeito às **lojas Fast (varejo) e à venda em atacado**: rede de lojas, franquia de loja, atacado, atendimento, mix de produto disponível na loja. **Em post institucional, nunca citar as outras empresas do ecossistema** (Fast Obras, Fast Homes, Indústria/logística LOG EXPRESS) — cada uma tem conta própria, mesmo a Fast sendo um ecossistema maior (ver `_contexto/empresa.md`). O foco é sempre **a loja de varejo da Fast Sistemas Construtivos**. **E-commerce está pausado por enquanto** (a pedido do usuário, 2026-07-17) — não abordar até segunda ordem.
+
+**Franquia:** citar só o modelo de **franquia de loja/varejo** da Fast Franchising (expansão territorial, fornecimento, marca/suporte). O modelo de formação/certificação de profissionais (academia técnica, Método 360°) é da **Steel Conecta, uma empresa diferente** — nunca citar neste perfil.
+
+---
+
+## Regras de produção de conteúdo (2026-07-21)
+
+- **Fotos reais do Drive/acervo local:** ao sugerir ou usar imagens reais (Drive "Fotos de Obra" ou pastas locais do usuário), escolher **de acordo com o contexto específico do post** — nunca a primeira disponível, sempre a que melhor representa o tema daquele slide/post específico (ver curadoria em `.claude/memory/feedback_curadoria_fotos.md`).
+- **Sem travessão (—) nem hífen usado como travessão (-) nos textos de copy.** Usar vírgula, ponto ou frases mais curtas no lugar. Vale para headline, corpo de texto e legenda, qualquer texto que vá publicado. Hífen só é aceitável em código de norma (NBR 16970-2) ou nome de arquivo/skill, nunca como pausa de frase.
+- **Sem comentário estilo "por que isso funciona" ao entregar copy.** Explicar o racional de um gancho ou CTA em uma linha direta e específica do assunto, sem jargão de copywriter ("dispara curiosidade", "gera comentário", "sem prometer demais").
+- **Margem de segurança no texto da capa (regra obrigatória, 2026-07-21):** o texto da capa (título/subtítulo) precisa ficar dentro de uma margem segura, sem encostar nas bordas inferior/superior do canvas 1080×1350 — o feed do Instagram pode cortar/comprimir a visualização e um texto perto demais da borda fica cortado. Manter recuo mínimo de segurança nas capas (não colar o último bloco de texto rente à borda inferior); revisar visualmente cada capa renderizada antes de aprovar, com atenção especial a essa margem.
+- **Linguagem sem ambiguidade, pra leitura rápida (regra obrigatória, 2026-09-11):** posts de Instagram são lidos com pressa, no scroll — a frase precisa ser entendida numa passada só, sem exigir releitura. Evitar repetir a mesma palavra com sentidos diferentes na mesma frase (ex.: "mais empresas usando, e usando mais" — confunde adoção com intensidade) e evitar paralelismo ambíguo em geral. Quando a ideia tem duas dimensões distintas, nomear cada uma explicitamente em vez de depender da construção da frase pra diferenciá-las. Vale para headline, corpo de slide e legenda.
 
 ---
 

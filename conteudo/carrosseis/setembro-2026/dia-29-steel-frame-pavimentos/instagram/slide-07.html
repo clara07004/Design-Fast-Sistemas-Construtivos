@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#0a1a33; }
+
+  .photo { position:absolute; top:0; left:0; width:1080px; height:1350px; }
+  .photo img { width:1080px; height:1350px; object-fit:cover; object-position:50% 20%; }
+
+  .panel {
+    position:absolute; inset:0; width:1080px; height:1350px;
+    clip-path: polygon(0% 66%, 100% 60%, 100% 100%, 0% 100%);
+    background:#F5F4F2;
+    background-image: radial-gradient(#00000010 1.4px, transparent 1.4px);
+    background-size: 24px 24px;
+    z-index:3;
+  }
+  .panel-edge {
+    position:absolute; inset:0; width:1080px; height:1350px;
+    clip-path: polygon(0% 64.5%, 100% 58.5%, 100% 61%, 0% 67%);
+    background:#D21217;
+    z-index:4;
+  }
+
+  .content {
+    position:absolute; left:64px; right:64px; bottom:96px; z-index:5;
+  }
+  .setup {
+    font-family:'Poppins'; font-weight:600; font-size:28px; line-height:1.35; color:#3C3C3B;
+  }
+  .punch {
+    font-family:'Anton'; font-weight:700; font-size:54px; line-height:1.18; color:#191A1A;
+    text-transform:uppercase; letter-spacing:0.012em; margin-top:14px;
+  }
+  .punch .hl { color:#D21217; }
+  .footnote {
+    font-family:'Poppins'; font-weight:400; font-size:24px; line-height:1.5; color:#3C3C3B;
+    margin-top:20px; max-width:820px;
+  }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-slide07.jpg"></div>
+  <div class="panel-edge"></div>
+  <div class="panel"></div>
+  <div class="content">
+    <div class="setup">No fim, a resposta não é um número solto.</div>
+    <div class="punch">NÃO EXISTE <span class="hl">TETO FIXO</span> DO SISTEMA.</div>
+    <div class="footnote">O que decide até onde vai é o projeto estrutural calculado para aquela obra específica, não uma tabela genérica de catálogo.</div>
+  </div>
+</body>
+</html>

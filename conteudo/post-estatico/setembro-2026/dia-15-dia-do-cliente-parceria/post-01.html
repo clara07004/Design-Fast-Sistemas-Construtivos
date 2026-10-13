@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body {
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    background-color: #F5F4F2;
+    background-image: radial-gradient(rgba(25,26,26,0.06) 1.6px, transparent 1.6px);
+    background-size: 26px 26px;
+    overflow: hidden;
+  }
+  .blueprint-corner {
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 260px;
+    height: 260px;
+    border: 1.5px solid rgba(210,18,23,0.18);
+    border-radius: 50%;
+  }
+  .header {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .logo {
+    height: 50px;
+    object-fit: contain;
+  }
+  .overline {
+    margin-top: 24px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #D21217;
+  }
+
+  .frame-wrap {
+    position: absolute;
+    top: 232px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 580px;
+    height: 580px;
+  }
+  .frame-loop {
+    position: absolute;
+    inset: -22px;
+  }
+  .frame-photo {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 24px 48px rgba(25,26,26,0.22);
+  }
+  .frame-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 55%;
+  }
+  .chevron {
+    position: absolute;
+    top: -18px;
+    right: 18px;
+    width: 56px;
+    height: 56px;
+    background: #D21217;
+    transform: rotate(45deg);
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(210,18,23,0.35);
+  }
+
+  .headline {
+    position: absolute;
+    top: 862px;
+    left: 90px;
+    right: 90px;
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    color: #191A1A;
+  }
+  .headline .accent { color: #D21217; }
+
+  .bar {
+    position: absolute;
+    top: 1012px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 96px;
+    height: 8px;
+    background: #D21217;
+  }
+
+  .profiles {
+    position: absolute;
+    top: 1064px;
+    left: 90px;
+    right: 90px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 190px;
+  }
+  .profile .dot {
+    width: 64px;
+    height: 64px;
+    background: #D21217;
+    transform: rotate(45deg);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .profile .dot span {
+    transform: rotate(-45deg);
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+  }
+  .profile .label {
+    margin-top: 16px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 19px;
+    color: #3C3C3B;
+    text-align: center;
+  }
+
+  .cta {
+    position: absolute;
+    top: 1228px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-flex;
+    align-items: center;
+    border: 2px solid #D21217;
+    border-radius: 9999px;
+    padding: 16px 32px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #D21217;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="blueprint-corner"></div>
+    <div class="header">
+      <img class="logo" src="../../../../marca/logos/logo-cor.png">
+      <div class="overline">15 de setembro &middot; Dia do Cliente</div>
+    </div>
+
+    <div class="frame-wrap">
+      <svg class="frame-loop" viewBox="0 0 624 624" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="312" cy="312" r="300" fill="none" stroke="#D21217" stroke-width="4"
+          stroke-dasharray="18 14 40 10 26 16" stroke-linecap="round" transform="rotate(-8 312 312)"/>
+      </svg>
+      <div class="frame-photo">
+        <img src="./img-post-loja.png">
+      </div>
+      <div class="chevron"></div>
+    </div>
+
+    <div class="headline">TUDO QUE A FAST CONSTRÓI COMEÇA COM <span class="accent">QUEM CONFIA NA GENTE</span></div>
+    <div class="bar"></div>
+
+    <div class="profiles">
+      <div class="profile">
+        <div class="dot"><span>E</span></div>
+        <div class="label">Especificador</div>
+      </div>
+      <div class="profile">
+        <div class="dot"><span>C</span></div>
+        <div class="label">Construtor</div>
+      </div>
+      <div class="profile">
+        <div class="dot"><span>L</span></div>
+        <div class="label">Lojista</div>
+      </div>
+      <div class="profile">
+        <div class="dot"><span>D</span></div>
+        <div class="label">Dono de obra</div>
+      </div>
+    </div>
+
+    <div class="cta">Fale com um especialista</div>
+  </div>
+</body>
+</html>

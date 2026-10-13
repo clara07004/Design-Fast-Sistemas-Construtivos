@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; background:#191A1A; overflow:hidden; }
+  .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: 50% 35%; }
+  .scrim { position:absolute; left:0; bottom:0; width:1080px; height:920px; background:linear-gradient(to top, rgba(15,14,13,0.97) 0%, rgba(15,14,13,0.85) 36%, rgba(15,14,13,0.15) 78%, rgba(15,14,13,0) 100%); }
+
+  .label { position:absolute; top:56px; left:64px; background:#D21217; color:#FFFFFF; font-family:'Poppins',sans-serif; font-weight:700; font-size:22px; letter-spacing:0.06em; padding:10px 24px; border-radius:6px; z-index:2; }
+
+  .content { position:absolute; left:64px; right:64px; bottom:96px; z-index:2; }
+  .headline { font-family:'Anton', sans-serif; font-weight:400; font-size:56px; line-height:1.2; letter-spacing:0.01em; text-transform:uppercase; color:#FFFFFF; margin-bottom:32px; }
+
+  .stats { display:flex; gap:24px; margin-bottom:28px; }
+  .stat { flex:1; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18); border-radius:12px; padding:20px 22px; }
+  .stat-num { font-family:'Anton', sans-serif; font-size:44px; color:#FFCE00; line-height:1; }
+  .stat-label { font-family:'Poppins',sans-serif; font-weight:600; font-size:18px; color:#EAEAEA; margin-top:8px; line-height:1.3; }
+
+  .body { font-family:'Poppins',sans-serif; font-weight:400; font-size:26px; line-height:1.5; color:#EAEAEA; max-width:920px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="./img-slide03.jpg" alt="">
+    <div class="scrim"></div>
+    <div class="label">PROVA TÉCNICA</div>
+    <div class="content">
+      <div class="headline">Design que passa em ensaio</div>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">NRC 0,70</div>
+          <div class="stat-label">absorção acústica (plenum 58mm, lã 50mm)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">Classe IIA</div>
+          <div class="stat-label">reação ao fogo, d0 (Corpo de Bombeiros SP)</div>
+        </div>
+      </div>
+      <div class="body">Não é só a perfuração que aparece bonita: o desempenho acústico e a reação ao fogo são medidos e documentados em ensaio, não estimados.</div>
+    </div>
+  </div>
+</body>
+</html>

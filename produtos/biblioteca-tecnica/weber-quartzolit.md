@@ -54,7 +54,7 @@
 |---|---|---|
 | **Impermeabilizante Antiumidade Quartzolit** | ⚠️ REFERÊNCIA | Só FISPQ (segurança) no ZIP aberto — sem boletim técnico. **Conferir** aderência/rendimento/consumo na ficha oficial |
 | **Impermeabilizante Camada Grossa Quartzolit** | ⚠️ REFERÊNCIA | Idem — só FISPQ. **Conferir** specs |
-| Super Manta Líquida · Manta Líquida Ultra 12 · Tecplus Top · Tecplus Lastic 7000 · Reboco Impermeável · Parede Premium | ⚠️ REFERÊNCIA | Listados em `quartzolit.md` (Catálogo Fast). Rendimento de referência do catálogo: GL 3,6 L → 30 m²/demão; BD 18 L → 150 m²/demão. Não confundir com os produtos "proteção de concreto" acima |
+| Super Manta Líquida · Manta Líquida Ultra 12 · Tecplus Top · Tecplus Lastic 7000 · Reboco Impermeável · Parede Premium | ⚠️ REFERÊNCIA | Listados em `quartzolit.md` (Catálogo Fast). Rendimento de referência do catálogo: GL 3,6 L → 30 m²/demão; BD 18 L → 150 m²/demão. Não confundir com os produtos "proteção de concreto" acima. **Restrição confirmada (2026-09-11): Super Manta Líquida não pode ser usada em banheiro/box** — em conteúdo, restringir aplicação a laje descoberta, terraço, floreira e jardineira |
 
 ---
 

@@ -15,9 +15,9 @@ description: >
 - **Script de publicação:** `.claude/skills/publicar-social-unity/publicar-instagram.py`
 - **Script de descoberta de ID:** `.claude/skills/publicar-social-unity/descobrir-ig-user-id.py`
 - **Credenciais (obrigatórias):**
-  - `credentials/meta_access_token.txt` — token de acesso Meta (long-lived)
-  - `credentials/meta_ig_user_id.txt` — Instagram Business/Creator User ID
-  - `credentials/imgbb_api_key.txt` — chave da API imgbb para hospedar imagens
+  - `credentials-FAST/meta_access_token.txt` — token de acesso Meta (long-lived)
+  - `credentials-FAST/meta_ig_user_id.txt` — Instagram Business/Creator User ID
+  - `credentials-FAST/imgbb_api_key.txt` — chave da API imgbb para hospedar imagens
 
 ---
 
@@ -25,7 +25,7 @@ description: >
 
 ### 1. Token Meta (access token)
 
-O arquivo `credentials/meta_access_token.txt` já deve estar preenchido com o token.
+O arquivo `credentials-FAST/meta_access_token.txt` já deve estar preenchido com o token.
 
 Para verificar se está válido:
 ```powershell
@@ -50,7 +50,7 @@ GET https://graph.facebook.com/v22.0/oauth/access_token
   &fb_exchange_token={token_curto}
 ```
 
-Salve o resultado em `credentials/meta_access_token.txt`.
+Salve o resultado em `credentials-FAST/meta_access_token.txt`.
 
 **Atenção:** o token expira em 60 dias. Renove antes do vencimento.
 
@@ -61,7 +61,7 @@ Execute o script de descoberta:
 python ".claude/skills/publicar-social-unity/descobrir-ig-user-id.py"
 ```
 
-Se a conta Instagram estiver vinculada a uma Página do Facebook, o script descobre e salva automaticamente em `credentials/meta_ig_user_id.txt`.
+Se a conta Instagram estiver vinculada a uma Página do Facebook, o script descobre e salva automaticamente em `credentials-FAST/meta_ig_user_id.txt`.
 
 Se não funcionar:
 1. Acesse [business.facebook.com](https://business.facebook.com)
@@ -74,16 +74,16 @@ O imgbb hospeda as imagens publicamente para que o Instagram possa buscá-las du
 
 1. Acesse [imgbb.com](https://imgbb.com) → faça login → API
 2. Gere uma chave gratuita
-3. Salve em `credentials/imgbb_api_key.txt`
+3. Salve em `credentials-FAST/imgbb_api_key.txt`
 
 **Plano gratuito:** suficiente para uso normal. Imagens ficam hospedadas por 6 meses (deletáveis depois da publicação).
 
 ### Checklist de configuração
 
 ```
-credentials/meta_access_token.txt   → token Meta preenchido e válido
-credentials/meta_ig_user_id.txt     → ID do usuário Instagram preenchido
-credentials/imgbb_api_key.txt       → chave imgbb preenchida
+credentials-FAST/meta_access_token.txt   → token Meta preenchido e válido
+credentials-FAST/meta_ig_user_id.txt     → ID do usuário Instagram preenchido
+credentials-FAST/imgbb_api_key.txt       → chave imgbb preenchida
 pip install requests                → biblioteca instalada
 ```
 
@@ -221,7 +221,7 @@ Próximos passos:
 
 | Erro | Causa | Solução |
 |---|---|---|
-| `credencial não encontrada` | Arquivo ausente em credentials/ | Criar o arquivo com o valor correto |
+| `credencial não encontrada` | Arquivo ausente em credentials-FAST/ | Criar o arquivo com o valor correto |
 | `Error validating access token` | Token expirado (>60 dias) | Gerar novo token no Graph API Explorer |
 | `Instagram account not found` | IG não vinculado à Página | Vincular em business.facebook.com |
 | `Media posted before cooldown` | Postou muito rápido | Aguardar alguns minutos e tentar de novo |
@@ -257,7 +257,7 @@ Próximos passos:
   publicar-instagram.py         ← script principal de publicação
   descobrir-ig-user-id.py       ← helper: descobre e salva o IG User ID
 
-credentials/  (não committar — .gitignore)
+credentials-FAST/  (não committar — .gitignore)
   meta_access_token.txt         ← token Meta long-lived (renovar a cada 60 dias)
   meta_ig_user_id.txt           ← Instagram Business/Creator User ID
   imgbb_api_key.txt             ← chave imgbb para hospedar imagens

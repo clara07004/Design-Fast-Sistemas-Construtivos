@@ -26,7 +26,7 @@ def main():
     }
     size = sizes.get(aspect_ratio, "1024x1024")
 
-    # API key: variável de ambiente ou arquivo credentials/
+    # API key: variável de ambiente ou arquivo credentials-FAST/
     api_key = os.environ.get("OPENAI_API_KEY")
     if not api_key:
         key_file = Path(__file__).parent.parent.parent.parent / "credentials-FAST" / "openai_key.txt"
@@ -35,7 +35,7 @@ def main():
 
     if not api_key:
         print("ERRO: OPENAI_API_KEY não encontrada.")
-        print("Adicione em credentials/openai_key.txt ou defina a variável de ambiente.")
+        print("Adicione em credentials-FAST/openai_key.txt ou defina a variável de ambiente.")
         sys.exit(2)
 
     try:

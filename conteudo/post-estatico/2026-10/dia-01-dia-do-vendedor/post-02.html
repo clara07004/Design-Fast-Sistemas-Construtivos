@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 30%; }
+  .shade { position:absolute; inset:0; background:linear-gradient(to top,
+    rgba(14,14,14,0.95) 0%, rgba(14,14,14,0.86) 32%, rgba(14,14,14,0.30) 55%, rgba(14,14,14,0.10) 78%, rgba(14,14,14,0.40) 100%); }
+
+  .layout { position:absolute; inset:0; padding:56px 64px 64px 64px; display:flex; flex-direction:column; }
+  .top { flex:none; display:flex; align-items:center; justify-content:space-between; height:56px; }
+  .top img { height:56px; }
+  .tag { background:#FFCE00; color:#191A1A; font-weight:700; font-size:22px; letter-spacing:0.06em;
+    padding:12px 22px; border-radius:4px; text-transform:uppercase; }
+
+  .bottom { margin-top:auto; flex:none; }
+  .title { font-family:'Anton',sans-serif; font-size:68px; line-height:1.3; letter-spacing:0.015em; color:#FFFFFF; text-transform:uppercase; }
+  .hl { display:inline-block; background:#D21217; color:#FFFFFF; padding:2px 18px 4px 18px; margin-top:10px; line-height:1.3; }
+  .dash { width:100px; height:8px; background:#FFCE00; border-radius:4px; margin:34px 0 26px 0; }
+  .support { font-size:27px; line-height:1.45; color:rgba(255,255,255,0.94); max-width:900px; }
+  .sig { margin-top:28px; font-weight:700; font-size:24px; color:#FFFFFF; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-post.jpg" alt="">
+    <div class="shade"></div>
+    <div class="layout">
+      <div class="top">
+        <img src="../../../../marca/logos/logo-branco.png" alt="Fast">
+        <div class="tag">Dia do Vendedor</div>
+      </div>
+      <div class="bottom">
+        <div class="title">Antes da parede,<br>do forro e da fachada,<br><span class="hl">tem alguém que</span><br><span class="hl">indicou o material.</span></div>
+        <div class="dash"></div>
+        <div class="support">Quem indica a placa, o perfil e o parafuso certos evita retrabalho antes da obra começar.</div>
+        <div class="sig">Feliz Dia do Vendedor.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

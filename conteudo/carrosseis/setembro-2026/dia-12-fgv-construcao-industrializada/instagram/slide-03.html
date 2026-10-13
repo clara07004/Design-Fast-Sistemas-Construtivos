@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; font-family:'Poppins',sans-serif; position:relative; }
+
+  .texture { position:absolute; inset:0; background-image:radial-gradient(circle, rgba(25,26,26,0.035) 1px, transparent 1px); background-size:22px 22px; }
+
+  .photo { position:absolute; top:0; right:0; width:1080px; height:1000px; overflow:hidden;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 90%); }
+  .photo img { width:100%; height:100%; object-fit:cover; object-position:50% 38%; }
+  .photo::before { content:""; position:absolute; top:0; left:0; right:0; height:200px;
+    background:linear-gradient(to bottom, rgba(15,15,15,0.45) 0%, rgba(15,15,15,0.0) 100%); }
+  .photo::after { content:""; position:absolute; inset:0;
+    background:linear-gradient(to bottom, rgba(25,26,26,0.05) 0%, rgba(25,26,26,0.0) 55%, #F5F4F2 100%); }
+
+  .logo { position:absolute; top:58px; left:64px; z-index:3; }
+  .logo img { height:52px; object-fit:contain; }
+
+  .diamond { position:absolute; top:56px; right:64px; width:48px; height:48px;
+    background:linear-gradient(135deg, #D21217 0%, #7D1715 100%); transform:rotate(45deg); z-index:3;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25); }
+
+  .content { position:absolute; left:64px; right:64px; bottom:80px; z-index:2; }
+
+  .headline { font-family:'Anton'; font-size:48px; line-height:1.22; letter-spacing:0.01em; color:#191A1A; text-transform:uppercase; }
+  .headline span { color:#1E7A3D; }
+
+  .rule { width:96px; height:8px; background:#D21217; margin: 24px 0 24px 0; }
+
+  .body { font-family:'Poppins'; font-weight:400; font-size:27px; line-height:1.45; color:#3C3C3B; max-width:940px; }
+</style>
+</head>
+<body>
+  <div class="texture"></div>
+
+  <div class="photo"><img src="./img-slide03.jpg" alt=""></div>
+
+  <div class="logo"><img src="../../../../../marca/logos/logo-branco.png" alt="Fast Sistemas Construtivos"></div>
+  <div class="diamond"></div>
+
+  <div class="content">
+    <div class="headline">De <span>15,6%</span> para <span>32,0%</span> das obras em 1 ano.</div>
+    <div class="rule"></div>
+    <div class="body">Na construção de edificações, foi esse o salto do steel frame entre 2025 e 2026, o maior crescimento entre todos os sistemas medidos pelo índice.</div>
+  </div>
+</body>
+</html>

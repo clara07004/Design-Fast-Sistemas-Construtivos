@@ -2,7 +2,7 @@
 
 > Documentação técnica oficial do portfólio Fast. O sistema de conteúdo cita **apenas** o que está documentado aqui — nunca inventar dimensões, ensaios, certificações ou valores.
 
-**Fonte dos documentos:** materiais oficiais em `material pra contexto/` — Catálogo Fast 2025, Catálogo de Pisos (Biancogres), Catálogo de Produtos (SKUs normatizados), Treinamento Fast (Drywall/Steel), folder Fast, Manual de Marca e Código de Cultura.
+**Fonte dos documentos:** materiais oficiais em `material pra contexto/` — Catálogo Fast 2025, Catálogo de Produtos (SKUs normatizados), Treinamento Fast (Drywall/Steel), folder Fast, Manual de Marca e Código de Cultura. Catálogo de pisos: fornecedor corrigido para **Ruffino** em 2026-07 (era Biancogres) — catálogo técnico Ruffino 2026 incluído em 2026-08-07 (`dados/catalogos/ruffino/`).
 
 ---
 
@@ -10,9 +10,9 @@
 
 - **[visao-geral.md](visao-geral.md)** — mapa do portfólio, conceito técnico central, composição/materiais, sustentabilidade
 - **[sistema-drywall.md](sistema-drywall.md)** — sistema de drywall, placas internas (ST/RU/RF/Safeboard/Performa/4PRO), perfis, massas
-- **[steel-frame.md](steel-frame.md)** — perfis M90/M140, fechamentos externos (Glasroc X, cimentícia, Aquapanel), casas/galpões, sistema de fachada
+- **[steel-frame.md](steel-frame.md)** — perfis M90/M140, fechamentos externos (Glasroc X, cimentícia), casas/galpões, sistema de fachada
 - **[forros.md](forros.md)** — forro modular (T15/T24), acústico, PVC, gesso, isopor; como especificar
-- **[pisos-vinilicos.md](pisos-vinilicos.md)** — linha Biancogres, 7 linhas com specs (espessura, capa, garantia, classe)
+- **[pisos-vinilicos.md](pisos-vinilicos.md)** — linha Ruffino: Sofisticato/Nobile/Bravo (régua e placa Studio), specs, garantia e classe de uso confirmadas no catálogo 2026
 - **[placas.md](placas.md)** — placas cimentícias/autoclavadas em detalhe (dimensões, fixação, montagem) e regra OSB por contexto (interno/externo)
 - **[quartzolit.md](quartzolit.md)** — argamassas (Cimentcola), rejuntes, impermeabilizantes, sistema de instalação de piso vinílico
 - **[telhas-e-coberturas.md](telhas-e-coberturas.md)** — telhas de fibrocimento (Brasilit CRFS), TC Shingle, mantas e acessórios de cobertura
@@ -23,7 +23,7 @@
 
 - **[desempenho-tecnico.md](desempenho-tecnico.md)** ⭐ — **fonte de números para conteúdo**: térmico (LSF vs. alvenaria), galvanização (Z275/Z350), acústico (Rw), fogo (TRRF chapa RF), cada dado com **status de citabilidade** (✅ citável / ⚠️ referência) e frases prontas
 - **[desempenho-detalhado.md](desempenho-detalhado.md)** ⭐ — **laudos reais testados** (IPT): resistência ao fogo de parede (30/45/60 min), isolamento acústico por código de sistema, cargas/impacto — melhor fonte que a NBR quando disponível
-- **[normas-desempenho.md](normas-desempenho.md)** — normas ABNT aplicáveis + valores reais de ensaio (Glasroc X, Aquapanel, classes de piso, ACI/II/III)
+- **[normas-desempenho.md](normas-desempenho.md)** — normas ABNT aplicáveis + valores reais de ensaio (Glasroc X, classes de piso, ACI/II/III)
 - **[base-normativa-abnt.md](base-normativa-abnt.md)** — leitura das normas + **conceito central**: integridade estrutural é do aço; fechamento é vedação
 - **[certificacoes.md](certificacoes.md)** — ABF, selo de qualidade Fast, conformidade ABNT, sustentabilidade
 
@@ -71,11 +71,11 @@ Nunca atribuir função estrutural a nenhum fechamento — a integridade é semp
 
 ## Frases genéricas a evitar
 
-"Qualidade superior", "máxima durabilidade", "tecnologia avançada" **sem dado** = reescrever com número real (ex.: "Glasroc X: absorção total de água < 5% e incombustível", "piso Massima Pró: capa de uso 0,55 mm, classe até 42, 10 anos de garantia").
+"Qualidade superior", "máxima durabilidade", "tecnologia avançada" **sem dado** = reescrever com número real (ex.: "Glasroc X: absorção total de água < 5% e incombustível"; piso vinílico Ruffino Bravo: garantia de 10 anos residencial e 10 anos comercial).
 
 ## Garantia e credenciais (resumo)
 
-- **Pisos vinílicos (Biancogres):** 5 a 10 anos conforme a linha.
+- **Pisos vinílicos (Ruffino):** garantia por linha confirmada em [pisos-vinilicos.md](pisos-vinilicos.md) — de 10 anos residencial (Sofisticato/Nobile) a 10+10 anos residencial/comercial (Bravo).
 - **Franquia:** maior rede de construção a seco certificada pela ABF; primeira franquia de drywall do Brasil.
 - **Rede:** ver número de lojas em [../_contexto/empresa.md](../_contexto/empresa.md) (fonte única, com data de referência).
 - **Fachada Steel Frame:** 90% das patologias de obra estão nas fachadas → vender o sistema de fachada completo.

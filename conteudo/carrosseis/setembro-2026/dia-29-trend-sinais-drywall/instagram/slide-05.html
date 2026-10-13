@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#111; }
+
+  .photo { position:absolute; inset:0; width:1080px; height:1350px; }
+  .photo img { width:1080px; height:1350px; object-fit:cover; object-position:50% 30%; }
+
+  .box {
+    position:absolute; left:64px; bottom:90px; max-width:660px; z-index:3;
+    background:rgba(8,8,8,0.76); border-radius:22px;
+    padding:44px 50px 48px 44px;
+    border-left:8px solid #D21217;
+  }
+  .setup {
+    font-family:'Poppins'; font-weight:600; font-size:29px; line-height:1.35; color:#EAEAEA;
+  }
+  .punch {
+    font-family:'Anton'; font-weight:700; font-size:48px; line-height:1.18; color:#FFFFFF;
+    text-transform:uppercase; letter-spacing:0.012em; margin-top:16px;
+  }
+  .hlbox {
+    display:inline-block; background:#D21217; color:#FFFFFF;
+    font-family:'Anton'; font-weight:700; font-size:48px; line-height:1.18;
+    text-transform:uppercase; letter-spacing:0.012em;
+    padding:8px 16px; border-radius:6px; margin-top:6px;
+  }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-slide05.png"></div>
+  <div class="box">
+    <div class="setup">Essa casa ficou pronta muito rápido.</div>
+    <div class="punch">VOCÊ JÁ PENSA:</div>
+    <div class="hlbox">STEEL FRAME?</div>
+  </div>
+</body>
+</html>

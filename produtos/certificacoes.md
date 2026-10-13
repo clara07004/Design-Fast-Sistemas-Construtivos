@@ -9,7 +9,7 @@
 | **ABF (Associação Brasileira de Franchising)** | Fast Franchising é a **maior rede de franquias certificada pela ABF** do setor e a **primeira franquia de drywall do Brasil** registrada na ABF | Confirmado (materiais oficiais) |
 | **Selo de certificação e gestão da qualidade na obra** | Programa da Fast Franchising para certificar profissionais em Light Steel Framing e Drywall | Confirmado |
 | Conformidade ABNT (sistema a seco) | Perfis, placas e sistemas conforme normas NBR aplicáveis | Ver [base-normativa-abnt.md](base-normativa-abnt.md) |
-| Certificações de fabricantes parceiros | Placo, Knauf, Brasilit, Biancogres, Quartzolit etc. têm suas próprias certificações de produto | Conferir por produto antes de citar |
+| Certificações de fabricantes parceiros | Placo, Brasilit, Ruffino, Quartzolit etc. têm suas próprias certificações de produto | Conferir por produto antes de citar |
 
 ## Características ambientais (reais)
 

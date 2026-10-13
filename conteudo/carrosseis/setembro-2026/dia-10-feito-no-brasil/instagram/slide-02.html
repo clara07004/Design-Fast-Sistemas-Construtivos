@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; background:#191A1A; font-family:'Poppins',sans-serif; position:relative; }
+
+  .photo { position:absolute; inset:0; width:1080px; height:1350px; }
+  .photo img { width:100%; height:100%; object-fit:cover; object-position:50% 40%; }
+  .photo::after { content:""; position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(15,15,15,0.92) 0%, rgba(15,15,15,0.55) 38%, rgba(15,15,15,0.05) 62%); }
+
+  .logo { position:absolute; top:58px; left:64px; z-index:2; }
+  .logo img { height:52px; object-fit:contain; }
+
+  .content { position:absolute; left:64px; right:64px; bottom:110px; z-index:2; }
+
+  .headline { font-family:'Poppins'; font-weight:700; font-size:46px; line-height:1.28; color:#FFFFFF; }
+  .headline b { color:#FFCE00; }
+
+  .rule { width:96px; height:7px; background:#D21217; margin: 26px 0 26px 0; }
+
+  .body { font-family:'Poppins'; font-weight:400; font-size:28px; line-height:1.5; color:#EAEAEA; max-width:880px; }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-slide02.jpg" alt=""></div>
+
+  <div class="logo"><img src="../../../../../marca/logos/logo-branco.png" alt="Fast Sistemas Construtivos"></div>
+
+  <div class="content">
+    <div class="headline">Fabricação <b>nacional</b>, estoque <b>nacional</b>, atendimento <b>nacional</b>.</div>
+    <div class="rule"></div>
+    <div class="body">Do começo ao fim da obra, sem depender de fornecedor de fora.</div>
+  </div>
+</body>
+</html>

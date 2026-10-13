@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 15%; }
+
+  .scrim-top {
+    position:absolute; inset:0;
+    background: linear-gradient(to bottom, rgba(10,12,16,0.55) 0%, rgba(10,12,16,0.10) 26%, rgba(10,12,16,0) 42%);
+  }
+  .scrim-bottom {
+    position:absolute; inset:0;
+    background: linear-gradient(to top, rgba(10,12,16,0.95) 0%, rgba(10,12,16,0.86) 34%, rgba(10,12,16,0.30) 62%, rgba(10,12,16,0) 78%);
+  }
+
+  .diamond {
+    position:absolute; top:-64px; right:-64px; width:150px; height:150px;
+    background:linear-gradient(135deg,#E11B22 0%,#7D1715 100%);
+    transform:rotate(45deg); border-radius:22px;
+    box-shadow: 0 18px 36px rgba(0,0,0,0.35);
+  }
+
+  .logo { position:absolute; top:64px; left:64px; height:48px; z-index:5; }
+
+  .content { position:absolute; left:64px; right:64px; bottom:246px; z-index:5; }
+
+  .label {
+    font-family:'Poppins',sans-serif; font-weight:700; font-size:30px; letter-spacing:0.04em;
+    color:#FFCE00; text-transform:uppercase; margin-bottom:20px;
+  }
+  .headline {
+    font-family:'Anton',sans-serif; font-size:64px; line-height:1.35; letter-spacing:0.015em;
+    color:#FFFFFF; text-transform:uppercase;
+  }
+  .headline .hl-box {
+    background:#D21217; color:#fff; padding:8px 18px; border-radius:8px; display:inline-block;
+  }
+  .rule { width:80px; height:8px; background:#FFCE00; margin:26px 0 32px; border-radius:2px; }
+
+  .specs { display:flex; flex-direction:column; gap:16px; }
+  .spec-row { display:flex; align-items:center; gap:20px; }
+  .spec-badge {
+    flex:0 0 auto; font-family:'Anton',sans-serif; font-size:22px; color:#191A1A;
+    background:#FFCE00; padding:10px 18px; border-radius:8px; text-transform:uppercase; letter-spacing:0.01em;
+    min-width:172px; text-align:center;
+  }
+  .spec-text {
+    font-family:'Poppins',sans-serif; font-weight:400; font-size:24px; line-height:1.35; color:#F5F4F2;
+  }
+  .spec-text b { font-weight:700; color:#FFFFFF; }
+
+  .footer {
+    position:absolute; left:64px; right:64px; bottom:70px; z-index:5;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .footer-note {
+    font-family:'Poppins',sans-serif; font-weight:400; font-size:18px; color:#BCBCBC; max-width:560px; line-height:1.4;
+  }
+  .cta-pill {
+    flex:0 0 auto; font-family:'Poppins',sans-serif; font-weight:700; font-size:20px; color:#FFFFFF;
+    border:2px solid #FFFFFF; border-radius:9999px; padding:14px 32px; white-space:nowrap;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-post-raw.png">
+    <div class="scrim-top"></div>
+    <div class="scrim-bottom"></div>
+    <div class="diamond"></div>
+
+    <img class="logo" src="../../../../marca/logos/logo-branco.png">
+
+    <div class="content">
+      <div class="label">Piso Vinílico Ruffino</div>
+      <div class="headline">A LINHA CERTA<br>DEPENDE DO <span class="hl-box">MOVIMENTO</span></div>
+      <div class="rule"></div>
+      <div class="specs">
+        <div class="spec-row">
+          <div class="spec-badge">Sofisticato</div>
+          <div class="spec-text">Quarto e sala de uso leve · <b>residencial moderado</b></div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-badge">Nobile</div>
+          <div class="spec-text">Escritório e consultório · <b>residencial geral + comercial</b></div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-badge">Bravo</div>
+          <div class="spec-text">Loja e alto movimento · <b>comercial pesado</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-note">Bravo tem garantia de 10 anos residencial + 10 anos comercial.</div>
+      <div class="cta-pill">Ver na loja</div>
+    </div>
+  </div>
+</body>
+</html>

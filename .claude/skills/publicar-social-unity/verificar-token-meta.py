@@ -4,7 +4,7 @@ verificar-token-meta.py — Verifica validade do token Meta e envia alerta por e
 Executa diariamente via Task Scheduler. Envia e-mail apenas quando o token estiver
 a DIAS_ALERTA dias ou menos de expirar — evita spam em dias normais.
 
-Credenciais necessárias em credentials/ (raiz do projeto):
+Credenciais necessárias em credentials-FAST/ (raiz do projeto):
   meta_token_expira_em.txt  — data de expiração do token: AAAA-MM-DD
   gmail_remetente.txt       — e-mail remetente (Gmail com App Password configurado)
   gmail_app_password.txt    — senha de app do Gmail (não a senha normal da conta)
@@ -14,7 +14,7 @@ Como gerar a App Password do Gmail:
   1. Ative a verificação em 2 etapas em myaccount.google.com/security
   2. Acesse myaccount.google.com/apppasswords
   3. Crie uma senha para "Outro (nome personalizado)" → "Unity Content"
-  4. Copie os 16 caracteres e salve em credentials/gmail_app_password.txt
+  4. Copie os 16 caracteres e salve em credentials-FAST/gmail_app_password.txt
 """
 
 import smtplib
@@ -34,11 +34,11 @@ DIAS_ALERTA = 10
 def ler_credencial(nome: str) -> str:
     caminho = CREDENTIALS_DIR / nome
     if not caminho.exists():
-        print(f"ERRO: credentials/{nome} não encontrado.", file=sys.stderr)
+        print(f"ERRO: credentials-FAST/{nome} não encontrado.", file=sys.stderr)
         sys.exit(2)
     valor = caminho.read_text(encoding="utf-8").strip()
     if not valor or valor.startswith("PREENCHER"):
-        print(f"ERRO: credentials/{nome} não foi preenchido.", file=sys.stderr)
+        print(f"ERRO: credentials-FAST/{nome} não foi preenchido.", file=sys.stderr)
         sys.exit(2)
     return valor
 
@@ -111,8 +111,8 @@ def main():
               &amp;fb_exchange_token={{TOKEN_CURTO}}
             </code>
         </li>
-        <li>Salve o novo token em <code style="background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 12px;">credentials/meta_access_token.txt</code></li>
-        <li>Atualize a nova data de expiração em <code style="background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 12px;">credentials/meta_token_expira_em.txt</code> (formato: AAAA-MM-DD)</li>
+        <li>Salve o novo token em <code style="background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 12px;">credentials-FAST/meta_access_token.txt</code></li>
+        <li>Atualize a nova data de expiração em <code style="background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 12px;">credentials-FAST/meta_token_expira_em.txt</code> (formato: AAAA-MM-DD)</li>
       </ol>
 
       <p style="font-size: 13px; color: #999; margin-bottom: 0; border-top: 1px solid #eee; padding-top: 16px;">
@@ -140,7 +140,7 @@ def main():
         print("OK — alerta enviado com sucesso.")
     except smtplib.SMTPAuthenticationError:
         print("ERRO: autenticação Gmail falhou.", file=sys.stderr)
-        print("  Verifique se credentials/gmail_app_password.txt contém uma App Password válida.", file=sys.stderr)
+        print("  Verifique se credentials-FAST/gmail_app_password.txt contém uma App Password válida.", file=sys.stderr)
         print("  App Password ≠ senha normal do Gmail. Gere em: myaccount.google.com/apppasswords", file=sys.stderr)
         sys.exit(3)
     except Exception as e:

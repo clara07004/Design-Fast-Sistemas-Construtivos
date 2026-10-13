@@ -18,8 +18,9 @@ Técnica, confiante, direta, argumentativa. Alto contraste, peso visual, "sem fr
 - **Vermelho = herói.** Scarlet ~**#E11B22** (dominante) + bordô ~**#B0121A / #7D1715** (gradiente/profundidade do losango e botões).
 - **Preto/quase-preto** ~#1A1A1A (títulos, painéis carvão #262626).
 - **Off-white** (fundo). **Cinza** (#717578 texto secundário; tons dessaturados para foto "ruim"/alvenaria).
-- **Verde** só em 2 usos: (a) botão/ícone de **WhatsApp**; (b) **sustentabilidade** e categoria **RU/úmido** (folha, gota, reciclo) + o ✓ do SEM×COM.
+- **Verde #1E7A3D** (oficial, fixado em 2026-07-22) = cor de **benefício/vantagem**. Toda vez que o texto destacar um ganho, diferencial ou vantagem (não um alerta, não um dado neutro), o highlight box/ícone é **verde**, nunca vermelho. Uso dobrado: (a) os usos históricos — botão/ícone de **WhatsApp**, **sustentabilidade**/categoria **RU-úmido** (folha, gota, reciclo), ✓ do SEM×COM; (b) **novo uso oficial** — box/texto de benefício e vantagem em qualquer slide.
 - **Amarelo** só no triângulo de alerta (⚠️) e ribbon "O ERRO CLÁSSICO".
+- **Regra de contraste do vermelho (2026-07-22):** antes de aplicar vermelho em qualquer texto (não em box sólido, onde o fundo é vermelho e o texto é branco — isso já é seguro), checar contraste com o fundo real atrás da letra. Vermelho de texto direto só sobre off-white/branco ou dentro do próprio box vermelho com texto branco. Nunca vermelho sobre foto, textura escura ou outro vermelho — se o contraste ficar baixo, usar preto/carvão (#191A1A) ou branco conforme o fundo, e reservar o vermelho pro box/ícone.
 
 ## 4. Tipografia (fontes reais identificadas)
 - **Anton** — títulos condensados CAIXA-ALTA, "gritados" (ex.: VAI MONTAR DRYWALL?, RESISTÊNCIA VEM DE PROJETO, RESUMO PRA SALVAR, PLACA ST). Pesada, condensada, tracking apertado.
@@ -79,6 +80,12 @@ Antes de compor: ler a copy, achar a emoção e a mensagem central, e deixar o T
 - Slide/post: **1080×1350** (4:5 retrato), tamanho exato do feed.
 - Imagem IA de fundo: **portrait 1024×1536**, cobre via `object-fit:cover`.
 
+## 13. Espaçamento de texto (regra obrigatória, fixada 2026-07-22)
+Letras, acentos e palavras não podem se sobrepor nem ficar coladas — inclusive em títulos Anton condensados e caixa alta. Antes de renderizar o PNG final, checar visualmente que nenhum acento encosta na letra vizinha e que nenhuma palavra encosta na seguinte.
+- `line-height`: mínimo 1.15 em títulos Anton (mesmo grandes/condensados) e manter os valores já praticados no corpo (Poppins ~1.4–1.5). Nunca comprimir o entrelinha abaixo disso pra "caber" texto — reduzir o `font-size` ou o texto em vez de apertar a linha.
+- `letter-spacing`: leve tracking positivo (~0.01–0.02em) em títulos Anton condensados grandes, o suficiente pra acentos (áàâãéêíóôõú) não tocarem a letra ao lado.
+- `word-spacing`/gap entre palavras: nunca inferior ao espaço normal da fonte — não usar `word-spacing` negativo pra economizar espaço.
+
 ---
 
 ## Reconciliações registradas (o que muda vs. specs antigas)
@@ -89,3 +96,5 @@ Antes de compor: ler a copy, achar a emoção e a mensagem central, e deixar o T
 - Fundo (1º teste, jul/2026): **toda arte precisa de foto/textura de material real ao fundo** — inclusive infográficos; off-white sozinho não conta, o grafismo vai por cima da foto. Exceção única: CTA final vermelho sólido. (Mais exigente que a versão anterior da seção 8.)
 - CTA (1º teste, jul/2026): usar **só os CTAs oficiais** ("Fale com um especialista" / "Ver na loja" / "Agende uma conversa estratégica"), escolhidos pelo objetivo; não inventar — "Fale com a gente" foi descartado. Fonte: `_contexto/estrategia.md`.
 - Sem "templates fixos T1–T7": eles viram repertório de composição a recombinar, nunca molde a reproduzir.
+- Cor de benefício/vantagem (2026-07-22): **verde #1E7A3D**, não vermelho — vermelho fica reservado pra herói/urgência/alerta e pro CTA. Vermelho de texto só entra após checagem de contraste com o fundo real.
+- Espaçamento (2026-07-22): regra nova e obrigatória de `line-height`/`letter-spacing` mínimos pra evitar sobreposição de letras/acentos — ver seção 13.

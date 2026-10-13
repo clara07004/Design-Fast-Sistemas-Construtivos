@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: 30% 50%; }
+  .fade-right {
+    position:absolute; inset:0; z-index:1;
+    background:linear-gradient(to right, rgba(245,244,242,0) 38%, rgba(245,244,242,0.55) 52%, rgba(245,244,242,0.97) 62%);
+  }
+  .logo { position:absolute; top:56px; left:64px; height:52px; z-index:2; }
+  .content { position:absolute; left:560px; right:64px; top:480px; z-index:2; }
+  .title-line1 { font-family:'Anton',sans-serif; font-size:64px; line-height:1.18; letter-spacing:0.015em; color:#191A1A; }
+  .highlight {
+    display:inline; background:#D21217; color:#FFFFFF;
+    font-family:'Anton',sans-serif; font-size:64px; line-height:1.4; letter-spacing:0.015em;
+    padding:4px 14px; box-decoration-break:clone; -webkit-box-decoration-break:clone;
+  }
+  .dash { width:80px; height:7px; background:#D21217; border-radius:4px; margin:26px 0 26px 0; }
+  .subtitle { font-family:'Poppins',sans-serif; font-weight:400; font-size:28px; line-height:1.5; color:#3C3C3B; max-width:460px; }
+  .swipe {
+    position:absolute; right:56px; bottom:64px; z-index:3;
+    display:flex; align-items:center; gap:10px;
+    border:1.5px solid rgba(25,26,26,0.35); border-radius:9999px;
+    padding:10px 20px 10px 20px;
+  }
+  .swipe span { font-family:'Poppins',sans-serif; font-weight:600; font-size:14px; letter-spacing:0.12em; color:#191A1A; text-transform:uppercase; }
+  .swipe .circle {
+    width:26px; height:26px; border-radius:50%; background:#D21217;
+    display:flex; align-items:center; justify-content:center; color:#fff; font-size:13px;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide01.png" alt="">
+    <div class="fade-right"></div>
+    <img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+    <div class="content">
+      <div class="title-line1">PAREDE DE<br>DRYWALL</div>
+      <div><span class="highlight">É OCA, ESCUTA TUDO?</span></div>
+      <div class="dash"></div>
+      <div class="subtitle">É isso que a maioria pensa. A gente foi conferir por dentro.</div>
+    </div>
+    <div class="swipe"><span>Arrasta</span><span class="circle">▶</span></div>
+  </div>
+</body>
+</html>

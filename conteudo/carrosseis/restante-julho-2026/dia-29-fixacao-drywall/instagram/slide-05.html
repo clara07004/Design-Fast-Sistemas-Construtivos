@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 45%; }
+  .badge {
+    position:absolute; top:78px; left:64px; z-index:2;
+    display:inline-block; background:rgba(8,8,8,0.6); border:1px solid rgba(255,255,255,0.45);
+    border-radius:9999px; padding:10px 22px;
+    font-family:'Poppins',sans-serif; font-weight:700; font-size:15px; letter-spacing:0.1em; color:#FFFFFF; text-transform:uppercase;
+  }
+  .content {
+    position:absolute; left:48px; bottom:56px; z-index:2; max-width:880px;
+    background:rgba(8,8,8,0.7); border-radius:24px; padding:40px 48px;
+  }
+  .title { font-family:'Anton',sans-serif; font-size:64px; line-height:1.18; letter-spacing:0.015em; color:#FFFFFF; }
+  .title .accent { color:#E11B22; }
+  .dash { width:100px; height:7px; background:#E11B22; border-radius:4px; margin:20px 0 26px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:29px; line-height:1.5; color:rgba(255,255,255,0.92); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide06.png" alt="">
+    <div class="badge">BÔNUS</div>
+    <div class="content">
+      <div class="title">NÃO É SÓ <span class="accent">FIXAÇÃO</span></div>
+      <div class="dash"></div>
+      <div class="body-text">A Performa também reduz ruído em até 50% comparada à placa Standard, e é 50% mais resistente a impactos.</div>
+    </div>
+  </div>
+</body>
+</html>

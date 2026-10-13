@@ -2,7 +2,7 @@
 **Última revisão:** julho/2026 — revisar a cada trimestre ou quando a estratégia mudar
 
 ## Foco principal
-**Elevar a criatividade e a força de divulgação da marca no digital.** O objetivo do período é fazer o conteúdo da Fast parecer tão profissional e diferenciado quanto o posicionamento da empresa (maior ecossistema de construção a seco do Brasil) — saindo de conteúdo genérico de "loja de material" para conteúdo com **ângulo próprio, lastro técnico e identidade visual forte**. Consistência e volume no Instagram (2x/dia, terça a domingo) com qualidade criativa alta.
+**Elevar a criatividade e a força de divulgação da marca no digital.** O objetivo do período é fazer o conteúdo da Fast parecer tão profissional e diferenciado quanto o posicionamento da empresa (maior ecossistema de construção a seco do Brasil) — saindo de conteúdo genérico de "loja de material" para conteúdo com **ângulo próprio, lastro técnico e identidade visual forte**. Consistência e volume no Instagram (1 post/dia terça a domingo + 2 posts de franquia por semana, terça e quinta) com qualidade criativa alta.
 
 > Sistema operado pela equipe de marketing; construído pela desenvolvedora de IA (Clara). A régua é: conteúdo que educa, prova tecnicamente e converte — sem cair no commodity visual.
 
@@ -38,9 +38,9 @@ Dicas de instalação, glossário técnico, manutenção, conteúdo de autoridad
 
 ## Campanhas prioritárias
 
-- **Instagram (principal — educação + prova):** construção a seco desmistificada, obra real, produto com dado. 2x/dia, terça a domingo.
-- **Produto em destaque (rotativo):** Steel Frame, Drywall, Pisos Biancogres, Forros acústicos, Glasroc X/fachada, Quartzolit.
-- **Franquias (geração de negócio):** ecossistema Fast, método, ABF, "faça parte" — público construtor/investidor.
+- **Instagram (principal — educação + prova):** construção a seco desmistificada, obra real, produto com dado. 1 post/dia terça a domingo + 2 posts de franquia por semana (terça e quinta).
+- **Produto em destaque (rotativo):** Steel Frame, Drywall, Pisos Ruffino, Forros acústicos, Glasroc X/fachada, Quartzolit.
+- **Franquias (geração de negócio):** ecossistema Fast, método, ABF, "faça parte" — público construtor/investidor. *(a partir de 2026-09-10)* Priorizar **post estático** com **título mais agressivo/impactante** (chamar atenção logo na capa) em vez de carrossel/reel como default — reforçar com a oferta de isenção de royalties + fundo de propaganda nos 12 primeiros meses, válida só em 2026 (ver `_contexto/empresa.md`).
 - **Sazonais/comerciais:** ver `conteudo/calendarios/` (calendário comercial por período).
 
 ---

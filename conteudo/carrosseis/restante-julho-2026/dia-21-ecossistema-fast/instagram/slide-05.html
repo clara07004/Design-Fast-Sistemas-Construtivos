@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(10,10,10,0.94) 0%, rgba(10,10,10,0.55) 40%, rgba(10,10,10,0.05) 66%);
+  }
+  .dash { position:absolute; left:64px; bottom:400px; width:110px; height:8px; background:#E11B22; border-radius:4px; z-index:1; }
+  .content { position:absolute; left:64px; right:64px; bottom:96px; z-index:1; }
+  .statement { font-family:'Poppins',sans-serif; font-weight:600; font-size:40px; line-height:1.42; color:#FFFFFF; }
+  .statement b { color:#E11B22; font-weight:700; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide05.jpg" alt="">
+    <div class="overlay"></div>
+    <div class="dash"></div>
+    <div class="content">
+      <div class="statement">É esse conjunto que garante uma coisa simples de dizer e difícil de entregar: <b>previsibilidade.</b> Da fábrica até a sua obra, o padrão técnico não muda.</div>
+    </div>
+  </div>
+</body>
+</html>

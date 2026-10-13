@@ -161,4 +161,4 @@ Ensaios na parede Placostil 72/48 (montante a cada 60 cm ou 40 cm conforme indic
 - **Não pode afirmar como "conforme norma ABNT":** valores de Rw, TRRF e R/U térmico genéricos (seções 1, 3, 4) — são referência técnica de projeto, ainda sem lastro normativo publicado. Redação recomendada: "em projetos de referência, sistemas de X chapas alcançam até Y dB/min" — nunca "a norma exige X dB/min".
 - **Nunca extrapolar resultado de ensaio de segurança como garantia de utilização ilimitada** — ex.: não dizer "resiste a impactos de até 240J" quando o próprio ensaio mostrou ruptura nesse nível entre montantes (seção 5.3).
 - Ao citar a camada de fechamento no cálculo térmico, aplicar sempre a regra de nomenclatura (Placa Performa / Glasroc X conforme uso) — nunca reproduzir "OSB" em conteúdo publicado.
-- Antes de publicar qualquer peça que cite estes números, considerar validar com ficha técnica do fabricante (Placo/Knauf/Brasilit) ou aguardar publicação definitiva da NBR 15758.
+- Antes de publicar qualquer peça que cite estes números, considerar validar com ficha técnica do fabricante (Placo/Brasilit) ou aguardar publicação definitiva da NBR 15758.

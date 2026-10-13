@@ -5,6 +5,11 @@
 **Pasta no Google Drive:** Fotos de Obra — ID `10mzjRSxlVcF-u63TxDM87f3HdtTLfs3r`
 **Escala real do acervo:** ~1.696 fotos únicas vistas (pasta plana, sem subpastas) — JPEG + HEIC (Apple, converter) + PNG. Acervo cru e não curado; a curadoria é o filtro.
 
+**Fotos locais (fora do Drive):** quando o usuário fornece uma foto diretamente (ex.: `C:\Users\...\Downloads\`), ela não tem ID de Drive. Se aprovada como referência reutilizável, salvar uma cópia em `produtos/fotos-obras/locais/` (corrigir orientação EXIF antes) e catalogar no tema correspondente abaixo, marcada com **"LOCAL, não Drive"**. Um lote grande (várias fotos de um mesmo projeto/obra) ganha subpasta própria em `produtos/fotos-obras/locais/[nome-do-projeto]/` com seu próprio `inventario.md` (ver template em `produtos/fotos-obras/projeto-exemplo/`) em vez de entrar linha a linha no catálogo abaixo.
+
+**Lotes locais por projeto:**
+- **`locais/reforma-escritorio/`** — 100 fotos (09/09/2026), documentação completa de uma reforma de escritório em drywall: materiais → estrutura → vão de janela interna → fechamento → tratamento de juntas → pintura/resultado. Indicado pelo usuário pra conteúdo de **transformação/reforma de ambientes com drywall**. Ver `locais/reforma-escritorio/inventario.md` pra fases e destaques.
+
 ---
 
 ## Como usar — CURADORIA obrigatória (não é "pegar a primeira")
@@ -477,6 +482,7 @@ Legenda: `nome-do-arquivo` (sem extensão) | **uso sugerido** | por que passou.
 - `drywall-detalhe-placa-cimenticia-la-rocha-perfil-752` | detalhe técnico | macro de perfil + seção da placa
 - `drywall-espatulas-tratamento-junta-massa-929` | still de ferramenta | duas espátulas sobre kraft
 - `drywall-esquadria-pvc-vao-espuma-vedacao-detalhe-963` | detalhe esquadria/vedação | fixação + espuma PU
+- 🆕 `drywall-parede-instalacao-vao-janela-equipe-fast-7302` 🏆 | **LOCAL, não Drive** — salva em `produtos/fotos-obras/locais/` | instalação/equipe própria | fornecida pelo usuário em 2026-09-09 (orig. `IMG_7302.JPG`, orientação corrigida via EXIF); dois instaladores da equipe Fast (logo vermelho no uniforme) fechando parede de drywall com vão de passagem/janela recortado, placas empilhadas no chão, escada em uso — boa prova de mão de obra própria em ação. Usada no carrossel `dia-12-fgv-construcao-industrializada` (slide 5).
 
 **Isolamento / lã / placa verde (RU) / ambiente acabado**
 - `interior-placa-verde-forro-cobertura-732` (`drywall-interior-placa-verde-forro-cobertura-732`) | RU em ambiente | sala em placa verde, juntas prontas

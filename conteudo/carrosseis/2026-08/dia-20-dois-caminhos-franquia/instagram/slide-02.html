@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 55%; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to bottom, rgba(10,10,10,0.93) 0%, rgba(10,10,10,0.60) 34%, rgba(10,10,10,0.05) 62%);
+  }
+  .chevron {
+    position:absolute; bottom:-90px; left:-100px; width:320px; height:320px;
+    background:linear-gradient(135deg, #7D1715 0%, #E11B22 100%);
+    transform:rotate(45deg);
+    z-index:1;
+  }
+  .content { position:absolute; left:0; right:0; top:0; padding:88px 64px 0 64px; z-index:2; }
+  .title { font-family:'Anton',sans-serif; font-size:66px; line-height:1.16; letter-spacing:0.012em; color:#FFFFFF; }
+  .title .accent { color:#E11B22; }
+  .dash { width:96px; height:7px; background:#E11B22; border-radius:4px; margin:22px 0 28px 0; }
+  .body { font-family:'Poppins',sans-serif; font-weight:400; font-size:31px; line-height:1.48; color:rgba(255,255,255,0.92); max-width:840px; }
+  .body b { color:#FFFFFF; font-weight:700; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide02.jpg" alt="">
+    <div class="overlay"></div>
+    <div class="chevron"></div>
+    <div class="content">
+      <div class="title">DOIS PERFIS.<br><span class="accent">UMA SÓ ESTRUTURA.</span></div>
+      <div class="dash"></div>
+      <div class="body">A Fast Franquias recebe dois perfis de franqueado: quem tem <b>capital</b> e quer diversificar, e quem já <b>vive a obra</b> e quer ter o próprio negócio. Caminhos diferentes, mesma estrutura por trás.</div>
+    </div>
+  </div>
+</body>
+</html>

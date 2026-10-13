@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; padding:56px 64px 56px 64px;
+    display:flex; flex-direction:column; }
+
+  .top { display:flex; align-items:center; justify-content:space-between; height:56px; flex:none; }
+  .top img { height:56px; }
+  .tag { background:#D21217; color:#FFFFFF; font-weight:700; font-size:22px; letter-spacing:0.06em;
+    padding:12px 22px; border-radius:4px; text-transform:uppercase; }
+
+  .title { flex:none; margin-top:56px; font-family:'Anton',sans-serif; font-size:68px; line-height:1.25;
+    letter-spacing:0.015em; color:#191A1A; text-transform:uppercase; }
+  .title .accent { color:#D21217; }
+  .dash { flex:none; width:100px; height:8px; background:#D21217; border-radius:4px; margin-top:26px; }
+
+  .photo-wrap { position:relative; flex:none; margin-top:44px; height:520px; }
+  .photo-wrap .block { position:absolute; left:18px; top:18px; right:-18px; bottom:-18px; background:#D21217; border-radius:16px; }
+  .photo-wrap img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 42%;
+    border-radius:16px; }
+
+  .support { flex:none; margin-top:56px; font-size:27px; line-height:1.45; color:#3C3C3B; }
+  .sig { flex:none; margin-top:auto; font-weight:700; font-size:24px; color:#191A1A; text-align:left; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="top">
+      <img src="../../../../marca/logos/logo-cor.png" alt="Fast">
+      <div class="tag">Dia do Vendedor</div>
+    </div>
+
+    <div class="title">Antes da parede,<br>do forro e da fachada,<br><span class="accent">tem alguém que<br>indicou o material.</span></div>
+    <div class="dash"></div>
+
+    <div class="photo-wrap">
+      <div class="block"></div>
+      <img src="./img-post.jpg" alt="">
+    </div>
+
+    <div class="support">Quem indica a placa, o perfil e o parafuso certos evita retrabalho antes da obra começar.</div>
+    <div class="sig">Feliz Dia do Vendedor.</div>
+  </div>
+</body>
+</html>

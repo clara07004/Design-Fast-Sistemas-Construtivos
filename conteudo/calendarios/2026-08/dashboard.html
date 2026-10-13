@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Agosto 2026 — Dashboard | Fast Sistemas Construtivos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #E11B22;
+    --primary-dark: #B0121A;
+    --primary-soft: rgba(225, 27, 34, 0.08);
+    --primary-line: rgba(225, 27, 34, 0.18);
+    --secondary: #1E7A3D;
+    --franq: #B0121A;
+    --canvas: #F2F0ED;
+    --surface: #FFFFFF;
+    --ink: #1A1A1A;
+    --muted: #717578;
+    --warn: #C0392B;
+    --warm: #D69A2C;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 1920px;
+    height: 1080px;
+    font-family: 'Poppins', sans-serif;
+    color: var(--ink);
+    background: var(--canvas);
+    background-image:
+      linear-gradient(135deg, transparent 49%, var(--primary-line) 49%, var(--primary-line) 51%, transparent 51%),
+      linear-gradient(45deg, transparent 49%, var(--primary-line) 49%, var(--primary-line) 51%, transparent 51%);
+    background-size: 80px 80px;
+    background-position: 0 0, 40px 40px;
+  }
+
+  .page {
+    position: relative;
+    z-index: 1;
+    width: 1920px;
+    height: 1080px;
+    padding: 30px 52px;
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    grid-template-rows: auto 1fr;
+    gap: 18px;
+  }
+
+  .header {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--primary);
+  }
+  .header-left .eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 6px;
+  }
+  .header-left h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    text-transform: uppercase;
+  }
+  .header-left .theme {
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--muted);
+    margin-top: 8px;
+    font-style: italic;
+    max-width: 900px;
+  }
+  .header-right {
+    text-align: right;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .meta-pill {
+    background: var(--surface);
+    border: 1px solid var(--primary-line);
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .meta-pill strong { color: var(--primary); }
+
+  .calendar {
+    grid-column: 1;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: auto repeat(6, 1fr);
+    gap: 8px;
+    align-content: stretch;
+  }
+  .weekday {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: left;
+    padding: 0 0 3px 5px;
+  }
+  .day {
+    background: var(--surface);
+    border-radius: 7px;
+    border: 1px solid #E5E2DC;
+    border-left: 4px solid #E5E2DC;
+    padding: 6px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    position: relative;
+    min-height: 78px;
+    overflow: hidden;
+  }
+  .day.empty { background: transparent; border: 1px dashed rgba(0,0,0,0.08); border-left: 1px dashed rgba(0,0,0,0.08); }
+  .day.peak { border-left-color: var(--warm); }
+  .day.special { border-left-color: var(--secondary); }
+  .day.nopost { background: repeating-linear-gradient(135deg, #FAFAF8, #FAFAF8 8px, #F2F0ED 8px, #F2F0ED 16px); border-left-color: #D8D5CE; }
+  .day.done { background: #F5F8F5; border-left-color: #9BBF9B; }
+
+  .day-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .day-num { font-family: 'Anton', sans-serif; font-size: 19px; color: var(--ink); }
+  .day-post-num { font-size: 9px; font-weight: 700; color: var(--primary); letter-spacing: 0.06em; }
+  .day-tag {
+    display: inline-block; font-size: 8px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; padding: 2px 6px; border-radius: 3px; width: fit-content;
+  }
+  .tag-edu { background: var(--primary-soft); color: var(--primary-dark); }
+  .tag-vnd { background: var(--primary); color: #fff; }
+  .tag-inst { background: rgba(30, 122, 61, 0.12); color: var(--secondary); }
+  .tag-off { background: #ECE9E3; color: var(--muted); }
+  .tag-done { background: #E5F2E5; color: #2C6D14; }
+
+  .day-format { font-size: 8.5px; color: var(--muted); letter-spacing: 0.02em; }
+  .day-theme {
+    font-size: 9.5px; line-height: 1.25; color: var(--ink); margin-top: 1px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .franq-block {
+    margin-top: 3px; padding-top: 3px; border-top: 1px dashed var(--primary-line);
+    display: flex; flex-direction: column; gap: 1px;
+  }
+  .franq-tag {
+    font-size: 7.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--franq); display: flex; align-items: center; gap: 3px;
+  }
+  .franq-theme { font-size: 8.5px; line-height: 1.2; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+  .badges { position: absolute; top: 6px; right: 6px; display: flex; gap: 3px; }
+  .badge { font-size: 10px; line-height: 1; padding: 2px 4px; border-radius: 3px; background: #fff; border: 1px solid var(--primary-line); }
+  .badge.peak { background: #FFF4D6; border-color: var(--warm); }
+  .badge.done { background: #E5F2E5; border-color: #4F9A4F; color: #2C6D14; }
+
+  .sidebar { grid-column: 2; display: flex; flex-direction: column; gap: 12px; }
+  .card { background: var(--surface); border: 1px solid #E5E2DC; border-radius: 8px; padding: 15px 18px; }
+  .card h3 { font-size: 9.5px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+
+  .mix-bar { height: 13px; border-radius: 3px; overflow: hidden; display: flex; background: var(--canvas); margin-bottom: 8px; }
+  .mix-bar > div { height: 100%; }
+  .mix-bar .edu { background: var(--primary-soft); }
+  .mix-bar .vnd { background: var(--primary); }
+  .mix-bar .inst { background: var(--secondary); }
+  .mix-legend { display: flex; justify-content: space-between; font-size: 10px; color: var(--ink); }
+  .mix-legend span { display: flex; align-items: center; gap: 4px; }
+  .mix-legend .dot { width: 7px; height: 7px; border-radius: 2px; display: inline-block; }
+  .mix-legend .dot.edu { background: var(--primary-soft); border: 1px solid var(--primary); }
+  .mix-legend .dot.vnd { background: var(--primary); }
+  .mix-legend .dot.inst { background: var(--secondary); }
+
+  .stat-row { display: flex; justify-content: space-between; align-items: baseline; padding: 5px 0; border-bottom: 1px solid #F0F0EB; font-size: 11px; }
+  .stat-row:last-child { border-bottom: none; }
+  .stat-row .label { color: var(--muted); }
+  .stat-row .value { font-family: 'Anton', sans-serif; font-size: 15px; color: var(--ink); }
+
+  .list-item { padding: 6px 0; border-bottom: 1px solid #F0F0EB; font-size: 10.5px; line-height: 1.35; }
+  .list-item:last-child { border-bottom: none; }
+  .list-item .date { font-weight: 700; color: var(--primary-dark); font-size: 11px; }
+  .list-item .desc { color: var(--ink); margin-top: 1px; }
+
+  .sf-count { display: flex; align-items: baseline; gap: 8px; margin-top: 4px; }
+  .sf-count .big { font-family: 'Anton', sans-serif; font-size: 34px; color: var(--primary); }
+  .sf-count .small { font-size: 11px; color: var(--muted); }
+
+  .logo-mark {
+    width: 34px; height: 34px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    border-radius: 6px; display: flex; align-items: center; justify-content: center;
+    font-family: 'Anton', sans-serif; color: #fff; font-size: 16px; transform: skewX(-6deg);
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="header">
+    <div class="header-left">
+      <div class="eyebrow">Calendário Editorial · Fast Sistemas Construtivos</div>
+      <h1>Agosto 2026</h1>
+      <div class="theme">"Steel Frame por dentro" — o mês abre a caixa-preta do sistema que mais cresce no portfólio: o que sustenta, o que engana, o que ninguém mostra.</div>
+    </div>
+    <div class="header-right">
+      <div class="logo-mark">F</div>
+      <div class="meta-pill"><strong>32</strong> posts · 1/dia Ter–Dom + franquia Ter/Qui</div>
+      <div class="meta-pill">50% Edu · 29,2% Inst · 20,8% Vnd</div>
+    </div>
+  </header>
+
+  <section class="calendar">
+    <div class="weekday">Dom</div>
+    <div class="weekday">Seg</div>
+    <div class="weekday">Ter</div>
+    <div class="weekday">Qua</div>
+    <div class="weekday">Qui</div>
+    <div class="weekday">Sex</div>
+    <div class="weekday">Sab</div>
+
+    <!-- ROW 0 -->
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+    <div class="day done">
+      <div class="badges"><div class="badge done">✓</div></div>
+      <div class="day-head"><div class="day-num">1</div></div>
+      <span class="day-tag tag-done">Já publicado</span>
+      <div class="day-theme">Fora deste calendário (produzido antes desta rodada)</div>
+    </div>
+
+    <!-- ROW 1 -->
+    <div class="day done">
+      <div class="badges"><div class="badge done">✓</div></div>
+      <div class="day-head"><div class="day-num">2</div></div>
+      <span class="day-tag tag-done">Já publicado</span>
+      <div class="day-theme">Fora deste calendário (produzido antes desta rodada)</div>
+    </div>
+    <div class="day nopost">
+      <div class="day-head"><div class="day-num">3</div></div>
+      <span class="day-tag tag-off">Sem post</span>
+      <div class="day-theme">Segunda-feira — padrão vigente</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">4</div><div class="day-post-num">#01</div></div>
+      <span class="day-tag tag-vnd">Venda</span>
+      <div class="day-format">Estático</div>
+      <div class="day-theme">Placa RU (Placo) área molhada</div>
+      <div class="franq-block">
+        <div class="franq-tag">🏢 Franquia · Carrossel</div>
+        <div class="franq-theme">Como funciona abrir uma loja Fast</div>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">5</div><div class="day-post-num">#02</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">SF: precisão da estrutura</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">6</div><div class="day-post-num">#03</div></div>
+      <span class="day-tag tag-inst">Institucional</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">Maior rede de lojas + franquia ABF</div>
+      <div class="franq-block">
+        <div class="franq-tag">🏢 Franquia · Estático</div>
+        <div class="franq-theme">Suporte ao franqueado</div>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">7</div><div class="day-post-num">#04</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Reel</div>
+      <div class="day-theme">SF: redução de desperdício</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">8</div><div class="day-post-num">#05</div></div>
+      <span class="day-tag tag-vnd">Venda</span>
+      <div class="day-format">Estático</div>
+      <div class="day-theme">Piso vinílico Ruffino</div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="day special">
+      <div class="badges"><div class="badge">♥</div></div>
+      <div class="day-head"><div class="day-num">9</div><div class="day-post-num">#06</div></div>
+      <span class="day-tag tag-inst">Institucional</span>
+      <div class="day-format">Estático</div>
+      <div class="day-theme">Dia dos Pais + durabilidade bem projetada</div>
+    </div>
+    <div class="day nopost">
+      <div class="day-head"><div class="day-num">10</div></div>
+      <span class="day-tag tag-off">Sem post</span>
+      <div class="day-theme">Segunda-feira — padrão vigente</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">11</div><div class="day-post-num">#07</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">SF: conforto térmico e acústico</div>
+      <div class="franq-block">
+        <div class="franq-tag">🏢 Franquia · Carrossel</div>
+        <div class="franq-theme">Treinamento e operação estruturada</div>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">12</div><div class="day-post-num">#08</div></div>
+      <span class="day-tag tag-vnd">Venda</span>
+      <div class="day-format">Estático</div>
+      <div class="day-theme">Impermeabilização Quartzolit</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">13</div><div class="day-post-num">#09</div></div>
+      <span class="day-tag tag-inst">Institucional</span>
+      <div class="day-format">Estático</div>
+      <div class="day-theme">SF: carro-chefe do mix Fast</div>
+      <div class="franq-block">
+        <div class="franq-tag">🏢 Franquia · Estático</div>
+        <div class="franq-theme">Fornecedores homologados</div>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">14</div><div class="day-post-num">#10</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">SF: possibilidades de aplicação</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">15</div><div class="day-post-num">#11</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Reel</div>
+      <div class="day-theme">SF: mito do vento forte</div>
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="day">
+      <div class="day-head"><div class="day-num">16</div><div class="day-post-num">#12</div></div>
+      <span class="day-tag tag-inst">Institucional</span>
+      <div class="day-format">Estático</div>
+      <div class="day-theme">Presença nacional (rede própria + franqueada)</div>
+    </div>
+    <div class="day nopost">
+      <div class="day-head"><div class="day-num">17</div></div>
+      <span class="day-tag tag-off">Sem post</span>
+      <div class="day-theme">Segunda-feira — padrão vigente</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">18</div><div class="day-post-num">#13</div></div>
+      <span class="day-tag tag-vnd">Venda</span>
+      <div class="day-format">Estático</div>
+      <div class="day-theme">Perfis e acessórios de fixação</div>
+      <div class="franq-block">
+        <div class="franq-tag">🏢 Franquia · Estático</div>
+        <div class="franq-theme">Perfil de quem pode franquear</div>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">19</div><div class="day-post-num">#14</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">SF: comparação educativa x alvenaria</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">20</div><div class="day-post-num">#15</div></div>
+      <span class="day-tag tag-inst">Institucional</span>
+      <div class="day-format">Reel</div>
+      <div class="day-theme">Atendimento e suporte técnico</div>
+      <div class="franq-block">
+        <div class="franq-tag">🏢 Franquia · Reel</div>
+        <div class="franq-theme">Bastidores de uma unidade Fast</div>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">21</div><div class="day-post-num">#16</div></div>
+      <span class="day-tag tag-vnd">Venda</span>
+      <div class="day-format">Estático</div>
+      <div class="day-theme">SF: aço galvanizado Z275/Z350</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">22</div><div class="day-post-num">#17</div></div>
+      <span class="day-tag tag-inst">Institucional</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">FAQ da loja</div>
+    </div>
+
+    <!-- ROW 4 -->
+    <div class="day">
+      <div class="day-head"><div class="day-num">23</div><div class="day-post-num">#18</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Reel</div>
+      <div class="day-theme">SF: perfis normatizados (NBR 15253)</div>
+    </div>
+    <div class="day nopost">
+      <div class="day-head"><div class="day-num">24</div></div>
+      <span class="day-tag tag-off">Sem post</span>
+      <div class="day-theme">Segunda-feira — padrão vigente</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">25</div><div class="day-post-num">#19</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">SF: erros que comprometem (fachada)</div>
+      <div class="franq-block">
+        <div class="franq-tag">🏢 Franquia · Carrossel</div>
+        <div class="franq-theme">Oportunidades no mercado</div>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">26</div><div class="day-post-num">#20</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Reel</div>
+      <div class="day-theme">Drywall: visão geral do sistema</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">27</div><div class="day-post-num">#21</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">SF: etapas desconhecidas (projeto estrutural)</div>
+      <div class="franq-block">
+        <div class="franq-tag">🏢 Franquia · Estático</div>
+        <div class="franq-theme">Chamada pra equipe de expansão</div>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">28</div><div class="day-post-num">#22</div></div>
+      <span class="day-tag tag-inst">Institucional</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">FAQ construção a seco (iniciantes)</div>
+    </div>
+    <div class="day">
+      <div class="day-head"><div class="day-num">29</div><div class="day-post-num">#23</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Carrossel</div>
+      <div class="day-theme">SF x Drywall: as diferenças</div>
+    </div>
+
+    <!-- ROW 5 -->
+    <div class="day peak">
+      <div class="badges"><div class="badge peak">🏁</div></div>
+      <div class="day-head"><div class="day-num">30</div><div class="day-post-num">#24</div></div>
+      <span class="day-tag tag-edu">Educativo</span>
+      <div class="day-format">Reel</div>
+      <div class="day-theme">SF: componentes do sistema (fecha o mês)</div>
+    </div>
+    <div class="day nopost">
+      <div class="day-head"><div class="day-num">31</div></div>
+      <span class="day-tag tag-off">Sem post</span>
+      <div class="day-theme">Segunda-feira — padrão vigente</div>
+    </div>
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+    <div class="day empty"></div>
+
+  </section>
+
+  <aside class="sidebar">
+
+    <div class="card">
+      <h3>Mix de conteúdo (principal)</h3>
+      <div class="mix-bar">
+        <div class="edu" style="width: 50%;"></div>
+        <div class="vnd" style="width: 20.8%;"></div>
+        <div class="inst" style="width: 29.2%;"></div>
+      </div>
+      <div class="mix-legend">
+        <span><span class="dot edu"></span> EDU 50%</span>
+        <span><span class="dot vnd"></span> VND 20,8%</span>
+        <span><span class="dot inst"></span> INST 29,2%</span>
+      </div>
+      <div style="margin-top: 12px;">
+        <div class="stat-row"><span class="label">Carrosséis</span><span class="value">10</span></div>
+        <div class="stat-row"><span class="label">Posts estáticos</span><span class="value">8</span></div>
+        <div class="stat-row"><span class="label">Reels</span><span class="value">6</span></div>
+        <div class="stat-row"><span class="label">Extras de franquia</span><span class="value">8</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Steel Frame no mês</h3>
+      <div class="sf-count">
+        <div class="big">15/24</div>
+        <div class="small">posts principais (62,5%) — 15 ângulos distintos, sem repetição</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Data especial ♥</h3>
+      <div class="list-item">
+        <div class="date">09/08 (Dom)</div>
+        <div class="desc">Dia dos Pais — abordagem própria (durabilidade/família), sem homenagem genérica</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Sáb/Dom — agendar 🕐</h3>
+      <div class="list-item">
+        <div class="desc">08, 09, 15, 16, 22, 23, 29, 30/08 — publicar via <code>/publicar-social-unity --agendar</code></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Fora deste calendário</h3>
+      <div class="list-item">
+        <div class="desc">01 e 02/08 — já publicados antes desta rodada</div>
+      </div>
+      <div class="list-item">
+        <div class="desc">03, 10, 17, 24, 31/08 — segundas-feiras, sem post principal (padrão vigente)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Validações pendentes</h3>
+      <div class="list-item">
+        <div class="desc">Número de lojas (post #03, 06/08) e specs Ruffino (post #05, 08/08)</div>
+      </div>
+      <div class="list-item">
+        <div class="desc">Footage real de unidade franqueada (F6, 20/08)</div>
+      </div>
+      <div class="list-item">
+        <div class="desc">Tom do post de Dia dos Pais (#06, 09/08)</div>
+      </div>
+    </div>
+
+  </aside>
+
+</div>
+</body>
+</html>

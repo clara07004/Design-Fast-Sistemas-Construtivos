@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: 62% 38%; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.65) 42%, rgba(10,10,10,0.18) 70%, rgba(10,10,10,0.50) 100%);
+  }
+  .chevron {
+    position:absolute; bottom:-100px; left:-100px; width:320px; height:320px;
+    background:linear-gradient(135deg, #E11B22 0%, #7D1715 100%);
+    transform:rotate(45deg);
+    box-shadow: inset -6px -6px 14px rgba(0,0,0,0.35), inset 6px 6px 14px rgba(255,255,255,0.12);
+    z-index:1;
+  }
+  .logo { position:absolute; top:56px; left:56px; height:52px; z-index:2; }
+  .content { position:absolute; left:0; right:0; bottom:0; padding:0 64px 96px 64px; z-index:2; }
+  .tagline {
+    font-family:'Poppins',sans-serif; font-weight:700; font-size:16px; letter-spacing:0.22em;
+    color:#E11B22; text-transform:uppercase; margin-bottom:18px;
+  }
+  .title { font-family:'Anton',sans-serif; font-size:64px; line-height:1.14; color:#FFFFFF; letter-spacing:0.008em; }
+  .title .accent { color:#E11B22; }
+  .dash { width:110px; height:8px; background:#E11B22; border-radius:4px; margin:22px 0 26px 0; }
+  .support-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:27px; line-height:1.45; color:rgba(255,255,255,0.90); max-width:850px; margin-bottom:36px; }
+  .cta-bar {
+    display:flex; align-items:center; gap:16px;
+    background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.35);
+    border-radius:9999px; padding:16px 26px; width:fit-content;
+  }
+  .cta-icon {
+    width:40px; height:40px; border-radius:50%; background:#E11B22;
+    display:flex; align-items:center; justify-content:center; color:#fff; font-size:18px; font-weight:700;
+  }
+  .cta-text { font-family:'Poppins',sans-serif; font-weight:700; font-size:22px; color:#FFFFFF; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-post-raw.jpg" alt="">
+    <div class="overlay"></div>
+    <div class="chevron"></div>
+    <img class="logo" src="../../../../marca/logos/logo-branco.png" alt="Fast">
+    <div class="content">
+      <div class="tagline">Franquia Fast</div>
+      <div class="title">SUPORTE EM CADA ETAPA.<br><span class="accent">DO PRIMEIRO DIA EM DIANTE.</span></div>
+      <div class="dash"></div>
+      <div class="support-text">Comercial, operacional e de marketing: o franqueado Fast não decide sozinho como tocar a loja. A rede acompanha, com método validado em toda a operação.</div>
+      <div class="cta-bar">
+        <div class="cta-icon">→</div>
+        <div class="cta-text">Agende uma conversa estratégica</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

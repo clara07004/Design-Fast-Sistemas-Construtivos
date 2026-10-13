@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 35%; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.55) 45%, rgba(10,10,10,0.08) 70%);
+  }
+  .badge {
+    position:absolute; top:80px; left:64px; z-index:1;
+    display:inline-block; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.4);
+    border-radius:9999px; padding:10px 22px;
+    font-family:'Poppins',sans-serif; font-weight:700; font-size:15px; letter-spacing:0.1em; color:#FFFFFF; text-transform:uppercase;
+  }
+  .content { position:absolute; left:64px; right:64px; bottom:96px; z-index:1; }
+  .title { font-family:'Anton',sans-serif; font-size:70px; line-height:1.18; letter-spacing:0.015em; color:#FFFFFF; }
+  .title .accent { color:#E11B22; }
+  .dash { width:100px; height:7px; background:#E11B22; border-radius:4px; margin:20px 0 26px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:29px; line-height:1.5; color:rgba(255,255,255,0.92); max-width:860px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide04.jpg" alt="">
+    <div class="overlay"></div>
+    <div class="badge">AS OPÇÕES</div>
+    <div class="content">
+      <div class="title">TRÊS TIPOS DE <span class="accent">LÃ</span></div>
+      <div class="dash"></div>
+      <div class="body-text">A Fast trabalha com três tipos de lã pra esse recheio: lã de vidro, a mais comum, em rolo; lã de rocha, mais densa e com isolamento maior; e lã de PET, feita de garrafa PET reciclada. A escolha certa depende do projeto e do nível de isolamento que a obra precisa.</div>
+    </div>
+  </div>
+</body>
+</html>

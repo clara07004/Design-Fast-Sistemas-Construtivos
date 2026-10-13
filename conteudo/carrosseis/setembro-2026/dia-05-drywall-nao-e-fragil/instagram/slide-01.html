@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; background:#191A1A; overflow:hidden; }
+  .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: 38% 40%; }
+
+  .top-scrim { position:absolute; top:0; left:0; width:1080px; height:260px; background:linear-gradient(to bottom, rgba(10,9,8,0.55) 0%, rgba(10,9,8,0) 100%); }
+  .scrim { position:absolute; left:0; bottom:0; width:1080px; height:1000px; background:linear-gradient(to top, rgba(15,14,13,0.96) 0%, rgba(15,14,13,0.86) 34%, rgba(15,14,13,0.28) 74%, rgba(15,14,13,0) 100%); }
+
+  .logo { position:absolute; top:44px; left:48px; height:38px; z-index:3; }
+
+  .content { position:absolute; left:64px; right:64px; bottom:170px; z-index:2; }
+  .headline { font-family:'Anton', sans-serif; font-weight:400; font-size:64px; line-height:1.2; letter-spacing:0.015em; text-transform:uppercase; color:#FFFFFF; max-width:900px; }
+  .headline .hl { background:#D21217; padding:2px 12px; display:inline-block; }
+  .tracinho { width:80px; height:9px; background:#D21217; margin-top:26px; }
+  .subheadline { font-family:'Poppins',sans-serif; font-weight:600; font-size:29px; line-height:1.4; color:#EAEAEA; margin-top:26px; max-width:780px; }
+
+  .arrasta { position:absolute; bottom:44px; left:64px; z-index:3; border:2px solid #FFFFFF; border-radius:9999px; padding:10px 22px 10px 26px; display:flex; align-items:center; gap:8px; font-family:'Poppins',sans-serif; font-weight:700; font-size:16px; color:#FFFFFF; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="./img-slide01.jpg" alt="">
+    <div class="top-scrim"></div>
+    <div class="scrim"></div>
+    <img class="logo" src="../../../../../marca/logos/logo-branco.png" alt="Fast Sistemas Construtivos">
+    <div class="content">
+      <div class="headline">Você confiaria nessa <span class="hl">parede</span> do jeito que ela tá?</div>
+      <div class="tracinho"></div>
+      <div class="subheadline">Spoiler: ela já tá mais forte do que parece.</div>
+    </div>
+    <div class="arrasta">Arrasta ▶</div>
+  </div>
+</body>
+</html>

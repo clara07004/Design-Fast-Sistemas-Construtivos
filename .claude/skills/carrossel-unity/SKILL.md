@@ -18,7 +18,7 @@ description: >
 - **Playwright CLI:** renderização via `npx playwright screenshot`
 - **Node.js:** já instalado (v24.15.0). PATH: `C:\Program Files\nodejs`
 - **Browser do Playwright:** se o render falhar com `Executable doesn't exist`, instalar o navegador uma vez: `npx.cmd playwright install chromium`
-- **Geração de imagem (default):** `.claude/skills/gpt-image2-unity/gerar-imagem.py` + `credentials/openai_key.txt`
+- **Geração de imagem (default):** `.claude/skills/gpt-image2-unity/gerar-imagem.py` + `credentials-FAST/openai_key.txt`
 - **Geração de imagem (fallback):** `.claude/skills/nanobanana-unity/` (Gemini, grátis — se GPT falhar)
 
 ## Comando de renderização (Windows)
@@ -156,7 +156,7 @@ python ".claude/skills/gpt-image2-unity/gerar-imagem.py" "PROMPT" "conteudo/carr
 
 - Avisar o usuário que cada imagem leva 60-180s
 - Se o script falhar (exit code ≠ 0):
-  - Verificar se `credentials/openai_key.txt` existe — se não, pedir pro usuário adicionar
+  - Verificar se `credentials-FAST/openai_key.txt` existe — se não, pedir pro usuário adicionar
   - Se a key existe mas falhou (quota/erro): avisar e oferecer fallback Nanobanana
   - **Fallback Nanobanana:** usar `.claude/skills/nanobanana-unity/` com o mesmo prompt (se a skill estiver instalada)
   - Se Nanobanana também não estiver disponível: prosseguir sem imagem nesse slide, avisar o usuário

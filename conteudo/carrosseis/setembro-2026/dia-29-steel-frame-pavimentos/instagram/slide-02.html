@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#111; }
+
+  .photo { position:absolute; inset:0; width:1080px; height:1350px; }
+  .photo img { width:1080px; height:1350px; object-fit:cover; object-position:50% 42%; }
+
+  .bottom-shade {
+    position:absolute; left:0; right:0; bottom:0; width:1080px; height:460px;
+    background: linear-gradient(to top, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0) 100%);
+  }
+
+  .badge {
+    position:absolute; left:64px; bottom:348px; z-index:4;
+    display:flex; align-items:center; gap:10px;
+    background:#191A1A; border-radius:9999px; padding:10px 20px;
+  }
+  .badge .check { color:#FFFFFF; font-size:18px; }
+  .badge .label { font-family:'Poppins'; font-weight:700; font-size:18px; color:#FFFFFF; letter-spacing:0.02em; }
+
+  .card {
+    position:absolute; left:64px; right:64px; bottom:88px; z-index:3;
+    background:#F5F4F2;
+    background-image: radial-gradient(#00000010 1.4px, transparent 1.4px);
+    background-size: 24px 24px;
+    border-radius:28px;
+    padding:44px 60px 52px 60px;
+    box-shadow: 0 28px 60px rgba(0,0,0,0.38);
+  }
+  .setup {
+    font-family:'Poppins'; font-weight:600; font-size:28px; line-height:1.35; color:#3C3C3B;
+  }
+  .punch {
+    font-family:'Anton'; font-weight:700; font-size:50px; line-height:1.16; color:#191A1A;
+    text-transform:uppercase; letter-spacing:0.012em; margin-top:14px;
+  }
+  .punch .hl { color:#D21217; }
+  .dash { width:74px; height:9px; background:#D21217; margin-top:20px; border-radius:2px; }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-slide02.jpg"></div>
+  <div class="bottom-shade"></div>
+  <div class="badge"><span class="check">&#10003;</span><span class="label">NBR 16970-1</span></div>
+  <div class="card">
+    <div class="setup">O enquadramento simplificado da norma vai só até aqui.</div>
+    <div class="punch">COBRE ATÉ <span class="hl">2 PAVIMENTOS</span>, RESIDENCIAL OU NÃO.</div>
+    <div class="dash"></div>
+  </div>
+</body>
+</html>

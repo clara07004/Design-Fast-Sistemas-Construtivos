@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.48) 44%, rgba(10,10,10,0.06) 68%);
+  }
+  .chevron {
+    position:absolute; bottom:-70px; right:-70px; width:220px; height:220px;
+    background:linear-gradient(135deg, #E11B22 0%, #7D1715 100%);
+    transform:rotate(45deg);
+    box-shadow: inset -4px -4px 10px rgba(0,0,0,0.3), inset 4px 4px 10px rgba(255,255,255,0.12);
+    z-index:1;
+  }
+  .content { position:absolute; left:64px; right:64px; bottom:96px; z-index:2; }
+  .title {
+    display:inline-block; background:rgba(10,10,10,0.55); padding:10px 18px; border-radius:8px;
+    font-family:'Anton',sans-serif; font-size:66px; line-height:1.15; color:#FFFFFF; letter-spacing:0.015em;
+  }
+  .title .accent { color:#E11B22; }
+  .dash { width:110px; height:8px; background:#E11B22; border-radius:4px; margin:22px 0 26px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:28px; line-height:1.5; letter-spacing:0.005em; color:rgba(255,255,255,0.92); max-width:850px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide02.jpg" alt="">
+    <div class="overlay"></div>
+    <div class="chevron"></div>
+    <div class="content">
+      <div class="title">QUEM SUSTENTA A<br><span class="accent">OBRA É O AÇO.</span></div>
+      <div class="dash"></div>
+      <div class="body-text">A integridade de uma edificação em Steel Frame vem da estrutura de perfis de aço galvanizado, dimensionada especificamente pra cada projeto. O fechamento, seja qual for, nunca tem função estrutural.</div>
+    </div>
+  </div>
+</body>
+</html>

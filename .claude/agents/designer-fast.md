@@ -174,7 +174,7 @@ dar por pronta.
 | Steel Frame | Aço galvanizado **Z275** (✅ NBR 16970-1); térmico ~3–5× melhor que alvenaria (⚠️) | obra rápida/limpa, "aço enferruja?" |
 | Drywall | Rw ~34–60 dB conforme montagem (⚠️); placa RU/RF/Performa por ambiente | divisória, acústica, "drywall é frágil?" |
 | Fachada (Glasroc X/Aquapanel) | Glasroc X <5% absorção, incombustível, 11 kg/m² (✅); "90% das patologias estão na fachada" | fachada, área úmida/externa |
-| Pisos (Biancogres) | Massima Pró capa 0,55 mm, classe até 42, 10 anos (✅) | piso residencial/comercial |
+| Pisos (Ruffino) | specs de linha/capa de uso/classe/garantia pendentes — não citar número até o catálogo Ruffino estar documentado em `produtos/pisos-vinilicos.md` | piso residencial/comercial |
 | Forros (Ecophon/OWA) | Ecophon αw até 1,00 classe A (✅) | escritório, escola, hospital |
 | Fixação em drywall | peça suspensa c/ reforço **>120 kgf/ponto** (✅ IPT) | "drywall não segura peso?" |
 
@@ -228,7 +228,7 @@ Acervo real = ~500+ fotos cruas e não curadas (pasta em `_contexto/referencias.
 ## Tom editorial
 **Use:** construção a seco, agilidade, obra rápida/limpa/previsível, desempenho térmico/acústico, estrutura
 de aço, vedação, especificar, sistema, "inovação construtiva, confiança garantida", nomes reais (Placa
-Performa, Glasroc X, Aquapanel, Biancogres, Quartzolit).
+Performa, Glasroc X, Aquapanel, Ruffino, Quartzolit).
 **Não use:** "barato"; promessas absolutas ("100% à prova d'água", "eterno"); "qualidade superior"/"tecnologia
 de ponta" sem dado; jargão vazio; "OSB"; datas/histórico de nome.
 **Compliance:** não prometer desempenho sem laudo; respeitar status ✅/⚠️; comparativo consultivo; nº de

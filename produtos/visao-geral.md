@@ -13,14 +13,14 @@ Sistemas construtivos a seco (drywall, steel frame, acústica) e todo o material
 | Departamento | Arquivo | Destaques |
 |---|---|---|
 | Drywall (sistema, perfis, placas internas, acessórios) | [sistema-drywall.md](sistema-drywall.md) | Placas ST/RU/RF/Safeboard/Performa/4PRO; montantes/guias 48-70-90; F530; Placomix |
-| Steel Frame e fechamentos externos | [steel-frame.md](steel-frame.md) | Montantes M90/M140; Glasroc X; cimentícia; Aquapanel; casas/galpões |
+| Steel Frame e fechamentos externos | [steel-frame.md](steel-frame.md) | Montantes M90/M140; Glasroc X; cimentícia; casas/galpões |
 | Forros | [forros.md](forros.md) | Modular (T15/T24), acústico (Ecophon), PVC, gesso, isopor |
-| Pisos vinílicos (Biancogres) | [pisos-vinilicos.md](pisos-vinilicos.md) | 7 linhas, residencial e comercial, garantia até 10 anos |
+| Pisos vinílicos (Ruffino) | [pisos-vinilicos.md](pisos-vinilicos.md) | residencial e comercial — linhas e garantia pendentes de catálogo real |
 | Quartzolit (argamassas, rejuntes, impermeabilizantes) | [quartzolit.md](quartzolit.md) | Cimentcola, rejuntes, impermeabilizantes, sistema piso vinílico |
 | Telhas e coberturas | [telhas-e-coberturas.md](telhas-e-coberturas.md) | Brasilit CRFS, TC Shingle, mantas e acessórios |
 | Acessórios, fixações, portas e ferramentas | [acessorios-fixacoes-ferramentas.md](acessorios-fixacoes-ferramentas.md) | Parafusos, buchas/chumbadores, G-DOOR, ferramentas de instalação |
 | Portas (Sincol) | [portas.md](portas.md) | Linha comercial de portas prontas |
-| Normas e desempenho | [normas-desempenho.md](normas-desempenho.md) | Valores reais de ensaio (Glasroc X, Aquapanel, classes de piso) |
+| Normas e desempenho | [normas-desempenho.md](normas-desempenho.md) | Valores reais de ensaio (Glasroc X, classes de piso) |
 | Desempenho detalhado (laudos IPT) | [desempenho-detalhado.md](desempenho-detalhado.md) | Laudos reais testados: fogo (30/45/60min), acústica, cargas |
 | Base normativa ABNT | [base-normativa-abnt.md](base-normativa-abnt.md) | Conceito central: integridade = aço; fechamento = vedação |
 | Certificações | [certificacoes.md](certificacoes.md) | ABF, aço galvanizado, sustentabilidade |
@@ -36,9 +36,9 @@ No sistema a seco a **estrutura de aço é o "esqueleto"** e garante a integrida
 | Aço galvanizado (perfis) | Estrutura / esqueleto | Montantes e guias; garante a integridade |
 | Lã (vidro / rocha / PET) | Isolamento termoacústico | O "recheio"; conforto térmico e acústico |
 | Placa de gesso acartonado | Fechamento interno (vedação) | ST/RU/RF/Safeboard/Performa/4PRO |
-| Placa cimentícia / Glasroc X / Aquapanel | Fechamento externo (vedação) | Fachada, área úmida, exposição a intempérie |
+| Placa cimentícia / Glasroc X | Fechamento externo (vedação) | Fachada, área úmida, exposição a intempérie |
 | Massa + fita | Tratamento de junta / acabamento | Placomix, fitas papel/telada |
-| Piso vinílico (Biancogres) | Revestimento de piso | Réguas madeira / placas cimento |
+| Piso vinílico (Ruffino) | Revestimento de piso | Réguas madeira / placas cimento |
 | Argamassa/rejunte/impermeabilizante (Quartzolit) | Assentamento e proteção | ACI/ACII/ACIII, mantas |
 
 ## Sustentabilidade

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#111; }
+
+  .photo { position:absolute; inset:0; width:1080px; height:1350px; }
+  .photo img { width:1080px; height:1350px; object-fit:cover; object-position:38% 42%; }
+
+  .badge {
+    position:absolute; top:64px; right:64px; z-index:4;
+    display:flex; align-items:center; gap:10px;
+    background:#FFCE00; border-radius:9999px; padding:10px 20px;
+  }
+  .badge .label { font-family:'Poppins'; font-weight:700; font-size:18px; color:#191A1A; letter-spacing:0.02em; }
+
+  .box {
+    position:absolute; left:64px; bottom:90px; max-width:680px; z-index:3;
+    background:rgba(8,8,8,0.78); border-radius:22px;
+    padding:44px 50px 48px 44px;
+    border-left:8px solid #D21217;
+  }
+  .setup {
+    font-family:'Poppins'; font-weight:600; font-size:28px; line-height:1.35; color:#EAEAEA;
+  }
+  .punch {
+    font-family:'Anton'; font-weight:700; font-size:46px; line-height:1.2; color:#FFFFFF;
+    text-transform:uppercase; letter-spacing:0.012em; margin-top:16px;
+  }
+  .hlbox {
+    display:inline-block; background:#D21217; color:#FFFFFF;
+    font-family:'Anton'; font-weight:700; font-size:46px; line-height:1.18;
+    text-transform:uppercase; letter-spacing:0.012em;
+    padding:8px 16px; border-radius:6px; margin-top:6px;
+  }
+  .footnote {
+    font-family:'Poppins'; font-weight:400; font-size:20px; line-height:1.4; color:#BCBCBC;
+    margin-top:22px; max-width:560px;
+  }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-slide04.jpg"></div>
+  <div class="badge"><span class="label">&#9888; PRÁTICA DE MERCADO</span></div>
+  <div class="box">
+    <div class="setup">Com projeto estrutural calculado por engenheiro,</div>
+    <div class="punch">O STEEL FRAME PURO VAI ATÉ</div>
+    <div class="hlbox">5 PAVIMENTOS</div>
+    <div class="footnote">As duas limitações que pesam a cada andar a mais: ação do vento nos perfis leves e flambagem sob carga acumulada.</div>
+  </div>
+</body>
+</html>

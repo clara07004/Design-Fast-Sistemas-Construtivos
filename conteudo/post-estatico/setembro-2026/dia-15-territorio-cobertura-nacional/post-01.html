@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+</style>
+</head>
+<body>
+<div style="position:relative;width:1080px;height:1350px;overflow:hidden;background:#191A1A;">
+
+  <!-- foto de fundo full-bleed -->
+  <img src="./img-post.jpg" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center top;">
+
+  <!-- overlay gradiente, texto na base -->
+  <div style="position:absolute; inset:0; background:linear-gradient(to top,
+    rgba(10,10,10,0.95) 0%,
+    rgba(10,10,10,0.80) 32%,
+    rgba(20,20,20,0.30) 62%,
+    rgba(0,0,0,0.35) 100%
+  );"></div>
+
+  <!-- vinheta escura no topo pra dar contraste ao logo -->
+  <div style="position:absolute; top:0; left:0; width:100%; height:260px; background:linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 100%);"></div>
+
+  <!-- logo topo-esquerda -->
+  <img src="../../../../marca/logos/logo-branco.png" style="position:absolute; top:64px; left:64px; height:48px; object-fit:contain; z-index:3;">
+
+  <!-- selo ABF, topo-direita -->
+  <div style="position:absolute; top:64px; right:64px; z-index:3; background:#D21217; padding:10px 20px; border-radius:8px;">
+    <span style="font-family:'Poppins'; font-weight:700; font-size:20px; color:#FFFFFF; letter-spacing:0.02em;">CERTIFICADA ABF</span>
+  </div>
+
+  <!-- bloco de texto na base -->
+  <div style="position:absolute; left:0; bottom:0; width:1080px; padding:0 64px 88px 64px; z-index:2;">
+    <div style="font-family:'Poppins'; font-weight:700; font-size:24px; color:#FFCE00; letter-spacing:0.04em; margin-bottom:20px;">
+      FAST FRANCHISING
+    </div>
+    <div style="font-family:'Anton'; font-size:74px; line-height:1.15; letter-spacing:0.01em; color:#FFFFFF; text-transform:uppercase;">
+      A FAST JÁ NÃO CABE EM <span style="color:#D21217;">UM ESTADO SÓ</span>
+    </div>
+    <div style="width:90px; height:8px; background:#D21217; margin-top:28px;"></div>
+    <div style="font-family:'Poppins'; font-weight:400; font-size:29px; line-height:1.4; color:#EAEAEA; margin-top:30px; max-width:900px;">
+      Maior rede de franquias certificada ABF do setor, crescendo em todo o Brasil.
+    </div>
+    <div style="margin-top:40px; display:inline-block; border:2px solid #FFFFFF; border-radius:9999px; padding:16px 36px;">
+      <span style="font-family:'Poppins'; font-weight:700; font-size:22px; color:#FFFFFF;">Agende uma conversa estratégica</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

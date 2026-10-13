@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.46) 44%, rgba(10,10,10,0.05) 66%);
+  }
+  .content { position:absolute; left:64px; right:64px; bottom:96px; z-index:1; }
+  .title { font-family:'Anton',sans-serif; font-size:66px; line-height:1.05; color:#FFFFFF; }
+  .title .accent { color:#E11B22; }
+  .dash { width:110px; height:8px; background:#E11B22; border-radius:4px; margin:22px 0 26px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:27px; line-height:1.5; color:rgba(255,255,255,0.92); max-width:840px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide02.jpg" alt="">
+    <div class="overlay"></div>
+    <div class="content">
+      <div class="title">NÃO É A ESTRUTURA<br>QUE FALHA. <span class="accent">É O FECHAMENTO.</span></div>
+      <div class="dash"></div>
+      <div class="body-text">Levantamentos de patologias em steel frame apontam algo recorrente: 90% dos problemas registrados em obra aparecem na fachada, no sistema de fechamento externo mal executado.</div>
+    </div>
+  </div>
+</body>
+</html>

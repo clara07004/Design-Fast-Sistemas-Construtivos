@@ -15,7 +15,7 @@ Uso:
 
 Formato de data/hora: DD/MM/AAAA HH:MM (fuso horário local do sistema)
 
-Credenciais esperadas em credentials/ (raiz do projeto):
+Credenciais esperadas em credentials-FAST/ (raiz do projeto):
   meta_access_token.txt  — token de acesso Meta (long-lived, válido 60 dias)
   meta_ig_user_id.txt    — ID do usuário Instagram Business/Creator
   imgbb_api_key.txt      — chave da API imgbb para hospedar imagens publicamente
@@ -50,12 +50,12 @@ IMGBB_API = "https://api.imgbb.com/1/upload"
 def ler_credencial(nome_arquivo: str) -> str:
     caminho = CREDENTIALS_DIR / nome_arquivo
     if not caminho.exists():
-        print(f"ERRO: credencial não encontrada: credentials/{nome_arquivo}", file=sys.stderr)
-        print(f"  Crie o arquivo com o valor correspondente em credentials/.", file=sys.stderr)
+        print(f"ERRO: credencial não encontrada: credentials-FAST/{nome_arquivo}", file=sys.stderr)
+        print(f"  Crie o arquivo com o valor correspondente em credentials-FAST/.", file=sys.stderr)
         sys.exit(2)
     valor = caminho.read_text(encoding="utf-8").strip()
     if not valor or valor.startswith("PREENCHER"):
-        print(f"ERRO: credentials/{nome_arquivo} não foi preenchido.", file=sys.stderr)
+        print(f"ERRO: credentials-FAST/{nome_arquivo} não foi preenchido.", file=sys.stderr)
         sys.exit(2)
     return valor
 

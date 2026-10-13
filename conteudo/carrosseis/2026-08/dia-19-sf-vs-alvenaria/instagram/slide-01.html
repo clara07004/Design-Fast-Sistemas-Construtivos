@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+</style>
+</head>
+<body>
+<div style="position:relative;width:1080px;height:1350px;overflow:hidden;background:#F5F4F2;">
+
+  <!-- foto única, corte diagonal, dissolve pra off-white -->
+  <div style="position:absolute;top:0;right:0;width:520px;height:1350px;clip-path:polygon(15% 0, 100% 0, 100% 100%, 0% 100%);overflow:hidden;">
+    <img src="./img-slide01-sf.jpg" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:32% 62%;">
+    <div style="position:absolute;inset:0;background:linear-gradient(100deg, rgba(245,244,242,0.95) 0%, rgba(245,244,242,0) 16%);"></div>
+  </div>
+
+  <!-- losango vermelho biselado na costura -->
+  <div style="position:absolute;right:-40px;top:600px;width:120px;height:120px;background:linear-gradient(135deg,#D21217,#7D1715);transform:rotate(45deg);box-shadow:0 8px 24px rgba(0,0,0,0.25);z-index:2;"></div>
+
+  <!-- logo topo-esquerda -->
+  <img src="../../../../../marca/logos/logo-cor.png" style="position:absolute;top:64px;left:64px;height:68px;object-fit:contain;z-index:3;">
+
+  <!-- headline -->
+  <div style="position:absolute;left:64px;width:480px;top:50%;transform:translateY(-52%);z-index:3;">
+    <div style="font-family:'Anton',sans-serif;font-size:58px;line-height:1.22;letter-spacing:0.015em;color:#191A1A;text-transform:uppercase;">
+      O COMPARATIVO<br>ENTRE STEEL<br>FRAME VS<br>ALVENARIA
+    </div>
+    <div style="font-family:'Anton',sans-serif;font-size:58px;line-height:1.22;letter-spacing:0.015em;color:#D21217;text-transform:uppercase;margin-top:6px;">
+      QUE NINGUÉM<br>TE CONTOU.
+    </div>
+    <div style="width:110px;height:10px;background:#D21217;margin-top:28px;border-radius:4px;"></div>
+    <div style="font-family:'Poppins',sans-serif;font-weight:400;font-size:28px;line-height:1.4;color:#3C3C3B;margin-top:24px;">
+      Não é sobre qual é mais barato.
+    </div>
+  </div>
+
+  <!-- cue arrasta -->
+  <div style="position:absolute;bottom:64px;left:64px;display:inline-flex;align-items:center;gap:14px;z-index:3;">
+    <div style="width:44px;height:44px;border-radius:50%;background:#D21217;display:flex;align-items:center;justify-content:center;">
+      <span style="color:#fff;font-size:18px;">&#9654;</span>
+    </div>
+    <span style="font-family:'Poppins',sans-serif;font-weight:600;font-size:24px;color:#191A1A;">Arrasta</span>
+  </div>
+
+</div>
+</body>
+</html>

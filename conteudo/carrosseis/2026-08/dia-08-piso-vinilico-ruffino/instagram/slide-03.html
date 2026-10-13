@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:saturate(0.55) brightness(0.55); }
+  .tint { position:absolute; inset:0; background:linear-gradient(180deg, rgba(25,26,26,0.55) 0%, rgba(25,26,26,0.78) 100%); }
+
+  .logo { position:absolute; top:64px; left:64px; height:44px; z-index:5; }
+
+  .title-block { position:absolute; top:150px; left:64px; right:64px; z-index:5; }
+  .eyebrow-free-title {
+    font-family:'Anton',sans-serif; font-size:58px; line-height:1.15; color:#FFFFFF; text-transform:uppercase;
+  }
+  .eyebrow-free-title .accent { color:#D21217; }
+  .rule { width:70px; height:7px; background:#FFCE00; margin-top:22px; border-radius:2px; }
+  .lead {
+    font-family:'Poppins',sans-serif; font-weight:600; font-size:25px; color:#EAEAEA; margin-top:24px; width:820px; line-height:1.4;
+  }
+
+  .cards { position:absolute; left:60px; right:60px; top:580px; bottom:90px; display:flex; gap:24px; z-index:5; }
+  .card {
+    flex:1; background:#F5F4F2; border-radius:22px; padding:38px 28px; text-align:left;
+    box-shadow:0 24px 48px rgba(0,0,0,0.4); display:flex; flex-direction:column;
+  }
+  .card .name { font-family:'Anton',sans-serif; font-size:36px; color:#191A1A; text-transform:uppercase; margin-bottom:14px; }
+  .card .use-tag {
+    display:inline-block; background:#D21217; color:#fff; font-family:'Poppins',sans-serif; font-weight:700;
+    font-size:14px; padding:6px 14px; border-radius:9999px; margin-bottom:24px; letter-spacing:0.02em; align-self:flex-start;
+  }
+  .card .desc {
+    font-family:'Poppins',sans-serif; font-weight:400; font-size:18px; color:#3C3C3B; line-height:1.4; margin-bottom:auto; padding-bottom:24px;
+  }
+  .card .divider { width:100%; height:1px; background:#D8D5D0; margin-bottom:20px; }
+  .card .label { font-family:'Poppins',sans-serif; font-weight:700; font-size:14px; color:#717578; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;}
+  .card .value { font-family:'Poppins',sans-serif; font-weight:600; font-size:21px; color:#191A1A; line-height:1.3; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./textura-piso.jpg">
+    <div class="tint"></div>
+
+    <img class="logo" src="../../../../../marca/logos/logo-branco.png">
+
+    <div class="title-block">
+      <div class="eyebrow-free-title">Cada ambiente<br>pede uma <span class="accent">LINHA</span></div>
+      <div class="rule"></div>
+      <div class="lead">Da casa ao ambiente comercial pesado, a Ruffino tem uma linha com a garantia certa pra cada uso.</div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="name">Sofisticato</div>
+        <div class="use-tag">Uso moderado</div>
+        <div class="desc">Pra residências e quartos de hotel. Entrada elegante e acessível na linha Ruffino.</div>
+        <div class="divider"></div>
+        <div class="label">Garantia</div>
+        <div class="value">10 anos residencial</div>
+      </div>
+      <div class="card">
+        <div class="name">Nobile</div>
+        <div class="use-tag">Uso geral</div>
+        <div class="desc">Pra consultórios e escritórios. Aguenta a rotina mais pesada do dia a dia.</div>
+        <div class="divider"></div>
+        <div class="label">Garantia</div>
+        <div class="value">10 anos residencial<br>5 anos comercial</div>
+      </div>
+      <div class="card">
+        <div class="name">Bravo</div>
+        <div class="use-tag">Uso pesado</div>
+        <div class="desc">Pra tráfego intenso, do comercial ao industrial leve.</div>
+        <div class="divider"></div>
+        <div class="label">Garantia</div>
+        <div class="value">10 anos residencial<br>10 anos comercial</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

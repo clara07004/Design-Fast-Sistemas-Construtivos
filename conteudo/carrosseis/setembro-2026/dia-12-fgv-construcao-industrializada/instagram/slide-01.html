@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; background:#191A1A; font-family:'Poppins',sans-serif; position:relative; }
+
+  .photo { position:absolute; inset:0; width:1080px; height:1350px; }
+  .photo img { width:100%; height:100%; object-fit:cover; object-position: 38% 50%; }
+  .photo::after { content:""; position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(15,15,15,0.40) 0%, rgba(15,15,15,0.0) 32%); }
+  .photo::before { content:""; position:absolute; top:0; left:0; right:0; height:220px; z-index:1;
+    background:linear-gradient(to bottom, rgba(15,15,15,0.45) 0%, rgba(15,15,15,0.0) 100%); }
+
+  .diamond { position:absolute; top:64px; right:64px; width:56px; height:56px;
+    background:linear-gradient(135deg, #D21217 0%, #7D1715 100%); transform:rotate(45deg); z-index:3;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3); }
+
+  .logo { position:absolute; top:56px; left:64px; z-index:3; filter: drop-shadow(0 2px 10px rgba(0,0,0,0.45)); }
+  .logo img { height:70px; object-fit:contain; }
+
+  .swipe { position:absolute; top:872px; right:64px; z-index:3; }
+  .swipe-pill { display:flex; align-items:center; gap:10px; border:2px solid #FFFFFF; border-radius:9999px; padding:12px 22px;
+    background:rgba(25,26,26,0.35); backdrop-filter: blur(2px); }
+  .swipe-circle { width:26px; height:26px; border-radius:50%; background:#D21217; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .swipe-circle span { color:#fff; font-size:14px; font-weight:700; }
+  .swipe-text { font-family:'Poppins'; font-weight:700; font-size:20px; color:#FFFFFF; letter-spacing:0.02em; }
+
+  .card { position:absolute; left:40px; right:40px; bottom:44px; z-index:2;
+    background:#F5F4F2; border-radius:28px; padding: 56px 56px 52px 56px;
+    box-shadow: 0 -12px 40px rgba(0,0,0,0.25); }
+
+  .headline { font-family:'Anton'; font-size:46px; line-height:1.22; letter-spacing:0.01em;
+    color:#191A1A; text-transform:uppercase; }
+  .headline span { color:#1E7A3D; }
+
+  .rule { width:100px; height:8px; background:#D21217; margin: 26px 0 26px 0; }
+
+  .sub { font-family:'Poppins'; font-weight:600; font-size:30px; line-height:1.4; color:#191A1A; }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-slide01.jpg" alt=""></div>
+
+  <div class="diamond"></div>
+  <div class="logo"><img src="../../../../../marca/logos/logo-branco.png" alt="Fast Sistemas Construtivos"></div>
+
+  <div class="swipe">
+    <div class="swipe-pill">
+      <div class="swipe-circle"><span>▶</span></div>
+      <div class="swipe-text">ARRASTA</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="headline">Qual sistema construtivo <span>mais cresceu</span> no Brasil no último ano?</div>
+    <div class="rule"></div>
+    <div class="sub">Um índice novo da FGV Ibre traz a resposta, e ela pode te surpreender.</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; background:#191A1A; overflow:hidden; }
+  .photo { position:absolute; inset:0; width:130%; height:130%; object-fit:cover; object-position: 88% 15%; left:-15%; top:-10%; }
+  .scrim { position:absolute; inset:0; background:linear-gradient(to top, rgba(15,14,13,0.92) 0%, rgba(15,14,13,0.62) 34%, rgba(15,14,13,0) 61%); }
+
+  .label { position:absolute; top:56px; left:64px; background:#D21217; color:#FFFFFF; font-family:'Poppins',sans-serif; font-weight:700; font-size:22px; letter-spacing:0.06em; padding:10px 24px; border-radius:6px; }
+  .content { position:absolute; left:64px; right:64px; bottom:96px; }
+  .headline { font-family:'Anton', sans-serif; font-weight:400; font-size:60px; line-height:1.16; letter-spacing:0.01em; text-transform:uppercase; color:#FFFFFF; margin-bottom:28px; }
+  .body { font-family:'Poppins',sans-serif; font-weight:400; font-size:29px; line-height:1.5; color:#EAEAEA; max-width:900px; }
+  .body b { font-weight:700; color:#FFFFFF; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="./img-slide04.jpg" alt="">
+    <div class="scrim"></div>
+    <div class="label">ACTIV'AIR</div>
+    <div class="content">
+      <div class="headline">Melhora o ar do<br>ambiente, não só o eco</div>
+      <div class="body">A tecnologia <b>ACTIV'Air</b>, embutida na própria placa, decompõe compostos orgânicos voláteis como o formaldeído. Pode reduzir em até <b>70% a concentração de formaldeído</b> no cômodo, em ambientes internos de área seca.</div>
+    </div>
+  </div>
+</body>
+</html>

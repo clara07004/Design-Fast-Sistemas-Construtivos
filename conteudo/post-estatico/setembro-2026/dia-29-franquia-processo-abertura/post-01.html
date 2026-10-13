@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#111; }
+
+  .photo { position:absolute; inset:0; width:1080px; height:1350px; }
+  .photo img {
+    width:1080px; height:1350px; object-fit:cover; object-position:55% 28%;
+  }
+
+  .overlay {
+    position:absolute; inset:0; width:1080px; height:1350px;
+    background: linear-gradient(to top,
+      rgba(10,10,10,0.94) 0%,
+      rgba(10,10,10,0.82) 32%,
+      rgba(10,10,10,0.30) 62%,
+      rgba(10,10,10,0.45) 100%
+    );
+  }
+
+  .logo-chip {
+    position:absolute; top:64px; left:64px; z-index:3;
+    background:rgba(8,8,8,0.5); border-radius:14px; padding:14px 18px;
+  }
+  .logo-chip img { height:56px; object-fit:contain; display:block; }
+
+  .diamond {
+    position:absolute; top:76px; right:64px; z-index:3;
+    width:40px; height:40px; background:#D21217; transform:rotate(45deg); border-radius:6px;
+  }
+
+  .content {
+    position:absolute; left:64px; right:64px; bottom:120px; z-index:3;
+  }
+  .headline-top {
+    font-family:'Anton'; font-weight:700; font-size:70px; line-height:1.18;
+    color:#F5F4F2; text-transform:uppercase; letter-spacing:0.015em;
+  }
+  .headline-main {
+    font-family:'Anton'; font-weight:700; font-size:88px; line-height:1.18;
+    color:#FFFFFF; text-transform:uppercase; letter-spacing:0.012em;
+    margin-top:4px;
+  }
+  .dash { width:100px; height:10px; background:#D21217; margin-top:26px; border-radius:2px; }
+  .subhead {
+    font-family:'Poppins'; font-weight:500; font-size:30px; line-height:1.4;
+    color:#EAEAEA; margin-top:26px; max-width:850px;
+  }
+
+  .cta {
+    display:inline-block; margin-top:44px;
+    background:#D21217; color:#FFFFFF;
+    font-family:'Poppins'; font-weight:700; font-size:26px;
+    padding:20px 40px; border-radius:9999px;
+    letter-spacing:0.01em;
+  }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-post.jpg"></div>
+  <div class="overlay"></div>
+
+  <div class="logo-chip"><img src="../../../../marca/logos/logo-branco.png"></div>
+  <div class="diamond"></div>
+
+  <div class="content">
+    <div class="headline-top">DA CANDIDATURA</div>
+    <div class="headline-main">À INAUGURAÇÃO.</div>
+    <div class="dash"></div>
+    <div class="subhead">Você não caminha sozinho em nenhuma etapa de abertura da sua loja Fast.</div>
+    <div class="cta">Agende uma conversa estratégica</div>
+  </div>
+</body>
+</html>

@@ -15,7 +15,7 @@ description: >
 - **Identidade visual:** `marca/DESIGN.md` — LER ANTES de montar qualquer HTML
 - **Contexto do negócio:** `_contexto/empresa.md`
 - **Tom de voz:** `_contexto/preferencias.md`
-- **Motor de imagem:** `.claude/skills/gpt-image2-unity/gerar-imagem.py` + `credentials/openai_key.txt`
+- **Motor de imagem:** `.claude/skills/gpt-image2-unity/gerar-imagem.py` + `credentials-FAST/openai_key.txt`
 - **Fallback de imagem:** `.claude/skills/nanobanana-unity/` (Gemini, grátis)
 - **Playwright CLI:** renderização via `npx.cmd playwright screenshot`
 - **Node.js:** já instalado. PATH: `C:\Program Files\nodejs`

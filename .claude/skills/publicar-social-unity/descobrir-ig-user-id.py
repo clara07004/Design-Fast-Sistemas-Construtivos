@@ -4,8 +4,8 @@ descobrir-ig-user-id.py — Descobre o Instagram Business User ID vinculado ao t
 Uso:
   python descobrir-ig-user-id.py
 
-Lê o token de credentials/meta_access_token.txt e retorna o IG User ID
-para salvar em credentials/meta_ig_user_id.txt.
+Lê o token de credentials-FAST/meta_access_token.txt e retorna o IG User ID
+para salvar em credentials-FAST/meta_ig_user_id.txt.
 """
 
 import sys
@@ -25,11 +25,11 @@ CREDENTIALS_DIR = Path(__file__).parent.parent.parent.parent / "credentials-FAST
 def ler_token() -> str:
     caminho = CREDENTIALS_DIR / "meta_access_token.txt"
     if not caminho.exists():
-        print("ERRO: credentials/meta_access_token.txt não encontrado.", file=sys.stderr)
+        print("ERRO: credentials-FAST/meta_access_token.txt não encontrado.", file=sys.stderr)
         sys.exit(2)
     valor = caminho.read_text(encoding="utf-8").strip()
     if not valor or valor.startswith("PREENCHER"):
-        print("ERRO: credentials/meta_access_token.txt não foi preenchido.", file=sys.stderr)
+        print("ERRO: credentials-FAST/meta_access_token.txt não foi preenchido.", file=sys.stderr)
         sys.exit(2)
     return valor
 
@@ -47,7 +47,7 @@ def main():
 
     if "error" in dados:
         print(f"ERRO: {dados['error']['message']}", file=sys.stderr)
-        print("\nVerifique se o token em credentials/meta_access_token.txt é válido e tem permissões de Instagram.", file=sys.stderr)
+        print("\nVerifique se o token em credentials-FAST/meta_access_token.txt é válido e tem permissões de Instagram.", file=sys.stderr)
         sys.exit(3)
 
     paginas = dados.get("data", [])
@@ -87,9 +87,9 @@ def main():
         ig_id = ig_accounts[0]["ig_id"]
         caminho_saida = CREDENTIALS_DIR / "meta_ig_user_id.txt"
         caminho_saida.write_text(ig_id, encoding="utf-8")
-        print(f"\nSalvo em credentials/meta_ig_user_id.txt")
+        print(f"\nSalvo em credentials-FAST/meta_ig_user_id.txt")
     else:
-        print("\nMais de uma conta encontrada. Salve manualmente o ID correto em credentials/meta_ig_user_id.txt")
+        print("\nMais de uma conta encontrada. Salve manualmente o ID correto em credentials-FAST/meta_ig_user_id.txt")
 
 
 if __name__ == "__main__":

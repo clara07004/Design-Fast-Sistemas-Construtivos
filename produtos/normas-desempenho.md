@@ -28,25 +28,10 @@ Leitura completa em [base-normativa-abnt.md](base-normativa-abnt.md). Resumo:
 - **Parafusos Glasroc:** > 720 horas de resistência à corrosão (névoa salina / câmara salt spray).
 - **Malha GRX:** fibra de vidro 160 g/m², resistente à alcalinidade, rolo 1 m × 50 m.
 
-### Aquapanel (placa cimentícia de fachada — Knauf)
-| Versão | Dimensão | Espessura | Peso | Densidade | Chapas/pallet |
-|---|---|---|---|---|---|
-| Universal Mini | 900×1200 mm | 8 mm | 8 kg/m² | 850 kg/m³ | 80 (86,4 m²) |
-| Universal | 2400×1200 mm | 8 mm | 8 kg/m² | 850 kg/m³ | 80 (230,4 m²) |
-| Residential | 2400×1200 mm | 8 mm | 10,5 kg/m² | 1.230 kg/m³ | 55 (158,4 m²) |
-- Aplicação Residential: fachadas até **5 andares**, espaçamento entre montantes 40 cm.
-- Parafusos: 720 h salt spray. Fita anti-álcalis: 20 cm × 50 m. Massa Basecoat: camada ~6 mm.
+> ⚠️ **Correção (2026-07-22):** a Fast **não comercializa Knauf/Aquapanel** — a placa cimentícia de fachada do mix é Glasroc X (Placo) e as demais marcas listadas em [placas.md](placas.md) (Brasilit, Decorlit, Infibra, Profort). Uma versão anterior deste arquivo documentava um sistema "Aquapanel Residential" com a afirmação de fachadas até 5 andares — essa informação foi removida por não corresponder ao portfólio real. Não usar esse dado em conteúdo. Quantidade de pavimentos suportada por uma fachada de Steel Frame depende do projeto e do dimensionamento estrutural de cada obra, não de um número fixo por sistema de fechamento.
 
-### Pisos vinílicos (Biancogres) — classes de uso e garantia
-| Linha | Capa de uso | Classe | Garantia |
-|---|---|---|---|
-| Vita | 0,15 mm | 21 | 10 anos |
-| Nobile | 0,30 mm | 21–31 | 5 anos |
-| Nuova | 0,30 mm | 21–31 | 5 anos |
-| Massima Pró | 0,55 mm | 21–42* | 10 anos |
-| Massima Home | 0,15 mm | 21 | 10 anos |
-| Città Home | 0,15 mm | 21 | 10 anos |
-| Città Pró | 0,55 mm | 21–42* | 10 anos |
+### Pisos vinílicos (Ruffino) — classes de uso e garantia
+> ⚠️ Fornecedor corrigido para Ruffino em 2026-07. Tabela de linhas/capa de uso/classe/garantia removida — dados eram da Biancogres e não se aplicam. Repor com o catálogo Ruffino real antes de citar specs de piso em conteúdo. Ver [pisos-vinilicos.md](pisos-vinilicos.md).
 
 \* Classe 42 sem tráfego de empilhadeira/pneu de borracha.
 

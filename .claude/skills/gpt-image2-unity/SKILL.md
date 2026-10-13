@@ -14,7 +14,7 @@ description: >
 
 - **Python:** 3.x instalado
 - **openai SDK:** `python -m pip install openai` (já instalado)
-- **API Key OpenAI:** `credentials/openai_key.txt` ou variável `OPENAI_API_KEY`
+- **API Key OpenAI:** `credentials-FAST/openai_key.txt` ou variável `OPENAI_API_KEY`
 - **Script:** `.claude/skills/gpt-image2-unity/gerar-imagem.py`
 - **Contexto:** `_contexto/empresa.md`, `_contexto/preferencias.md`
 - **Design:** `marca/DESIGN.md`
@@ -24,7 +24,7 @@ description: >
 ## Setup (primeira vez)
 
 1. Acessar [platform.openai.com](https://platform.openai.com) → API Keys → Create new key
-2. Salvar em `credentials/openai_key.txt` (nunca commitar — já no .gitignore)
+2. Salvar em `credentials-FAST/openai_key.txt` (nunca commitar — já no .gitignore)
 3. Créditos mínimos: ~$1 cobre dezenas de imagens em qualidade standard
 
 ---

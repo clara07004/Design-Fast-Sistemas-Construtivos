@@ -37,7 +37,7 @@ Nos EUA, o OSB é frequentemente computado como **diafragma estrutural** (shear 
 
 | Norma | Título resumido | Papel |
 |---|---|---|
-| **NBR 16970-1:2022** | LSF — Desempenho | Componentes e desempenho do sistema (estrutural, vedação, térmico, acústico, fogo). Até 2 pavimentos. |
+| **NBR 16970-1:2022** | LSF — Desempenho | Componentes e desempenho do sistema (estrutural, vedação, térmico, acústico, fogo). Até 2 pavimentos (enquadramento simplificado — ver nota abaixo). |
 | **NBR 16970-2:2022** | LSF — Projeto estrutural | Projeto/dimensionamento da estrutura de aço pelos estados-limite (base: NBR 14762). |
 | **NBR 16970-3:2022** | LSF — Interfaces | Detalhes construtivos de interfaces (parede×piso, esquadria, instalações). |
 | **NBR 15253:2014** | Perfis para painéis estruturais (LSF) | Perfil **estrutural** do Steel Frame: requisitos, dimensões, galvanização, fy. |
@@ -49,6 +49,13 @@ Nos EUA, o OSB é frequentemente computado como **diafragma estrutural** (shear 
 | **NBR 7008-3:2021** | Idem — Aços estruturais | Graus **ZAR** (resistência) — referenciado pelos perfis. |
 
 > Correlatas: **NBR 15575** (desempenho de edificações), **NBR 6123** (forças devidas ao vento), **NBR 8800** (estruturas de aço/concreto).
+
+### ⚠️ Nota sobre limite de pavimentos (pesquisa externa 2026-09-14 + confirmação do usuário 2026-09-15 — não é leitura direta da norma, verificar antes de tratar como definitivo)
+- **NBR 16970-1** cobre o **enquadramento simplificado** de até **2 pavimentos** (residencial e não residencial) — acima disso, o projeto sai do "atalho normativo" e precisa de **análise estrutural específica** via NBR 14762 (dimensionamento) e NBR 8800 (estruturas de aço/concreto), sem ficar automaticamente enquadrado pela 16970-1.
+- **Na prática de mercado**, fontes técnicas do setor (referências ligadas ao CBCA) convergem que o Steel Frame **100% estrutural** é usado com segurança em edificações de **até 5 pavimentos** (algumas fontes citam 4, outras 6), com projeto estrutural específico calculado por engenheiro. As limitações citadas são **ação do vento** (perfis leves) e **flambagem** dos perfis esbeltos sob carga de compressão acumulada a cada pavimento adicional.
+- **Confirmado pelo usuário (2026-09-15):** quando a construção **soma Steel Frame com aço pesado** na estrutura principal (sistema híbrido), é possível ultrapassar esse limite e acrescentar mais pavimentos à edificação — o aço pesado assume a carga estrutural principal, e o Steel Frame segue como vedação/fechamento sobre essa estrutura.
+- Prédios de LSF com mais pavimentos que isso costumam ser **estruturas híbridas** (ex.: estrutura principal em concreto ou aço pesado, com Steel Frame só na vedação/fachada/divisórias) — não é LSF estrutural puro. Verificado no caso do "Residencial Palácio Triunfo" (Itapema/SC, 37 pavimentos): a estrutura é de concreto, o LSF cobre só fachada e divisórias internas.
+- **Como usar em conteúdo:** "até 2 pavimentos" é seguro citar como o **enquadramento direto da norma**; "até 5 pavimentos" é seguro citar como **prática de mercado do Steel Frame estrutural puro, com projeto estrutural específico**; "mais de 5 pavimentos" só é seguro citar quando qualificado como **sistema híbrido (Steel Frame + aço pesado)**, nunca como Steel Frame puro. Não afirmar que o sistema "não pode" ir além de um número — a altura real depende do cálculo de engenharia de cada projeto.
 
 ---
 

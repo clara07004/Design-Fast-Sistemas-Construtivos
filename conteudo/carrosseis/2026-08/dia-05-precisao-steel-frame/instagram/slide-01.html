@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: 52% 42%; }
+  .fade-top {
+    position:absolute; top:0; left:0; right:0; height:420px; z-index:1;
+    background:linear-gradient(to bottom, rgba(245,244,242,0.96) 0%, rgba(245,244,242,0.55) 55%, rgba(245,244,242,0) 100%);
+  }
+  .fade-bottom {
+    position:absolute; left:0; right:0; bottom:0; height:760px; z-index:1;
+    background:linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.80) 34%, rgba(10,10,10,0.0) 100%);
+  }
+  .logo { position:absolute; top:52px; left:50%; transform:translateX(-50%); height:60px; z-index:2; }
+  .content { position:absolute; left:64px; right:64px; bottom:110px; z-index:2; }
+  .title-line1 { font-family:'Anton',sans-serif; font-size:78px; line-height:1.1; letter-spacing:0.015em; color:#FFFFFF; }
+  .highlight {
+    display:inline-block; background:#E11B22; color:#FFFFFF;
+    font-family:'Anton',sans-serif; font-size:78px; line-height:1.15; letter-spacing:0.015em;
+    padding:2px 18px; margin-top:14px; border-radius:6px;
+  }
+  .subtitle { font-family:'Poppins',sans-serif; font-weight:400; font-size:30px; line-height:1.4; color:rgba(255,255,255,0.88); max-width:700px; margin-top:30px; }
+  .swipe {
+    position:absolute; right:56px; bottom:44px; z-index:3;
+    display:flex; align-items:center; gap:10px;
+    border:1.5px solid rgba(255,255,255,0.6); border-radius:9999px;
+    padding:10px 20px 10px 20px;
+  }
+  .swipe span { font-family:'Poppins',sans-serif; font-weight:600; font-size:14px; letter-spacing:0.12em; color:#FFFFFF; text-transform:uppercase; }
+  .swipe .circle {
+    width:26px; height:26px; border-radius:50%; background:#E11B22;
+    display:flex; align-items:center; justify-content:center; color:#fff; font-size:13px;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide01.jpg" alt="">
+    <div class="fade-top"></div>
+    <div class="fade-bottom"></div>
+    <img class="logo" src="../../../../../marca/logos/fast-branco-horizontal.png" alt="Fast">
+    <div class="content">
+      <div class="title-line1">O CORTE</div>
+      <div><span class="highlight">QUE NÃO EXISTE</span></div>
+      <div class="subtitle">Como o Steel Frame elimina o improviso da obra.</div>
+    </div>
+    <div class="swipe"><span>Arrasta</span><span class="circle">▶</span></div>
+  </div>
+</body>
+</html>

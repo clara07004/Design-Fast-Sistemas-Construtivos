@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; background:#191A1A; overflow:hidden; }
+  .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .scrim { position:absolute; left:0; bottom:0; width:1080px; height:740px; background:linear-gradient(to top, rgba(15,14,13,0.94) 0%, rgba(15,14,13,0.68) 45%, rgba(15,14,13,0.02) 100%); }
+
+  .label { position:absolute; top:56px; right:64px; background:#D21217; color:#FFFFFF; font-family:'Poppins',sans-serif; font-weight:700; font-size:22px; letter-spacing:0.06em; padding:10px 24px; border-radius:6px; }
+
+  .content { position:absolute; left:64px; right:64px; bottom:100px; text-align:right; }
+  .headline { font-family:'Anton', sans-serif; font-weight:400; font-size:56px; line-height:1.18; letter-spacing:0.01em; text-transform:uppercase; color:#FFFFFF; margin-bottom:26px; }
+  .body { font-family:'Poppins',sans-serif; font-weight:400; font-size:28px; line-height:1.5; color:#EAEAEA; margin-left:auto; max-width:880px; }
+  .body b { color:#FFFFFF; font-weight:700; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="./img-slide04.jpg" alt="">
+    <div class="scrim"></div>
+    <div class="label">O QUE VOCÊ RECEBE</div>
+    <div class="content">
+      <div class="headline">Indústria, logística<br>e mix já validado</div>
+      <div class="body">Fornecimento integrado com a indústria e a logística própria (<b>LOG EXPRESS</b>), mix de produto que já vendeu, do perfil de aço ao rejunte, e suporte técnico contínuo. O franqueado entra num sistema que já resolve o "de onde vem o estoque".</div>
+    </div>
+  </div>
+</body>
+</html>

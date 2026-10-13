@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#F5F4F2; }
+
+  .bg {
+    position:absolute; inset:0; width:1080px; height:1350px;
+    background-color:#F5F4F2;
+    background-image:
+      radial-gradient(#00000012 1.6px, transparent 1.6px);
+    background-size: 28px 28px;
+    background-position: -8px -8px;
+  }
+
+  .diag-line {
+    position:absolute; inset:0;
+    background: linear-gradient(115deg, transparent 0 62%, rgba(210,18,23,0.10) 62% 100%);
+  }
+
+  .red-edge {
+    position:absolute; top:0; height:1350px; left:0; width:1080px;
+    clip-path: polygon(56.5% 0%, 100% 0%, 100% 100%, 48.5% 100%);
+    background:#D21217;
+    z-index:2;
+  }
+
+  .photo {
+    position:absolute; top:0; height:1350px; left:0; width:1080px;
+    clip-path: polygon(58% 0%, 100% 0%, 100% 100%, 50% 100%);
+    z-index:3;
+  }
+  .photo img {
+    position:absolute; inset:0; width:1080px; height:1350px; object-fit:cover;
+    object-position: 78% 50%;
+  }
+
+  .logo-row {
+    position:absolute; top:64px; left:64px; z-index:5;
+    display:flex; align-items:center; gap:14px;
+  }
+  .logo-row img { height:80px; object-fit:contain; }
+
+  .content {
+    position:absolute; left:64px; top:470px; width:470px; z-index:5;
+  }
+  .kicker {
+    font-family:'Poppins'; font-weight:700; font-size:32px; line-height:1.28;
+    color:#191A1A; text-transform:uppercase; letter-spacing:0.01em;
+  }
+  .giant {
+    font-family:'Anton'; font-weight:700; font-size:118px; line-height:1.02;
+    color:#D21217; text-transform:uppercase; letter-spacing:0.015em;
+    margin:10px 0 6px 0;
+  }
+  .kicker2 {
+    font-family:'Poppins'; font-weight:700; font-size:32px; line-height:1.3;
+    color:#191A1A; text-transform:uppercase; letter-spacing:0.01em;
+  }
+  .dash {
+    width:90px; height:10px; background:#D21217; margin-top:26px; border-radius:2px;
+  }
+
+  .swipe {
+    position:absolute; left:64px; bottom:70px; z-index:5;
+    display:flex; align-items:center; gap:12px;
+    border:2px solid #191A1A; border-radius:9999px;
+    padding:12px 26px 12px 18px;
+  }
+  .swipe .circle {
+    width:34px; height:34px; border-radius:50%; background:#D21217;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .swipe .circle span { color:#fff; font-size:16px; }
+  .swipe .label { font-family:'Poppins'; font-weight:700; font-size:20px; color:#191A1A; letter-spacing:0.02em; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="diag-line"></div>
+  <div class="red-edge"></div>
+  <div class="photo"><img src="./img-slide01.png"></div>
+
+  <div class="logo-row"><img src="../../../../../marca/logos/logo-cor.png"></div>
+
+  <div class="content">
+    <div class="kicker">Sinais de que você<br>trabalha com</div>
+    <div class="giant">DRYWALL</div>
+    <div class="kicker2">e não consegue<br>mais esconder</div>
+    <div class="dash"></div>
+  </div>
+
+  <div class="swipe">
+    <div class="circle"><span>&#9654;</span></div>
+    <div class="label">ARRASTA</div>
+  </div>
+</body>
+</html>

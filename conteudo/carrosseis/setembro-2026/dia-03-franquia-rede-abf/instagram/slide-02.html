@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; background:#191A1A; overflow:hidden; }
+  .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: center 40%; }
+  .scrim { position:absolute; left:0; bottom:0; width:1080px; height:820px; background:linear-gradient(to top, rgba(15,14,13,0.94) 0%, rgba(15,14,13,0.7) 40%, rgba(15,14,13,0.02) 100%); }
+
+  .label { position:absolute; top:56px; left:64px; background:#D21217; color:#FFFFFF; font-family:'Poppins',sans-serif; font-weight:700; font-size:22px; letter-spacing:0.06em; padding:10px 24px; border-radius:6px; }
+
+  .content { position:absolute; left:64px; right:64px; bottom:100px; }
+  .headline { font-family:'Anton', sans-serif; font-weight:400; font-size:58px; line-height:1.16; letter-spacing:0.015em; text-transform:uppercase; color:#FFFFFF; margin-bottom:26px; max-width:900px; }
+  .body { font-family:'Poppins',sans-serif; font-weight:400; font-size:28px; line-height:1.5; color:#EAEAEA; max-width:880px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="./img-slide02.jpg" alt="">
+    <div class="scrim"></div>
+    <div class="label">MIX EM ESCALA</div>
+    <div class="content">
+      <div class="headline">Do perfil de aço...</div>
+      <div class="body">Fazer parte de uma rede grande muda o poder de negociação com a indústria. O franqueado entra num mix já validado, sem começar sozinho, do zero, atrás de fornecedor.</div>
+    </div>
+  </div>
+</body>
+</html>

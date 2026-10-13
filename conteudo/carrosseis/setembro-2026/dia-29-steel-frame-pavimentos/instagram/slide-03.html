@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+
+  .photo { position:absolute; top:0; left:0; width:648px; height:1350px; overflow:hidden; }
+  .photo img { width:648px; height:1350px; object-fit:cover; object-position:50% 62%; }
+
+  .panel {
+    position:absolute; top:0; right:0; width:432px; height:1350px;
+    background:#191A1A;
+    display:flex; flex-direction:column; justify-content:center;
+    padding:0 48px;
+  }
+  .setup {
+    font-family:'Poppins'; font-weight:500; font-size:28px; line-height:1.35; color:#BCBCBC;
+  }
+  .punch {
+    font-family:'Anton'; font-weight:700; font-size:42px; line-height:1.2; color:#FFFFFF;
+    text-transform:uppercase; letter-spacing:0.012em; margin-top:22px;
+  }
+  .hlbox {
+    display:inline-block; background:#D21217; color:#FFFFFF;
+    font-family:'Poppins'; font-weight:700; font-size:26px; line-height:1.35;
+    padding:14px 18px; border-radius:6px; margin-top:20px; max-width:336px;
+  }
+  .dash { width:70px; height:9px; background:#D21217; margin-top:30px; border-radius:2px; }
+</style>
+</head>
+<body>
+  <div class="photo"><img src="./img-slide03.jpg"></div>
+  <div class="panel">
+    <div class="setup">Acima de 2 pavimentos,</div>
+    <div class="punch">SAI DO ATALHO NORMATIVO.</div>
+    <div class="hlbox">Entra o cálculo específico: NBR 14762 (perfis) + NBR 8800 (estrutura de aço).</div>
+    <div class="dash"></div>
+  </div>
+</body>
+</html>

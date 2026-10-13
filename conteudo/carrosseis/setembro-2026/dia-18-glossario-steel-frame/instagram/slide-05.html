@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; background:#0f0f0f; overflow:hidden; }
+
+  .photo {
+    position:absolute; inset:0; width:100%; height:100%;
+    object-fit:cover; object-position:32% 58%;
+    filter:saturate(0.9);
+  }
+  .scrim {
+    position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(10,10,10,0.80) 0%, rgba(10,10,10,0.55) 38%, rgba(10,10,10,0.86) 100%);
+  }
+
+  .content {
+    position:absolute; left:64px; right:64px; top:50%; transform:translateY(-50%);
+  }
+
+  .headline {
+    font-family:'Anton'; font-size:66px; line-height:1.22;
+    color:#fff; text-transform:uppercase; letter-spacing:0.01em;
+  }
+  .headline .hl {
+    background:#D21217; color:#fff; padding:2px 14px; box-decoration-break:clone;
+    -webkit-box-decoration-break:clone;
+  }
+
+  .dash { width:100px; height:10px; background:#fff; margin-top:32px; border-radius:4px; }
+
+  .body {
+    margin-top:32px;
+    font-family:'Poppins'; font-weight:400; font-size:30px; line-height:1.5;
+    color:#EAEAEA; max-width:900px;
+  }
+  .body b { color:#fff; font-weight:700; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="./img-slide05.jpg">
+    <div class="scrim"></div>
+    <div class="content">
+      <div class="headline">Guia, montante e cantoneira montam a estrutura. Quem sustenta a casa é <span class="hl">o aço</span>.</div>
+      <div class="dash"></div>
+      <div class="body">O fechamento (placa, gesso, cimentícia) cuida da vedação e do acabamento. A integridade estrutural do Steel Frame vem sempre do aço galvanizado, dimensionado por norma <b>(NBR 15253, NBR 14762)</b>.</div>
+    </div>
+  </div>
+</body>
+</html>
