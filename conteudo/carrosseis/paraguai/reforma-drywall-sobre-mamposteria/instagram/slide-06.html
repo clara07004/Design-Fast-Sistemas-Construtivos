@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; line-height:1.3; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .red { color:#D21217; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .body { font-size:30px; line-height:1.45; color:#3C3C3B; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .diamond { position:absolute; width:120px; height:120px; background:linear-gradient(135deg,#D21217 0%,#7D1715 100%); transform:rotate(45deg); border-radius:18px; box-shadow:0 14px 28px rgba(0,0,0,0.25); }
+
+  .bg { top:auto; bottom:0; height:860px; object-position:center 55%; }
+  .panel { position:absolute; left:0; right:0; top:0; height:720px; background:#F5F4F2; clip-path:polygon(0 0,100% 0,100% 80%,0 100%); z-index:2; }
+  .col { position:absolute; left:64px; right:64px; top:90px; z-index:4; }
+  .title { font-size:84px; }
+  .body { margin-top:24px; }
+  .pills { display:flex; gap:16px; margin-top:34px; }
+  .pill { background:#1E7A3D; color:#fff; font-weight:700; font-size:24px; letter-spacing:0.06em; padding:12px 24px; border-radius:8px; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="bg" src="./img-slide06.jpg" alt="">
+<div class="panel"></div>
+<div class="col">
+  <div class="title">LO QUE EL ESPACIO <span class="hl">ABRE</span></div>
+  <div class="dash" style="margin-top:20px"></div>
+  <div class="body">El espacio entre la pared y la placa permite pasar instalación eléctrica e hidráulica y colocar lana de vidrio para refuerzo térmico y acústico.</div>
+  <div class="pills"><span class="pill">ELÉCTRICA</span><span class="pill">HIDRÁULICA</span><span class="pill">LANA DE VIDRIO</span></div>
+</div>
+</div>
+</body>
+</html>

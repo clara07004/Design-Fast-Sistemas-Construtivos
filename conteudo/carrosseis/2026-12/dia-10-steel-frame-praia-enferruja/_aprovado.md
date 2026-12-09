@@ -1,0 +1,6 @@
+# Carrossel 10/12/2026: Steel frame perto do mar enferruja? (tema 5 da pesquisa de comentários)
+- Formato: carrossel de 8 slides (adaptado do Reel do tema 5), funil Morno, tom de conversa como o carrossel da Glasroc X. Copy em `carousel-text.md`, legenda em `_legenda.md`.
+- Origem das imagens: mista. Drive: slides 1 (860, baía com obra), 2 (1835), 3 (1840), 4 (1524, camisetas de terceiros apagadas com IA; versão anterior 1438 em `instagram/_ant2-img-slide04-lagoa.jpg`), 5 (1459), 7 (682, recortada). IA: slide 6 (cano de cobre no furo do perfil, com anel isolante; caixa de texto no alto para a passagem do cobre ficar visível). Slide 8: `cta-educativo (2).png` sem edição.
+- Evitar: qualquer imagem com "Gypsteel"/"Framecad" visível (regra da usuária); "15 anos" e qualquer promessa de vida útil; procedimento de retoque de corte/furo (não confirmado pela engenharia); camisetas com marca de terceiros (1524 descartada).
+- Slides 2 e 3: marcação "FRAMECAD - GYPSTEEL" do perfil apagada com IA (images.edit), originais em `instagram/_orig-img-slide02.jpg` e `_orig-img-slide03.jpg`. A foto do slide 1 (860) é de uma obra à beira-mar de localização não confirmada.
+- APROVADO pela usuária em 09/12/2026 (após ajuste da caixa vermelha dos destaques).

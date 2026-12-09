@@ -45,7 +45,7 @@ def main():
         print(f"Gerando imagem ({size}) — pode demorar 60-180s...")
 
         response = client.images.generate(
-            model="gpt-image-1",
+            model=os.environ.get("OPENAI_IMAGE_MODEL", "gpt-image-2"),
             prompt=prompt,
             size=size,
             quality="high",

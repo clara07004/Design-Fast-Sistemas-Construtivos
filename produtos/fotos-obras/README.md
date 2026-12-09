@@ -7,6 +7,9 @@
 
 **Fotos locais (fora do Drive):** quando o usuário fornece uma foto diretamente (ex.: `C:\Users\...\Downloads\`), ela não tem ID de Drive. Se aprovada como referência reutilizável, salvar uma cópia em `produtos/fotos-obras/locais/` (corrigir orientação EXIF antes) e catalogar no tema correspondente abaixo, marcada com **"LOCAL, não Drive"**. Um lote grande (várias fotos de um mesmo projeto/obra) ganha subpasta própria em `produtos/fotos-obras/locais/[nome-do-projeto]/` com seu próprio `inventario.md` (ver template em `produtos/fotos-obras/projeto-exemplo/`) em vez de entrar linha a linha no catálogo abaixo.
 
+**Fotos locais avulsas (LOCAL, não Drive):**
+- **`locais/loja-fachada-fast-empilhadeira-0312.png`** (adicionada em 03/12/2026, indicada pela usuária como **fachada de loja**). Fachada real de uma loja Fast: letreiro "FAST Sistemas Construtivos" com faixa de marcas parceiras, vitrines com produto, empilhadeira amarela Hyster carregando placas na frente, céu azul. ⚠️ É uma **captura de tela de baixa resolução (cerca de 713 × 591 px)**: serve só pequena (miniatura, caixa de foto, fundo desfocado), ampliada a tela cheia em 1080 × 1350 fica serrilhada. ⚠️ Ressalvas de marca: o letreiro mostra logos de parceiras (Isover, Placo, Ecophon, Brasilit, Biancogres, entre outras) e a empilhadeira mostra "Hyster"; as marcas Saint-Gobain são do mix, mas conferir as demais antes de usar em destaque. Usar em franquia/institucional de loja; avisar que o acervo de loja continua escasso.
+
 **Lotes locais por projeto:**
 - **`locais/reforma-escritorio/`** — 100 fotos (09/09/2026), documentação completa de uma reforma de escritório em drywall: materiais → estrutura → vão de janela interna → fechamento → tratamento de juntas → pintura/resultado. Indicado pelo usuário pra conteúdo de **transformação/reforma de ambientes com drywall**. Ver `locais/reforma-escritorio/inventario.md` pra fases e destaques.
 

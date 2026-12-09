@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; color:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:linear-gradient(180deg,#F7F6F4 0%,#EFEEEC 100%); }
+  .red { color:#D21217; }
+  .tick { position:absolute; width:76px; height:7px; background:#D21217; border-radius:3px; z-index:4; }
+  .h { font-family:"Poppins",sans-serif; font-weight:700; letter-spacing:-0.01em; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.012em; }
+  .abs { position:absolute; }
+  .pill { position:absolute; display:flex; align-items:center; gap:12px; border-radius:9999px; padding:12px 18px 12px 28px; z-index:6; font-weight:700; font-size:28px; }
+  .pill i { display:flex; width:42px; height:42px; border-radius:50%; align-items:center; justify-content:center; font-style:normal; font-size:18px; }
+
+
+  .tick1 { left:84px; top:90px; }
+  .t { position:absolute; left:84px; top:140px; width:760px; font-size:70px; line-height:1.13; z-index:4; }
+  .sub { position:absolute; left:84px; top:560px; width:520px; font-size:32px; line-height:1.4; color:#3C3C3B; z-index:4; }
+  .sub b { color:#191A1A; }
+  .img { position:absolute; right:0; top:520px; width:580px; height:588px; object-fit:cover; z-index:2;
+         -webkit-mask-image:linear-gradient(to right,transparent 0,#000 120px),linear-gradient(to bottom,transparent 0,#000 90px,#000 calc(100% - 60px),transparent 100%); -webkit-mask-composite:source-in; mask-image:linear-gradient(to right,transparent 0,#000 120px),linear-gradient(to bottom,transparent 0,#000 90px,#000 calc(100% - 60px),transparent 100%); mask-composite:intersect; }
+  .loja { position:absolute; left:84px; top:770px; width:440px; z-index:5; }
+  .l1 { font-size:30px; line-height:1.4; color:#3C3C3B; }
+  .l1 b { color:#191A1A; }
+  .l2 { margin-top:14px; font-size:28px; font-weight:700; line-height:1.35; color:#191A1A; }
+  .l3 { margin-top:10px; font-size:26px; font-weight:700; color:#D21217; }
+  .logo { position:absolute; left:70px; bottom:70px; height:84px; z-index:5; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="tick tick1"></div>
+<img class="img" src="./img-slide06.jpg" alt="">
+<div class="t h">No vas a ver la <span class="red">estructura</span> cuando la casa esté lista.</div>
+<div class="sub">Pero es ella la que va a estar ahí todos los días, <b>igual que el airbag.</b></div>
+<div class="loja">
+  <div class="l1">Visitá nuestra tienda y te explicamos por qué el Steel Frame es una excelente opción para hacer tu obra.</div>
+  <div class="l2">Monseñor Rodríguez<br>Ciudad del Este 100180, Paraguay</div>
+  <div class="l3">Seguinos en @fastsistemasconstrutivos.py</div>
+</div>
+<img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+</div>
+</body>
+</html>

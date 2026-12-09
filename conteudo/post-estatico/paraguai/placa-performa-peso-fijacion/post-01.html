@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 80%; }
+  .wash { position:absolute; inset:0; background:linear-gradient(to right, rgba(245,244,242,0.78) 0%, rgba(245,244,242,0.55) 40%, rgba(245,244,242,0) 56%); }
+  .logo { position:absolute; top:52px; left:64px; height:50px; z-index:5; }
+  .col { position:absolute; left:64px; width:450px; top:150px; z-index:5; }
+  .pill { display:inline-block; font-weight:700; font-size:20px; letter-spacing:0.16em; text-transform:uppercase; color:#D21217; border:2px solid #D21217; border-radius:6px; padding:8px 18px; background:rgba(255,255,255,0.7); }
+  .headline { font-family:'Anton',sans-serif; font-size:70px; line-height:1.28; letter-spacing:0.012em; color:#191A1A; text-transform:uppercase; margin-top:22px; }
+  .red { color:#D21217; }
+  .hl-box { background:#D21217; color:#fff; padding:2px 16px; border-radius:6px; display:inline-block; }
+  .rule { width:90px; height:8px; background:#D21217; border-radius:2px; margin:22px 0 22px; }
+  .sub { font-weight:600; font-size:28px; line-height:1.4; color:#191A1A; }
+  .spec { margin-top:20px; padding-top:16px; border-top:2px solid rgba(25,26,26,0.35); font-weight:600; font-size:22px; line-height:1.4; color:#3C3C3B; }
+  .foot { position:absolute; left:64px; right:64px; bottom:48px; z-index:5; }
+  .cta { display:inline-block; font-weight:700; font-size:26px; color:#fff; background:#D21217; border-radius:9999px; padding:16px 44px; box-shadow:0 8px 20px rgba(0,0,0,0.25); }
+  .note { margin-top:18px; font-weight:400; font-size:19px; line-height:1.4; color:#3C3C3B; max-width:940px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-cena.png" alt="">
+    <div class="wash"></div>
+    <img class="logo" src="../../../../marca/logos/logo-cor.png" alt="Fast">
+    <div class="col">
+      <span class="pill">Placa Performa</span>
+      <div class="headline">ESTANTE,<br>TV, ARMARIO:<br><span class="red">EL PESO NO<br>TIENE QUE SER<br>UN PROBLEMA.</span></div>
+      <div class="rule"></div>
+      <div class="sub">Soporta hasta 50 kg fijados directo en la placa (carga de corte) y es 50% más resistente a impactos que las placas convencionales.</div>
+      <div class="spec">Espesor 12,5 mm | ancho 1.200 mm</div>
+    </div>
+    <div class="foot">
+      <div class="cta">Ver en la tienda</div>
+      <div class="note">Datos de la ficha técnica Placo (producto aislado, uso interno en áreas secas). La fijación sigue la orientación del fabricante y el desempeño del sistema depende del montaje completo.</div>
+    </div>
+  </div>
+</body>
+</html>

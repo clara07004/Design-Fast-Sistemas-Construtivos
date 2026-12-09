@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; color:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:linear-gradient(180deg,#F7F6F4 0%,#EFEEEC 100%); }
+  .red { color:#D21217; }
+  .tick { position:absolute; width:76px; height:7px; background:#D21217; border-radius:3px; z-index:4; }
+  .h { font-family:"Poppins",sans-serif; font-weight:700; letter-spacing:-0.01em; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.012em; }
+  .abs { position:absolute; }
+  .pill { position:absolute; display:flex; align-items:center; gap:12px; border-radius:9999px; padding:12px 18px 12px 28px; z-index:6; font-weight:700; font-size:28px; }
+  .pill i { display:flex; width:42px; height:42px; border-radius:50%; align-items:center; justify-content:center; font-style:normal; font-size:18px; }
+
+
+  .grid { position:absolute; right:-10px; top:120px; width:560px; height:520px; opacity:0.35; z-index:1;
+          background-image:linear-gradient(90deg,rgba(150,155,160,0.55) 3px,transparent 3px); background-size:62px 100%; }
+  .t1 { position:absolute; left:64px; top:270px; font-size:128px; line-height:1.14; color:#191A1A; z-index:4; }
+  .t2 { position:absolute; left:64px; top:410px; font-size:190px; line-height:1.14; color:#D21217; z-index:4; }
+  .sub { position:absolute; left:64px; top:668px; width:600px; font-size:33px; line-height:1.4; color:#3C3C3B; z-index:4; }
+  .sub b { color:#191A1A; } .sub .r { color:#D21217; font-weight:700; }
+  .tick1 { left:64px; top:900px; width:64px; }
+  .img { position:absolute; right:0; bottom:175px; width:580px; height:590px; object-fit:cover; z-index:2;
+         -webkit-mask-image:linear-gradient(to right,transparent 0,#000 60px); mask-image:linear-gradient(to right,transparent 0,#000 60px); }
+  .dark { position:absolute; left:0; bottom:0; width:700px; height:450px; background:#2B2C2D; clip-path:polygon(0 0,66% 0,74% 14%,100% 100%,0 100%); z-index:4; }
+  .logo { position:absolute; left:84px; top:1040px; height:100px; z-index:6; }
+  .redbar { position:absolute; left:0; right:0; bottom:0; height:26px; background:#D21217; border-radius:26px 26px 0 0; z-index:5; }
+  .pill { right:64px; bottom:80px; background:#F7F6F4; border:3px solid #D21217; color:#D21217; }
+  .pill i { background:#D21217; color:#fff; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="grid"></div>
+<div style="position:absolute;right:-150px;width:300px;height:300px;transform:rotate(45deg);border-radius:46px;background:linear-gradient(135deg,#E3171C 0%,#B01216 55%,#7D1715 100%);box-shadow:0 20px 40px rgba(0,0,0,0.18);z-index:3;top:360px;"></div>
+<img class="img" src="./img-slide01.jpg" alt="">
+<div class="t1 anton">¿Vas a montar</div>
+<div class="t2 anton">drywall?</div>
+<div class="sub">En <b>FAST</b> encontrás los <span class="r">materiales correctos</span> para empezar y terminar la obra sin andar corriendo atrás de proveedores.</div>
+<div class="tick tick1"></div>
+<div class="dark"></div>
+<img class="logo" src="../../../../../marca/logos/logo-branco.png" alt="Fast">
+<div class="redbar"></div>
+<div class="pill"><span>Deslizá</span><i>&#10095;</i></div>
+</div>
+</body>
+</html>

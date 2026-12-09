@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .photo { position:absolute; left:0; top:0; width:1080px; height:780px; overflow:hidden; }
+  .photo img { position:absolute; left:0; top:-560px; width:1080px; }
+  .fade { position:absolute; left:0; right:0; top:420px; height:360px; background:linear-gradient(to bottom, rgba(25,26,26,0) 0%, rgba(25,26,26,.55) 45%, #191A1A 100%); z-index:2; }
+  .topshade { position:absolute; left:0; right:0; top:0; height:200px; background:linear-gradient(to bottom, rgba(10,12,16,.55) 0%, rgba(10,12,16,0) 100%); z-index:2; }
+  .diamond { position:absolute; right:-46px; top:-46px; width:120px; height:120px; background:linear-gradient(135deg,#D21217 0%,#7D1715 100%); transform:rotate(45deg); border-radius:18px; box-shadow:0 14px 28px rgba(0,0,0,.35); z-index:4; }
+  .logo { position:absolute; top:48px; left:64px; height:56px; z-index:5; filter:drop-shadow(0 2px 6px rgba(0,0,0,.45)); }
+  .content { position:absolute; left:64px; right:64px; top:690px; z-index:5; }
+  .label { font-weight:700; font-size:22px; letter-spacing:0.18em; color:#F5F4F2; text-transform:uppercase; margin-bottom:6px; }
+  .headline { font-family:'Anton',sans-serif; font-size:86px; line-height:1.3; letter-spacing:0.015em; color:#fff; text-transform:uppercase; }
+  .hl { background:#D21217; color:#fff; padding:2px 16px; border-radius:8px; display:inline-block; margin-top:2px; }
+  .sub { font-weight:600; font-size:28px; line-height:1.4; color:#F5F4F2; margin-top:14px; width:940px; }
+  .cta { position:absolute; left:64px; top:1186px; z-index:5; display:inline-block; font-weight:700; font-size:25px; color:#fff; border:2px solid #fff; border-radius:9999px; padding:13px 38px; white-space:nowrap; }
+  .note { position:absolute; left:64px; right:64px; top:1272px; z-index:5; font-size:19px; line-height:1.4; color:#D9D9D9; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="photo"><img src="./img-ia-com-logo.png" alt=""></div>
+    <div class="topshade"></div>
+    <div class="fade"></div>
+    <div class="diamond"></div>
+    <img class="logo" src="../../../../marca/logos/logo-branco.png" alt="Fast">
+    <div class="content">
+      <div class="label">Franquia Fast</div>
+      <div class="headline">FALTAM <span class="hl">6 SEMANAS</span><br>PARA ACABAR A ISENÇÃO<br>DE ROYALTIES.</div>
+      <div class="sub">Quem entrar na rede Fast em 2026 não paga royalties nem fundo de propaganda nos 12 primeiros meses de operação.</div>
+    </div>
+    <div class="cta">Agende uma conversa estratégica</div>
+    <div class="note">Oferta válida só em 2026. Condições na Circular de Oferta de Franquia.</div>
+  </div>
+</body>
+</html>

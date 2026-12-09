@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .dots { position:absolute; width:150px; height:110px; background-image:radial-gradient(rgba(25,26,26,0.18) 2.5px, transparent 3px); background-size:30px 30px; z-index:1; }
+  .red { color:#D21217; }
+  .hl { background:#D21217; color:#fff; padding:0 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .ph { font-family:"Poppins",sans-serif; }
+  .pill { position:absolute; display:inline-flex; align-items:center; gap:14px; background:#fff; border:2px solid #D21217; border-radius:9999px; padding:12px 14px 12px 30px; font-weight:700; font-size:28px; color:#D21217; z-index:6; box-shadow:0 8px 24px rgba(0,0,0,0.12); }
+  .pill i { display:flex; width:44px; height:44px; border-radius:50%; background:#D21217; align-items:center; justify-content:center; }
+  .pill i svg { width:20px; height:20px; }
+
+
+  .photo { position:absolute; left:590px; top:0; width:490px; height:1350px; object-fit:cover; object-position:35% 55%; clip-path:polygon(110px 0,100% 0,100% 100%,0 100%); z-index:2; }
+  .edge { position:absolute; left:575px; top:0; width:505px; height:1350px; background:#D21217; clip-path:polygon(120px 0,136px 0,16px 100%,0 100%); z-index:3; }
+  .tri { position:absolute; left:0; bottom:0; width:520px; height:300px; background:#D21217; clip-path:polygon(0 0,100% 100%,0 100%); z-index:4; }
+  .logo { position:absolute; top:60px; left:64px; height:64px; z-index:5; }
+  .t { position:absolute; left:64px; top:200px; width:520px; font-weight:800; font-size:76px; line-height:1.08; color:#191A1A; z-index:5; letter-spacing:-0.01em; }
+  .dash { position:absolute; left:64px; top:700px; width:130px; height:8px; background:#D21217; border-radius:4px; z-index:5; }
+  .sub { position:absolute; left:64px; top:760px; width:440px; font-size:30px; line-height:1.45; color:#3C3C3B; z-index:5; }
+  .sub b { color:#191A1A; font-weight:700; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="dots" style="left:330px;top:120px;"></div>
+<img class="photo" src="./img-perfiles.jpg" alt="">
+<div class="edge"></div>
+<div class="tri"></div>
+<img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+<div class="t">¿Obra parada<br>por falta de<br>material?<br><span class="red">Nunca más.</span></div>
+<div class="dash"></div>
+<div class="sub"><b>En la construcción en seco cada hora cuenta.</b><br>El proveedor equivocado sale caro.</div>
+<div class="pill" style="left:64px; bottom:80px; z-index:6;">¡Deslizá para entender! <i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></i></div>
+</div>
+</body>
+</html>

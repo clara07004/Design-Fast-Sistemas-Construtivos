@@ -1,0 +1,8 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+.canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+.dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+.title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; line-height:1.25; }
+.red { color:#D21217; }
+.dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+.tag { display:inline-block; font-weight:700; font-size:22px; letter-spacing:0.08em; text-transform:uppercase; padding:8px 18px; border-radius:6px; background:#D21217; color:#fff; }

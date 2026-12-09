@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: 50% 40%; }
+  .fade-bottom {
+    position:absolute; left:0; right:0; bottom:0; height:760px; z-index:1;
+    background:linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.65) 45%, rgba(10,10,10,0.0) 100%);
+  }
+  .content { position:absolute; left:64px; right:64px; bottom:96px; z-index:2; }
+  .title { font-family:'Anton',sans-serif; font-size:58px; line-height:1.18; letter-spacing:0.015em; color:#FFFFFF; }
+  .title .accent { color:#FF5A5F; }
+  .dash { width:80px; height:7px; background:#D21217; border-radius:4px; margin:24px 0 24px 0; }
+  .body-text { font-family:'Poppins',sans-serif; font-weight:400; font-size:29px; line-height:1.5; color:rgba(255,255,255,0.9); max-width:900px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-slide05.png" alt="">
+    <div class="fade-bottom"></div>
+    <div class="content">
+      <div class="title">AL FINAL, <span class="accent">DEPENDE DEL PROYECTO</span></div>
+      <div class="dash"></div>
+      <div class="body-text">El comparativo no se trata de qué placa o ladrillo cuesta menos. Se trata de tiempo de obra, previsibilidad y desperdicio, y eso varía según la región y la mano de obra disponible.</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"Poppins",sans-serif;background:#F5F4F2}
+.canvas{position:relative;width:1080px;height:1350px;overflow:hidden;background:#F5F4F2}
+.photo{position:absolute;left:0;right:0;top:0;height:760px;z-index:1}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.panel{position:absolute;left:0;right:0;bottom:0;height:740px;background:#F5F4F2;clip-path:polygon(0 9%,100% 0,100% 100%,0 100%);z-index:2}
+.dots{position:absolute;left:0;right:0;bottom:0;height:740px;background-image:radial-gradient(rgba(25,26,26,.10) 2px,transparent 2.5px);background-size:34px 34px;clip-path:polygon(0 9%,100% 0,100% 100%,0 100%);z-index:2}
+.logo{position:absolute;top:48px;left:64px;height:56px;z-index:4}
+.col{position:absolute;left:64px;right:64px;top:712px;z-index:4}
+.tag{font-weight:700;font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:#D21217}
+.title{margin-top:8px;font-family:"Anton",sans-serif;font-size:74px;line-height:1.2;letter-spacing:.015em;text-transform:uppercase;color:#191A1A}
+.red{color:#D21217}
+.dash{margin-top:16px;width:100px;height:8px;background:#D21217;border-radius:4px}
+.sub{margin-top:16px;font-size:26px;line-height:1.35;color:#3C3C3B;font-weight:600}
+.btn{position:absolute;left:64px;top:1196px;z-index:5;background:#D21217;color:#fff;border-radius:12px;padding:18px 40px;font-weight:700;font-size:30px;display:flex;gap:14px;align-items:center;box-shadow:0 10px 24px rgba(210,18,23,.35)}
+.foot{position:absolute;left:64px;right:64px;top:1296px;z-index:5;font-size:21px;color:#3C3C3B}
+.d1{position:absolute;width:110px;height:110px;background:linear-gradient(135deg,#D21217 0%,#7D1715 100%);transform:rotate(45deg);border-radius:16px;right:-36px;top:640px;z-index:3;box-shadow:0 14px 28px rgba(0,0,0,.3)}
+</style></head><body><div class="canvas">
+<div class="photo"><img src="./img-post.png" alt=""></div>
+<div class="panel"></div><div class="dots"></div><div class="d1"></div>
+<img class="logo" src="../../../../marca/logos/logo-cor.png" alt="Fast">
+<div class="col">
+<div class="tag">Franquia Fast</div>
+<div class="title">SE VOCÊ JÁ CONHECE OBRA,<br>JÁ CONHECE O <span class="red">CLIENTE<br>DA LOJA FAST.</span></div>
+<div class="dash"></div>
+<div class="sub">Construtores, engenheiros e gesseiros falam a língua de quem compra material para obra a seco.</div>
+</div>
+<div class="btn">Agende uma conversa estratégica <span>▶</span></div>
+<div class="foot">Franquia de loja de materiais para construção a seco.</div>
+</div></body></html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; color:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:linear-gradient(180deg,#F7F6F4 0%,#EFEEEC 100%); }
+  .red { color:#D21217; }
+  .tick { position:absolute; width:76px; height:7px; background:#D21217; border-radius:3px; z-index:4; }
+  .h { font-family:"Poppins",sans-serif; font-weight:700; letter-spacing:-0.01em; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.012em; }
+  .abs { position:absolute; }
+  .pill { position:absolute; display:flex; align-items:center; gap:12px; border-radius:9999px; padding:12px 18px 12px 28px; z-index:6; font-weight:700; font-size:28px; }
+  .pill i { display:flex; width:42px; height:42px; border-radius:50%; align-items:center; justify-content:center; font-style:normal; font-size:18px; }
+
+
+  .dots { position:absolute; right:60px; top:90px; width:200px; height:170px; background-image:radial-gradient(rgba(25,26,26,0.18) 3px, transparent 3.5px); background-size:34px 34px; z-index:1; }
+  .tick1 { left:84px; top:150px; }
+  .t { position:absolute; left:84px; top:215px; width:545px; font-size:56px; line-height:1.17; z-index:4; }
+  .line { position:absolute; left:84px; top:690px; width:76px; height:3px; background:#C9C9C9; z-index:4; }
+  .sub { position:absolute; left:84px; top:720px; width:430px; font-size:32px; line-height:1.45; color:#3C3C3B; z-index:4; }
+  .sub b { color:#191A1A; }
+  .img { position:absolute; right:0; top:250px; width:440px; height:823px; object-fit:cover; z-index:2;
+         -webkit-mask-image:linear-gradient(to right,transparent 0,#000 90px),linear-gradient(to bottom,transparent 0,#000 80px,#000 calc(100% - 80px),transparent 100%); -webkit-mask-composite:source-in; mask-image:linear-gradient(to right,transparent 0,#000 90px),linear-gradient(to bottom,transparent 0,#000 80px,#000 calc(100% - 80px),transparent 100%); mask-composite:intersect; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="dots"></div>
+<img class="img" src="./img-slide04.jpg" alt="">
+<div class="tick tick1"></div>
+<div class="t h">La diferencia es que <span class="red">cada pieza</span> ya viene cortada a la <span class="red">medida justa</span> y se monta <span class="red">en seco,</span> atornillada.</div>
+<div class="line"></div>
+<div class="sub">En una obra de mampostería mucho se resuelve a ojo, en el momento. En el Steel Frame <b>no hay ese improviso.</b></div>
+</div>
+</body>
+</html>

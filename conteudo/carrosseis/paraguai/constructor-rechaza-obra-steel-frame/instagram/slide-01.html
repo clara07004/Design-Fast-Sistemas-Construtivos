@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#fff; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.015em; color:#191A1A; line-height:1.2; }
+  .red { color:#D21217; }
+  .dash { width:120px; height:6px; background:#D21217; border-radius:3px; }
+  .photo { position:absolute; object-fit:cover; z-index:1; }
+  .bline { position:absolute; left:0; right:0; bottom:28px; height:3px; background:#D21217; z-index:5; }
+  .q { position:absolute; font-family:"Anton",sans-serif; color:#D21217; font-size:170px; line-height:1; z-index:4; }
+
+  .logo { position:absolute; top:70px; left:64px; height:72px; z-index:5; }
+  .photo { left:600px; top:90px; width:480px; height:1080px; }
+  .wash { position:absolute; inset:0; background:linear-gradient(to right,#F5F4F2 0,#F5F4F2 52%,rgba(245,244,242,0) 68%); z-index:2; }
+  .t { position:absolute; left:64px; top:190px; width:560px; z-index:4; font-size:84px; }
+  .sub { position:absolute; left:64px; top:830px; width:600px; z-index:4; font-size:32px; line-height:1.4; color:#191A1A; }
+  .box { position:absolute; left:64px; top:950px; width:540px; background:#B01419; border-radius:10px; padding:26px 30px; z-index:4; font-size:30px; font-weight:600; line-height:1.35; color:#fff; }
+  .swipe { position:absolute; right:48px; bottom:80px; display:flex; gap:12px; align-items:center; background:#191A1A; border-radius:9999px; padding:12px 26px; z-index:6; color:#fff; font-weight:700; font-size:22px; letter-spacing:.08em; text-transform:uppercase; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="photo" src="./foto-s1.jpg" alt="">
+<div class="wash"></div>
+<img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+<div class="anton t">HAY CONSTRUCTORES <span class="red">RECHAZANDO</span> OBRAS EN STEEL FRAME</div>
+<div class="sub">Por culpa de <b>3 creencias</b><br>que ya no tienen sentido.</div>
+<div class="box">Mientras tanto, la competencia está cerrando esos trabajos.</div>
+<div class="swipe"><span>Deslizá</span><span>▶</span></div>
+</div>
+</body>
+</html>

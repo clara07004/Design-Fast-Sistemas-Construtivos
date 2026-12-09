@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:22% center; }
+  .title { font-family:'Anton',sans-serif; letter-spacing:0.015em; text-transform:uppercase; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .panel { position:absolute; right:0; top:0; bottom:0; width:740px; background:#191A1A; clip-path:polygon(18% 0,100% 0,100% 100%,0 100%); z-index:2; }
+  .content { position:absolute; left:520px; right:48px; top:0; bottom:0; z-index:3; display:flex; flex-direction:column; justify-content:center; }
+  .title { font-size:72px; line-height:1.3; color:#fff; }
+  .dash { margin:28px 0 40px; }
+  .item { display:flex; align-items:flex-start; gap:20px; margin-bottom:30px; }
+  .ck { flex:0 0 52px; height:52px; border-radius:50%; background:#D21217; color:#fff; font-weight:700; font-size:28px; display:flex; align-items:center; justify-content:center; }
+  .it { font-size:31px; line-height:1.35; color:#fff; font-weight:500; padding-top:4px; }
+  .note { margin-top:14px; font-size:31px; line-height:1.4; color:#fff; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="bg" src="./img-slide03.jpg" alt="">
+<div class="panel"></div>
+<div class="content">
+  <div class="title">COMO A ESTRUTURA É <span class="hl">MONTADA</span></div>
+  <div class="dash"></div>
+  <div class="item"><div class="ck">1</div><div class="it">Perfis e treliças pré-fabricados conforme o projeto</div></div>
+  <div class="item"><div class="ck">2</div><div class="it">Peças parafusadas a seco</div></div>
+  <div class="item"><div class="ck">3</div><div class="it">Sem fôrma e sem espera de cura na estrutura</div></div>
+  <div class="note">A obra fica mais ágil e limpa.</div>
+</div>
+</div>
+</body>
+</html>

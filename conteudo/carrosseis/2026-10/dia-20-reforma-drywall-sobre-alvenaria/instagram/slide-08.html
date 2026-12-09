@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; line-height:1.3; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .red { color:#D21217; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .body { font-size:30px; line-height:1.45; color:#3C3C3B; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .diamond { position:absolute; width:120px; height:120px; background:linear-gradient(135deg,#D21217 0%,#7D1715 100%); transform:rotate(45deg); border-radius:18px; box-shadow:0 14px 28px rgba(0,0,0,0.25); }
+
+  .veil { position:absolute; inset:0; background:linear-gradient(to bottom, rgba(245,244,242,0.95) 0%, rgba(245,244,242,0.94) 52%, rgba(245,244,242,0.10) 100%); }
+  .bg { object-position:center 0%; }
+  .col { position:absolute; left:64px; right:64px; top:96px; z-index:3; }
+  .title { font-size:84px; }
+  .cards { display:flex; gap:24px; margin-top:56px; }
+  .c { flex:1; background:#fff; border-radius:20px; overflow:hidden; box-shadow:0 18px 44px rgba(0,0,0,0.18); }
+  .ch { font-family:"Anton",sans-serif; font-size:44px; letter-spacing:0.02em; color:#fff; padding:18px 28px; line-height:1.3; }
+  .ch.a { background:#191A1A; } .ch.b { background:#D21217; }
+  .cb { padding:28px; font-size:28px; line-height:1.45; color:#3C3C3B; min-height:200px; }
+  .note { margin-top:36px; background:#191A1A; color:#fff; border-radius:14px; padding:26px 32px; font-weight:600; font-size:28px; line-height:1.4; }
+  .chip { margin-top:28px; display:inline-block; font-weight:700; font-size:22px; letter-spacing:0.08em; color:#191A1A; border:2px solid #191A1A; border-radius:9999px; padding:10px 24px; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="bg" src="./img-slide08.jpg" alt="">
+<div class="veil"></div><div class="dots"></div>
+<div class="col">
+  <div class="title"><span class="hl">COLADO</span> OU <span class="hl">ESTRUTURADO?</span></div>
+  <div class="dash" style="margin-top:22px"></div>
+  <div class="cards">
+    <div class="c"><div class="ch a">COLADO</div><div class="cb">Placa direto na base, com massa MAP e sem estrutura metálica.</div></div>
+    <div class="c"><div class="ch b">ESTRUTURADO</div><div class="cb">Estrutura F530 paralela à parede, com espaço para instalações e lã.</div></div>
+  </div>
+  <div class="note">A escolha depende da base e do projeto. Fale com um especialista.</div>
+  <div class="chip">NBR 15758-3</div>
+</div>
+</div>
+</body>
+</html>

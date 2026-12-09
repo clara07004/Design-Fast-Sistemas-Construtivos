@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .dots { position:absolute; width:150px; height:110px; background-image:radial-gradient(rgba(25,26,26,0.18) 2.5px, transparent 3px); background-size:30px 30px; z-index:1; }
+  .red { color:#D21217; }
+  .hl { background:#D21217; color:#fff; padding:0 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .ph { font-family:"Poppins",sans-serif; }
+  .pill { position:absolute; display:inline-flex; align-items:center; gap:14px; background:#fff; border:2px solid #D21217; border-radius:9999px; padding:12px 14px 12px 30px; font-weight:700; font-size:28px; color:#D21217; z-index:6; box-shadow:0 8px 24px rgba(0,0,0,0.12); }
+  .pill i { display:flex; width:44px; height:44px; border-radius:50%; background:#D21217; align-items:center; justify-content:center; }
+  .pill i svg { width:20px; height:20px; }
+
+
+  .photo { position:absolute; left:610px; top:690px; width:470px; height:660px; object-fit:cover; object-position:6% 50%; clip-path:polygon(120px 0,100% 0,100% 100%,0 100%); z-index:1; }
+  .e { position:absolute; left:594px; top:690px; width:490px; height:660px; background:#191A1A; clip-path:polygon(120px 0,136px 0,16px 100%,0 100%); z-index:2; }
+  .tri { position:absolute; right:0; bottom:0; width:380px; height:240px; background:#D21217; clip-path:polygon(100% 0,100% 100%,0 100%); z-index:3; }
+  .logo { position:absolute; top:56px; left:64px; height:56px; z-index:5; }
+  .t { position:absolute; left:64px; top:150px; width:952px; font-weight:800; font-size:50px; line-height:1.3; color:#191A1A; z-index:5; letter-spacing:-0.01em; }
+  .st { position:absolute; left:48px; top:600px; width:540px; height:200px; background:rgba(255,255,255,0.95); border-radius:22px; box-shadow:0 10px 26px rgba(0,0,0,0.08); display:flex; z-index:5; }
+  .st > div { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:12px; }
+  .st > div + div { border-left:3px solid #E7C9CA; }
+  .st svg { width:58px; height:58px; }
+  .st .n { font-family:"Anton",sans-serif; font-size:64px; line-height:1; color:#191A1A; margin-top:2px; }
+  .st .l { font-size:26px; line-height:1.25; font-weight:600; color:#191A1A; margin-top:4px; }
+  .cta { position:absolute; left:48px; top:860px; width:560px; background:#D21217; border-radius:6px; padding:30px 30px 28px; z-index:5; color:#fff; box-shadow:0 14px 30px rgba(0,0,0,0.2); }
+  .cta .a { font-weight:800; font-size:38px; line-height:1.2; }
+  .cta .b { font-weight:700; font-size:27px; line-height:1.35; margin-top:14px; }
+  .cta .c { font-weight:600; font-size:26px; line-height:1.35; margin-top:12px; background:#fff; color:#D21217; border-radius:6px; padding:8px 14px; display:inline-block; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="dots" style="right:60px;top:60px;"></div>
+<img class="photo" src="./img-tienda.jpg" alt="">
+<div class="e"></div><div class="tri"></div>
+<img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+<div class="t">Fast ofrece un <span class="hl">ecosistema que une</span> método, logística de materiales y medición de mano de obra para la <span class="hl">construcción liviana.</span></div>
+<div class="st">
+  <div><svg viewBox="0 0 48 48" fill="none" stroke="#D21217" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="19" r="12"/><path d="M17 29l-4 14 11-6 11 6-4-14"/><path d="M24 13l2 4 4 .6-3 3 .8 4.400-3.800-2-3.800 2 .8-4.400-3-3 4-.6z"/></svg><div class="n">26</div><div class="l">años de<br>mercado</div></div>
+  <div><svg viewBox="0 0 48 48" fill="none" stroke="#D21217" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 28v-6a15 15 0 0130 0v6"/><rect x="5" y="26" width="8" height="12" rx="3"/><rect x="35" y="26" width="8" height="12" rx="3"/><path d="M39 38c0 4-4 6-9 6"/></svg><div class="l" style="margin-top:8px;">Soporte técnico, kit completo y marca reconocida</div></div>
+</div>
+<div class="cta">
+  <div class="a">Visitá nuestra tienda en Ciudad del Este</div>
+  <div class="b">Monseñor Rodríguez<br>Ciudad del Este 100180, Paraguay</div>
+  <div class="c">Seguinos en @fastsistemasconstrutivos.py</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; color:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:linear-gradient(180deg,#F7F6F4 0%,#EFEEEC 100%); }
+  .red { color:#D21217; }
+  .tick { position:absolute; width:76px; height:7px; background:#D21217; border-radius:3px; z-index:4; }
+  .h { font-family:"Poppins",sans-serif; font-weight:700; letter-spacing:-0.01em; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.012em; }
+  .abs { position:absolute; }
+  .pill { position:absolute; display:flex; align-items:center; gap:12px; border-radius:9999px; padding:12px 18px 12px 28px; z-index:6; font-weight:700; font-size:28px; }
+  .pill i { display:flex; width:42px; height:42px; border-radius:50%; align-items:center; justify-content:center; font-style:normal; font-size:18px; }
+
+
+  .img { position:absolute; right:0; top:330px; width:480px; height:800px; object-fit:cover; z-index:2;
+         -webkit-mask-image:linear-gradient(to right,transparent 0,#000 80px),linear-gradient(to bottom,transparent 0,#000 140px,#000 calc(100% - 90px),transparent 100%); -webkit-mask-composite:source-in;
+         mask-image:linear-gradient(to right,transparent 0,#000 80px),linear-gradient(to bottom,transparent 0,#000 140px,#000 calc(100% - 90px),transparent 100%); mask-composite:intersect; }
+  .t1 { position:absolute; left:60px; top:160px; font-size:150px; line-height:1.12; z-index:4; }
+  .t2 { position:absolute; left:60px; top:322px; font-size:80px; line-height:1.12; z-index:4; }
+  .t3 { position:absolute; left:60px; top:418px; font-size:92px; line-height:1.14; color:#D21217; z-index:4; }
+  .t4 { position:absolute; left:60px; top:526px; font-size:92px; line-height:1.14; color:#D21217; z-index:4; }
+  .tick1 { left:64px; top:655px; width:90px; }
+  .sub { position:absolute; left:64px; top:690px; width:470px; font-size:31px; line-height:1.4; color:#191A1A; z-index:4; }
+  .sub b { color:#D21217; font-weight:700; }
+  .dark { position:absolute; left:0; bottom:0; width:780px; height:350px; background:#1F2021; clip-path:polygon(0 0,70% 0,100% 100%,0 100%); z-index:4; }
+  .l1 { position:absolute; left:60px; top:1040px; font-size:48px; line-height:1.1; color:#fff; z-index:6; }
+  .l2 { position:absolute; left:60px; top:1112px; width:480px; font-size:26px; line-height:1.4; color:#fff; z-index:6; }
+  .l3 { position:absolute; left:60px; top:1190px; font-size:26px; font-weight:700; color:#FF4046; z-index:6; }
+  .redline { position:absolute; left:60px; top:1245px; width:90px; height:6px; background:#D21217; border-radius:3px; z-index:6; }
+  .logo { position:absolute; right:56px; bottom:62px; height:80px; z-index:6; }
+  .redbar { position:absolute; left:0; right:0; bottom:0; height:22px; background:#D21217; z-index:5; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div style="position:absolute;right:-150px;width:300px;height:300px;transform:rotate(45deg);border-radius:46px;background:linear-gradient(135deg,#E3171C 0%,#B01216 55%,#7D1715 100%);box-shadow:0 20px 40px rgba(0,0,0,0.18);z-index:3;top:-130px;"></div>
+<img class="img" src="./img-slide03.jpg" alt="">
+<div class="t1 anton">Drywall</div>
+<div class="t2 anton">para quien</div>
+<div class="t3 anton">vive la obra</div>
+<div class="t4 anton">de verdad.</div>
+<div class="tick tick1"></div>
+<div class="sub">Si sos instalador, yesero, contratista o constructor, <b>hablá con FAST.</b></div>
+<div class="dark"></div>
+<div class="l1 anton">Visitá nuestra tienda</div>
+<div class="l2">Monseñor Rodríguez<br>Ciudad del Este 100180, Paraguay</div>
+<div class="l3">Seguinos en @fastsistemasconstrutivos.py</div>
+<img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+<div class="redbar"></div>
+</div>
+</body>
+</html>

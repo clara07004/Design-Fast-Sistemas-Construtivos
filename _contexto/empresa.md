@@ -9,6 +9,7 @@
 **Assinaturas de marca:** "Inovação Construtiva. Confiança Garantida." · "O Maior Ecossistema de Construção a Seco do Brasil."
 
 > ⚠️ **Regra permanente de conteúdo:** NUNCA mencionar datas de fundação nem o histórico de trocas de nome da Fast em conteúdo público. A empresa tem mais de duas décadas de experiência e passou por mudanças de nome ao longo da história, mas as datas não são exatas e não devem ser citadas. Se algum dia essa informação for útil para um conteúdo, **perguntar ao usuário antes de usar**.
+> ✅ **Exceção liberada (2026-10-26):** em conteúdo de **franquia/loja Fast**, o ano de origem **1998** pode ser citado (fonte: apresentação comercial "FAST Loja", out/2026). Fora desse contexto a regra acima continua valendo; histórico de trocas de nome segue proibido.
 
 ---
 
@@ -33,6 +34,15 @@ A Fast não vende só material de construção a seco — entrega **método, pad
 - **Fast Homes:** casas modulares em steel frame, foco em inovação e conforto.
 - **Fast Obras:** soluções completas para as maiores obras do setor (engenharia).
 - **Indústria + logística estruturada (LOG EXPRESS):** integração direta indústria → logística → ponto de venda.
+
+**Dados de franquia confirmados (2026-10-26, apresentação comercial "FAST Loja" de out/2026 + site de franquias):**
+- **Investimento inicial a tratar em conteúdo: R$ 300 mil** (decisão da usuária). O deck detalha taxa de franquia R$ 55 mil + estoque inicial ~R$ 130 mil + padronização ~R$ 50 mil + capital de giro conforme COF; não detalhar a composição em post sem confirmação do comercial.
+- **Rede:** +45 lojas especializadas, 5 centros de distribuição, 12 estados com lojas franqueadas ativas (compras mai–out/2026). **6 lojas em implantação** (informado pela usuária em 2026-11-09, usado para mostrar expansão; o número muda, confirmar com o comercial antes de citar em post).
+- **Retorno:** liberado citar valor de retorno (payback médio de 15 meses, com casos registrados em 6 meses (confirmado pela usuária em 26/10/2026); faturamento bruto estimado das lojas no deck: mediana R$ 81 mil/mês em 18 lojas). Sempre com a ressalva "estimativa gerencial, não auditada, não é promessa" e remetendo à COF. Faturamento = compras junto à Fast + 30%.
+- **Modelo Galpão:** área mínima ~150 m², equipe inicial de 3+ pessoas.
+- **COF** entregue com no mínimo 10 dias de antecedência da assinatura ou de qualquer pagamento.
+- **Instagram oficial:** @fastsistemasconstrutivo. O deck cita `fastdrywall.com.br` e `@fastdrywalloficial`; está **incorreto**, não usar.
+- **Do deck, não citar em conteúdo público:** Steel Conecta, Fast Obras, Fast Homes, Log Express (slide do ecossistema).
 
 **Modelo de franquia (Fast Franchising):**
 **Franquia de varejo estruturada** — venda de produtos para o sistema de construção leve, com padronização técnica validada, gestão profissional da cadeia de suprimentos, mix de produtos, integração com indústria/logística e expansão territorial organizada. Para construtores e engenheiros que querem estruturar uma operação sólida de vendas (abrir uma loja Fast).

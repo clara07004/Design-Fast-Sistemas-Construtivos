@@ -131,6 +131,12 @@ A skill `/calendario-comercial` já tem a especificação completa na seção "8
 
 ---
 
+**REGRA OBRIGATÓRIA — Funil Fast (Frio / Morno / Quente) na trilha regular (a partir de 07/12/2026)**
+
+Todo post regular (não franquia) do calendário, do `calendario-detalhado.md`, do `_aprovado.md`, do dashboard e do briefing recebe uma etapa: **Frio** (institucional, apresentar a loja), **Morno** (educacional, produtos e soluções) ou **Quente** (venda, oferta e oportunidade). Mix padrão **20% Frio / 55% Morno / 25% Quente**, ordenado na semana como apresentar → educar → ofertar. O Quente só usa oferta, preço, prazo ou condição **informados pela equipe Fast**; nunca inventar. Detalhe e CTAs por etapa em [_contexto/estrategia.md](_contexto/estrategia.md). A trilha de franquia não entra no funil.
+
+---
+
 ### Etapa 2 — Produção (escolher o fluxo pelo formato)
 
 **REGRA OBRIGATÓRIA — Confirmar o formato antes de produzir (exceto carrossel)**

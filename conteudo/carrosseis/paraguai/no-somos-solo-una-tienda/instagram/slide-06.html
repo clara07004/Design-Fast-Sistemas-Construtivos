@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .a { position:absolute; }
+  .anton { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; line-height:1.2; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .hlg { background:#1E7A3D; color:#fff; padding:0 18px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .red { color:#D21217; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .swipe { position:absolute; display:flex; align-items:center; gap:12px; background:#191A1A; border:2px solid rgba(255,255,255,.35); border-radius:9999px; padding:12px 26px; z-index:6; }
+  .swipe span { font-weight:700; font-size:22px; letter-spacing:0.08em; color:#fff; text-transform:uppercase; }
+
+  body, .canvas { background:#F5F4F2; }
+
+  .dots { z-index:0; }
+  .content { left:64px; top:84px; width:952px; z-index:3; }
+  .big { font-family:"Poppins",sans-serif; font-weight:700; font-size:62px; line-height:1.18; color:#191A1A; }
+  .big .r { color:#D21217; }
+  .dash { margin-top:22px; }
+  .body { font-size:30px; line-height:1.45; color:#3C3C3B; margin-top:22px; }
+  .img { left:64px; top:560px; width:952px; height:600px; object-fit:cover; object-position:50% 50%; border-radius:24px; box-shadow:0 24px 50px rgba(0,0,0,.25); z-index:2; }
+  .frame { left:40px; top:588px; width:952px; height:600px; border-radius:24px; background:#D21217; z-index:1; }
+  .logo { right:64px; bottom:54px; height:60px; z-index:3; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="dots"></div>
+<div class="a content">
+  <div class="big">Fast no solo acompañó<br>la evolución de la construcción.<br><span class="r">La ayudamos a construir.</span></div>
+  <div class="dash"></div>
+  <div class="body">Cuando tu proyecto pida <b style="color:#D21217">eficiencia</b>, nuestra experiencia va a estar acá.</div>
+</div>
+<div class="a frame"></div>
+<img class="a img" src="./img-slide06.jpg" alt="">
+<img class="a logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+</div>
+</body>
+</html>

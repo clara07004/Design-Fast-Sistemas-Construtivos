@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#fff; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.015em; color:#191A1A; line-height:1.2; }
+  .red { color:#D21217; }
+  .dash { width:120px; height:6px; background:#D21217; border-radius:3px; }
+  .photo { position:absolute; object-fit:cover; z-index:1; }
+  .bline { position:absolute; left:0; right:0; bottom:28px; height:3px; background:#D21217; z-index:5; }
+  .q { position:absolute; font-family:"Anton",sans-serif; color:#D21217; font-size:170px; line-height:1; z-index:4; }
+
+  .photo { left:500px; top:0; width:580px; height:720px; }
+  .wash { position:absolute; left:0; top:0; width:1080px; height:720px; background:linear-gradient(to right,#F5F4F2 0,#F5F4F2 42%,rgba(245,244,242,0) 56%); z-index:2; }
+  .q { left:64px; top:130px; }
+  .t { position:absolute; left:64px; top:270px; width:480px; z-index:4; font-size:90px; }
+  .dash { position:absolute; left:64px; top:760px; z-index:4; }
+  .redbox { position:absolute; left:64px; top:830px; width:430px; background:#B01419; border-radius:14px; padding:32px 30px; z-index:4; display:flex; flex-direction:column; gap:16px; color:#fff; font-size:30px; line-height:1.4; }
+  .panel { position:absolute; left:530px; top:690px; width:510px; background:#fff; border-radius:16px; padding:0 28px; z-index:4; box-shadow:0 14px 40px rgba(0,0,0,.14); }
+  .it { display:flex; gap:22px; align-items:center; padding:16px 0; border-bottom:2px solid #E4E4E4; }
+  .it:last-child { border-bottom:0; }
+  .ic { flex:none; width:92px; height:92px; border-radius:50%; background:#EBEBEB; display:flex; align-items:center; justify-content:center; }
+  .it b { display:block; font-family:"Anton",sans-serif; font-weight:400; letter-spacing:.015em; text-transform:uppercase; font-size:30px; color:#191A1A; margin-bottom:4px; }
+  .it span { font-size:26px; line-height:1.35; color:#3C3C3B; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="photo" src="./foto-s2.jpg" alt="">
+<div class="wash"></div>
+<div class="q">“</div>
+<div class="anton t">EL CLIENTE LO VE <span class="red">CARO</span> Y YO PIERDO LA VENTA.”</div>
+<div class="dash"></div>
+<div class="redbox"><svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="38" height="46" rx="4"/><path d="M20 24h14M20 34h10M20 44h8"/><circle cx="46" cy="44" r="12" fill="#B01419"/><path d="M40 44l5 5 9-10"/></svg><div>Cuando mostrás el <b>costo total</b> y el <b>plazo</b>, el argumento pasa a tu favor.</div></div>
+<div class="panel">
+ <div class="it"><div class="ic"><svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#D21217" stroke-width="4" stroke-linecap="round"><circle cx="36" cy="32" r="22" stroke="#191A1A"/><path d="M36 18v14l9 6"/><path d="M4 22h14M2 32h12M6 42h12"/></svg></div><div><b>Obra más rápida</b><span>Plazos menores significan más obras al año y más ganancia para vos.</span></div></div>
+ <div class="it"><div class="ic"><svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#191A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16h40M24 16v-6h16v6M16 16l3 40h26l3-40M26 26v22M32 26v22M38 26v22"/><path d="M52 40v14M46 48l6 6 6-6" stroke="#D21217"/></svg></div><div><b>Menos desperdicio</b><span>Materiales optimizados y corte preciso generan menos residuos y más ahorro.</span></div></div>
+ <div class="it"><div class="ic"><svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#191A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="9"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.7 5.7M44.7 44.7l5.7 5.7M13.6 50.4l5.7-5.7M44.7 19.3l5.7-5.7"/><path d="M20 52l24-24" stroke="#D21217"/></svg></div><div><b>Casi sin retrabajo</b><span>Sistema industrializado, más precisión y menos problemas en la obra.</span></div></div>
+</div>
+<div class="bline"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .sky { position:absolute; left:0; top:0; width:1080px; height:140px; background:linear-gradient(to bottom,#479EEC,#479EEC 60%,#5BA6EF); }
+  .bg { position:absolute; left:0; top:100px; width:1080px; height:1350px; }
+  .scrim-top { position:absolute; left:0; right:0; top:0; height:620px; background:linear-gradient(to bottom, rgba(8,26,64,0.62) 0%, rgba(8,26,64,0.45) 50%, rgba(8,26,64,0) 100%); }
+  .scrim-bottom { position:absolute; left:0; right:0; bottom:0; height:520px; background:linear-gradient(to top, rgba(18,20,24,0.96) 0%, rgba(18,20,24,0.88) 45%, rgba(18,20,24,0) 100%); }
+  .logo { position:absolute; top:56px; left:64px; height:48px; z-index:5; }
+  .content { position:absolute; left:64px; right:64px; top:136px; z-index:5; }
+  .label { font-weight:700; font-size:24px; letter-spacing:0.18em; color:#FFCE00; text-transform:uppercase; margin-bottom:14px; }
+  .headline { font-family:'Anton',sans-serif; font-size:86px; line-height:1.3; letter-spacing:0.01em; color:#fff; text-transform:uppercase; }
+  .hl-box { background:#D21217; color:#fff; padding:2px 18px; border-radius:8px; display:inline-block; }
+  .pin { position:absolute; left:482px; top:790px; width:116px; height:150px; z-index:4; filter:drop-shadow(0 10px 14px rgba(0,0,0,0.35)); }
+  .ring { position:absolute; left:470px; top:912px; width:140px; height:48px; border:4px solid rgba(255,255,255,0.9); border-radius:50%; z-index:3; }
+  .ring2 { position:absolute; left:440px; top:900px; width:200px; height:72px; border:3px solid rgba(255,255,255,0.45); border-radius:50%; z-index:3; }
+  .bottom { position:absolute; left:64px; right:64px; bottom:56px; z-index:5; }
+  .sub { font-weight:600; font-size:30px; line-height:1.4; color:#F5F4F2; max-width:940px; }
+  .rule { width:80px; height:8px; background:#D21217; margin:20px 0 26px; border-radius:2px; }
+  .footer { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+  .footer-note { font-weight:400; font-size:17px; color:#D6D6D6; max-width:470px; line-height:1.4; }
+  .cta-pill { flex:0 0 auto; font-weight:700; font-size:20px; color:#fff; border:2px solid #fff; border-radius:9999px; padding:14px 30px; white-space:nowrap; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="sky"></div>
+    <img class="bg" src="./img-post.png" alt="">
+    <div class="scrim-top"></div>
+    <div class="scrim-bottom"></div>
+    <img class="logo" src="../../../../marca/logos/logo-branco.png" alt="Fast">
+    <div class="content">
+      <div class="label">Fast Franchising</div>
+      <div class="headline">SUA REGIÃO TEM<br><span class="hl-box">POTENCIAL</span> PARA UMA<br>FRANQUIA FAST.</div>
+    </div>
+    <div class="ring2"></div><div class="ring"></div>
+    <svg class="pin" viewBox="0 0 116 150" xmlns="http://www.w3.org/2000/svg">
+      <path d="M58 148 C58 148 6 92 6 56 C6 27 29 4 58 4 C87 4 110 27 110 56 C110 92 58 148 58 148 Z" fill="#D21217" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="58" cy="56" r="20" fill="#fff"/>
+    </svg>
+    <div class="bottom">
+      <div class="sub">Construtor, engenheiro ou empreendedor da construção: avaliamos com você o modelo da loja Fast Franchising na sua região.</div>
+      <div class="rule"></div>
+      <div class="footer">
+        <div class="footer-note">Primeira franquia de drywall do Brasil. Maior rede do setor certificada pela ABF.</div>
+        <div class="cta-pill">Agende uma conversa estratégica</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

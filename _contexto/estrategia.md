@@ -17,7 +17,24 @@
 
 ---
 
-## Jornada de conteúdo por etapa do funil
+## Funil Fast: Frio, Morno e Quente (a partir de 07/12/2026)
+
+Lógica oficial da Fast para a **trilha regular** (loja): primeiro a Fast se apresenta, depois educa sobre produtos, por fim ativa ofertas para converter. A trilha de franquia fica fora e segue com funil próprio. Todo post regular do calendário e do briefing leva a etapa marcada.
+
+| Etapa | Objetivo | Equivale a | Conteúdo | CTA |
+|---|---|---|---|---|
+| **Frio** (apresentando a loja) | reconhecimento, confiança, primeiro contato | Institucional | Fast, especialização em sistemas construtivos, mix da loja, credibilidade, variedade, pronta entrega, atendimento técnico. Fala com gesseiros, instaladores, construtoras, arquitetos e cliente final | Fale com um especialista |
+| **Morno** (produtos e soluções) | interesse, consideração, orçamento | Educacional | Categorias (drywall, steel frame, perfis, placas, massas, fitas, parafusos, isolamentos, ferramentas), aplicações, diferenciais técnicos, combinações de compra, soluções para obra | Fale com um especialista |
+| **Quente** (oferta e oportunidades) | venda e recompra | Venda | Promoção, condição especial, combo, oportunidade da semana, fechamento de orçamento; urgência por estoque, prazo, preço ou benefício | Ver na loja |
+
+**Mix padrão:** 20% Frio / 55% Morno / 25% Quente (substitui o 60/30/10 educacional/venda/institucional). Sequência da semana: apresentar, educar, ofertar.
+**Canais da jornada:** loja, WhatsApp, televendas, Instagram, ações locais.
+**Quente depende de dado real:** a equipe Fast informa as ofertas (a campanha costuma rodar por fora do sistema). Sem oferta informada, o Quente fica em "Ver na loja" com produto e lista de material, sem inventar preço, prazo ou promoção.
+**Campanha de oferta:** quando há campanha, o padrão é um carrossel com os produtos da campanha.
+
+---
+
+## Jornada de conteúdo por etapa do funil (visão geral, anterior)
 
 **Descoberta**
 Conteúdo educativo e visual: "o que é steel frame", "drywall é frágil?", comparativos, tour por obra. Formato: carrossel educativo, Reels de obra, post estático com dado.

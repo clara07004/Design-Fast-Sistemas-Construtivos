@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; left:0; top:0; width:1080px; height:900px; object-fit:cover; object-position:64% 0%; }
+  .shade-top { position:absolute; inset:0; background:linear-gradient(to bottom, rgba(8,8,8,0.55) 0%, rgba(8,8,8,0) 16%); }
+  .shade-bottom { position:absolute; left:0; right:0; top:430px; height:480px; background:linear-gradient(to bottom, rgba(25,26,26,0) 0%, rgba(25,26,26,0.85) 55%, #191A1A 100%); }
+  .logo { position:absolute; top:50px; left:64px; height:50px; z-index:5; filter:drop-shadow(0 2px 6px rgba(0,0,0,0.5)); }
+  .stripe { position:absolute; left:0; top:0; bottom:0; width:14px; background:#D21217; z-index:6; }
+  .col { position:absolute; left:64px; right:64px; bottom:196px; z-index:5; }
+  .label { font-weight:700; font-size:22px; letter-spacing:0.18em; color:#FFCE00; text-transform:uppercase; margin-bottom:12px; }
+  .headline { font-family:'Anton',sans-serif; font-size:90px; line-height:1.28; letter-spacing:0.012em; color:#fff; text-transform:uppercase; }
+  .hl-box { background:#D21217; color:#fff; padding:2px 18px; border-radius:8px; display:inline-block; }
+  .rule { width:90px; height:8px; background:#D21217; border-radius:2px; margin:20px 0 20px; }
+  .sub { font-weight:600; font-size:29px; line-height:1.4; color:#F5F4F2; max-width:940px; }
+  .foot { position:absolute; left:64px; right:64px; bottom:56px; z-index:5; }
+  .cta { display:inline-block; font-weight:700; font-size:25px; color:#fff; border:2px solid #fff; border-radius:9999px; padding:14px 38px; white-space:nowrap; }
+  .note { margin-top:16px; font-weight:400; font-size:19px; line-height:1.4; color:#D9D9D9; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-post.jpg" alt="">
+    <div class="shade-top"></div>
+    <div class="shade-bottom"></div>
+    <div class="stripe"></div>
+    <img class="logo" src="../../../../marca/logos/logo-branco.png" alt="Fast">
+    <div class="col">
+      <div class="label">Franquia Fast</div>
+      <div class="headline">A PRIMEIRA<br>FRANQUIA DE<br>DRYWALL <span class="hl-box">DO BRASIL.</span></div>
+      <div class="rule"></div>
+      <div class="sub">Registrada na ABF, a Fast Franchising é hoje a maior rede certificada do setor. A sua região pode ser a próxima.</div>
+    </div>
+    <div class="foot">
+      <div class="cta">Agende uma conversa estratégica</div>
+      <div class="note">Condições de abertura na Circular de Oferta de Franquia.</div>
+    </div>
+  </div>
+</body>
+</html>

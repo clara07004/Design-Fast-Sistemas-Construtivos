@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; }
+</style>
+</head>
+<body>
+<div style="position:relative;width:1080px;height:1350px;overflow:hidden;background:#D21217;">
+
+  <!-- foto (textura de zinco) à esquerda -->
+  <div style="position:absolute;top:0;left:0;width:560px;height:1350px;overflow:hidden;">
+    <img src="./img-slide03.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;">
+  </div>
+
+  <!-- cunha vermelha decorativa na costura -->
+  <div style="position:absolute;left:528px;top:0;width:64px;height:1350px;background:#D21217;clip-path:polygon(100% 0, 100% 100%, 0 100%);z-index:2;"></div>
+
+  <!-- painel vermelho à direita -->
+  <div style="position:absolute;right:0;top:0;width:520px;height:1350px;background:#D21217;z-index:1;"></div>
+
+  <!-- conteúdo do painel -->
+  <div style="position:absolute;right:0;top:50%;transform:translateY(-50%);width:520px;padding:0 56px;z-index:3;">
+    <div style="font-family:'Anton';font-size:56px;line-height:1.2;letter-spacing:0.015em;color:#FFFFFF;text-transform:uppercase;">
+      ¿Cuánto<br>dura?
+    </div>
+    <div style="width:64px;height:6px;background:#FFFFFF;margin-top:20px;border-radius:3px;"></div>
+    <div style="font-family:'Poppins';font-weight:400;font-size:26px;line-height:1.5;color:#FFFFFF;margin-top:24px;">
+      El acero de la estructura es galvanizado, con una capa de zinc que protege contra la corrosión por décadas. La vida útil real depende del proyecto y del mantenimiento, pero la protección contra la oxidación ya viene de fábrica, antes de que cualquier perfil llegue a la obra.
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

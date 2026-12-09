@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; color:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:linear-gradient(180deg,#F7F6F4 0%,#EFEEEC 100%); }
+  .red { color:#D21217; }
+  .tick { position:absolute; width:76px; height:7px; background:#D21217; border-radius:3px; z-index:4; }
+  .h { font-family:"Poppins",sans-serif; font-weight:700; letter-spacing:-0.01em; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.012em; }
+  .abs { position:absolute; }
+  .pill { position:absolute; display:flex; align-items:center; gap:12px; border-radius:9999px; padding:12px 18px 12px 28px; z-index:6; font-weight:700; font-size:28px; }
+  .pill i { display:flex; width:42px; height:42px; border-radius:50%; align-items:center; justify-content:center; font-style:normal; font-size:18px; }
+
+
+  .tick1 { left:78px; top:88px; }
+  .t { position:absolute; left:78px; top:140px; font-size:86px; line-height:1.1; z-index:4; }
+  .quote { position:absolute; left:78px; top:370px; width:700px; padding-left:34px; border-left:4px solid #D21217; font-size:34px; line-height:1.45; color:#3C3C3B; z-index:4; }
+  .quote b { color:#191A1A; }
+  .card { position:absolute; left:540px; top:580px; width:600px; height:760px; background:rgba(25,26,26,0.04); border-radius:60px; z-index:1; }
+  .img { position:absolute; left:130px; top:770px; width:855px; height:520px; object-fit:cover; border-radius:44px; z-index:3; box-shadow:0 18px 40px rgba(0,0,0,0.12); }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="tick tick1"></div>
+<div class="t h">La verdad es que<br><span class="red">es segura.</span></div>
+<div class="quote">Detrás del acabado hay una <b>estructura de acero galvanizado</b>, la misma familia de acero que <b>sostiene puentes y edificios</b>, calculada por ingeniería para aguantar el <b>peso entero</b> de la construcción.</div>
+<div class="card"></div>
+<img class="img" src="./img-slide03.jpg" alt="">
+</div>
+</body>
+</html>

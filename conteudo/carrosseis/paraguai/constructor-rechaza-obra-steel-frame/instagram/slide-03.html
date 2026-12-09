@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#fff; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.015em; color:#191A1A; line-height:1.2; }
+  .red { color:#D21217; }
+  .dash { width:120px; height:6px; background:#D21217; border-radius:3px; }
+  .photo { position:absolute; object-fit:cover; z-index:1; }
+  .bline { position:absolute; left:0; right:0; bottom:28px; height:3px; background:#D21217; z-index:5; }
+  .q { position:absolute; font-family:"Anton",sans-serif; color:#D21217; font-size:170px; line-height:1; z-index:4; }
+
+  .canvas { background:#fff; }
+  .photo { left:545px; top:40px; width:535px; height:860px; }
+  .wash { position:absolute; left:0; top:0; width:1080px; height:920px; background:linear-gradient(to right,#fff 0,#fff 46%,rgba(255,255,255,0) 60%); z-index:2; }
+  .q { left:64px; top:110px; }
+  .t { position:absolute; left:64px; top:250px; width:500px; z-index:4; font-size:80px; }
+  .dash { position:absolute; left:64px; top:790px; z-index:4; }
+  .p { position:absolute; left:64px; top:830px; width:480px; z-index:4; font-size:28px; line-height:1.45; color:#3C3C3B; }
+  .p b { color:#191A1A; }
+  .green { position:absolute; left:48px; right:48px; top:1130px; height:140px; background:#1E7A3D; border-radius:12px; z-index:4; display:flex; align-items:center; gap:34px; padding:0 40px; color:#fff; font-size:32px; line-height:1.4; }
+  .green .sep { width:2px; height:90px; background:rgba(255,255,255,.55); flex:none; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="photo" src="./foto-s3.jpg" alt="">
+<div class="wash"></div>
+<div class="q">“</div>
+<div class="anton t">“NO VOY A ENCONTRAR UN PROVEEDOR QUE <span class="red">ENTREGUE TODO BIEN.</span>”</div>
+<div class="dash"></div>
+<div class="p">Ese es el punto que separa la obra tranquila del dolor de cabeza. Trabajar con un proveedor que entrega <b>kit completo, en el plazo</b> y con <b>soporte técnico</b> cambia el juego.</div>
+<div class="green"><svg viewBox="0 0 64 64" width="96" height="96" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 44a24 24 0 0148 0"/><path d="M4 44h56v8H4zM28 20v24M36 20v24"/></svg><div class="sep"></div><div>Es menos tiempo corriendo detrás del material y <b>más tiempo ejecutando.</b></div></div>
+<div class="bline"></div>
+</div>
+</body>
+</html>

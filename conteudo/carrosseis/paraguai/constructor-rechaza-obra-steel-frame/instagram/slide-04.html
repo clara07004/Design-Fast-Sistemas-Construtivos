@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#fff; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.015em; color:#191A1A; line-height:1.2; }
+  .red { color:#D21217; }
+  .dash { width:120px; height:6px; background:#D21217; border-radius:3px; }
+  .photo { position:absolute; object-fit:cover; z-index:1; -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 80%,transparent 100%); mask-image:linear-gradient(to bottom,#000 0,#000 80%,transparent 100%); }
+  .bline { position:absolute; left:0; right:0; bottom:28px; height:3px; background:#D21217; z-index:5; }
+  .q { position:absolute; font-family:"Anton",sans-serif; color:#D21217; font-size:170px; line-height:1; z-index:4; }
+
+  .canvas { background:#fff; }
+  .photo { left:665px; top:0; width:415px; height:760px; }
+  .wash { position:absolute; left:0; top:0; width:1080px; height:900px; background:linear-gradient(to right,#fff 0,#fff 56%,rgba(255,255,255,0) 70%); z-index:2; }
+  .q { left:64px; top:110px; }
+  .t { position:absolute; left:64px; top:250px; width:600px; z-index:4; font-size:70px; }
+  .dash { position:absolute; left:64px; top:650px; z-index:4; }
+  .row { position:absolute; left:64px; width:620px; z-index:4; display:flex; gap:22px; align-items:center; font-size:27px; line-height:1.4; color:#3C3C3B; }
+  .row b { color:#191A1A; }
+  .ic { flex:none; width:92px; height:92px; border-radius:50%; background:#EBEBEB; display:flex; align-items:center; justify-content:center; }
+  .sep { position:absolute; left:64px; width:620px; height:2px; background:#DADADA; z-index:4; }
+  .gray { position:absolute; left:130px; right:60px; top:1090px; background:#6F7378; border-radius:16px; padding:26px 36px; z-index:4; color:#fff; font-size:30px; line-height:1.4; display:flex; gap:28px; align-items:center; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="photo" src="./foto-s4.jpg" alt="">
+<div class="wash"></div>
+<div class="q">“</div>
+<div class="anton t">“NECESITO MÁQUINAS Y <span class="red">EQUIPO ESPECIALIZADO</span> QUE NO TENGO.”</div>
+<div class="dash"></div>
+<div class="row" style="top:770px;"><div class="ic"><svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#191A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14h34a6 6 0 016 6v10H8z"/><path d="M48 22h10M20 30v12h12V30"/><path d="M22 42l-4 14h12l-2-14" stroke="#D21217"/></svg></div><div>El montaje es en seco, atornillado, con <b>herramientas</b> que buena parte de los equipos ya usa.</div></div>
+<div class="sep" style="top:905px;"></div>
+<div class="row" style="top:930px;"><div class="ic"><svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#191A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="40" width="10" height="16"/><rect x="26" y="30" width="10" height="26"/><rect x="44" y="18" width="10" height="38"/><path d="M8 26l16-12 10 6 18-14" stroke="#D21217"/></svg></div><div>La curva de aprendizaje existe, pero es <b style="color:#D21217">rápida</b>, y quien domina <b>sale adelante</b> en un mercado con poca mano de obra calificada.</div></div>
+<div class="gray"><svg viewBox="0 0 64 64" width="84" height="84" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="36" cy="36" r="22"/><path d="M30 8h12M36 8v6M36 36l10-12"/><path d="M4 28h14M2 38h12M6 48h12"/></svg><div>Menos complejidad, más agilidad y ventaja competitiva.</div></div>
+<div class="bline"></div>
+</div>
+</body>
+</html>

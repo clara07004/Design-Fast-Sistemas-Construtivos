@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,400;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#D21217; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#D21217; }
+
+  .photo { position:absolute; left:0; top:0; width:1080px; height:810px; }
+  .photo img { width:100%; height:100%; object-fit:cover; object-position:12% 50%; display:block; }
+  .scrim { position:absolute; left:0; top:0; width:1080px; height:810px; background:linear-gradient(to right, rgba(0,0,0,0.0) 0%, rgba(0,0,0,0.0) 60%, rgba(0,0,0,0.12) 100%); }
+  .logo { position:absolute; top:52px; right:64px; height:48px; z-index:5; filter:drop-shadow(0 2px 6px rgba(0,0,0,0.45)); }
+
+  /* calendario de dezembro/2026 (1 dez = terca; 25 dez = sexta) */
+  .cal { position:absolute; left:70px; top:112px; width:440px; transform:rotate(-2deg); transform-origin:50% 0; z-index:3; }
+  .hanger { position:relative; height:26px; background:linear-gradient(#D9B88F,#B98F5F); border-radius:6px; box-shadow:0 6px 14px rgba(0,0,0,0.25); margin:0 -14px; z-index:2; }
+  .paper { background:#FBF7EF; margin-top:-6px; padding:40px 30px 30px; box-shadow:0 20px 40px rgba(0,0,0,0.30); }
+  .month { font-weight:400; font-size:46px; letter-spacing:0.14em; color:#3C3C3B; text-align:center; }
+  .year { font-weight:600; font-size:20px; letter-spacing:0.3em; color:#8A8480; text-align:center; margin-top:2px; }
+  .grid { display:grid; grid-template-columns:repeat(7,1fr); row-gap:10px; margin-top:26px; text-align:center; }
+  .grid .w { font-weight:600; font-size:15px; letter-spacing:0.04em; color:#D21217; padding-bottom:6px; border-bottom:2px solid rgba(60,60,59,0.15); }
+  .grid .w.d { color:#3C3C3B; }
+  .grid .n { font-weight:400; font-size:26px; line-height:46px; color:#3C3C3B; }
+  .grid .n.r { color:#D21217; }
+  .grid .n.mark { position:relative; isolation:isolate; color:#fff; font-weight:700; }
+  .grid .n.mark::before { content:""; position:absolute; left:50%; top:50%; width:50px; height:50px; margin:-25px 0 0 -25px; border-radius:50%; background:#D21217; z-index:-1; box-shadow:0 4px 10px rgba(210,18,23,0.45); }
+  .grid .n.mark span { position:relative; z-index:1; }
+
+  .panel { position:absolute; left:0; top:810px; width:1080px; height:540px; background:linear-gradient(160deg,#D21217 0%,#B50F14 100%); z-index:4; overflow:hidden; }
+  .panel::after { content:""; position:absolute; right:-120px; bottom:-170px; width:420px; height:420px; border:3px solid rgba(255,255,255,0.28); border-radius:50%; }
+  .diamond { position:absolute; right:64px; top:748px; width:96px; height:96px; background:linear-gradient(135deg,#D21217 0%,#7D1715 100%); transform:rotate(45deg); border-radius:16px; box-shadow:0 12px 24px rgba(0,0,0,0.28); z-index:6; border:3px solid #fff; }
+
+  .content { position:absolute; left:64px; right:64px; top:866px; z-index:5; }
+  .l1 { font-family:'Anton',sans-serif; font-size:68px; line-height:1.3; letter-spacing:0.015em; color:#fff; text-transform:uppercase; }
+  .l2 { font-style:italic; font-weight:700; font-size:50px; line-height:1.3; color:#fff; margin-top:4px; }
+  .sub { font-weight:600; font-size:28px; line-height:1.4; color:rgba(255,255,255,0.92); margin-top:22px; max-width:900px; }
+
+  .footer { position:absolute; left:64px; right:64px; bottom:56px; z-index:5; display:flex; align-items:center; justify-content:flex-end; }
+  .cta-pill { font-weight:700; font-size:24px; color:#D21217; background:#fff; border-radius:9999px; padding:16px 36px; white-space:nowrap; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="photo"><img src="./img-post.png" alt=""></div>
+    <div class="scrim"></div>
+    <img class="logo" src="../../../../marca/logos/logo-branco.png" alt="Fast">
+
+    <div class="cal">
+      <div class="hanger"></div>
+      <div class="paper">
+        <div class="month">DEZEMBRO</div>
+        <div class="year">2026</div>
+        <div class="grid">
+          <div class="w">DOM</div><div class="w d">SEG</div><div class="w d">TER</div><div class="w d">QUA</div><div class="w d">QUI</div><div class="w d">SEX</div><div class="w">SÁB</div>
+          <div class="n"></div><div class="n"></div><div class="n">1</div><div class="n">2</div><div class="n">3</div><div class="n">4</div><div class="n r">5</div>
+          <div class="n r">6</div><div class="n">7</div><div class="n">8</div><div class="n">9</div><div class="n">10</div><div class="n">11</div><div class="n r">12</div>
+          <div class="n r">13</div><div class="n">14</div><div class="n">15</div><div class="n">16</div><div class="n">17</div><div class="n">18</div><div class="n r">19</div>
+          <div class="n r">20</div><div class="n">21</div><div class="n">22</div><div class="n">23</div><div class="n">24</div><div class="n mark"><span>25</span></div><div class="n r">26</div>
+          <div class="n r">27</div><div class="n">28</div><div class="n">29</div><div class="n">30</div><div class="n">31</div><div class="n"></div><div class="n"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel"></div>
+    <div class="diamond"></div>
+    <div class="content">
+      <div class="l1">Faltam 9 semanas para o Natal.</div>
+      <div class="l2">Sua obra vai estar pronta?</div>
+      <div class="sub">Planeje agora com Steel Frame e Drywall: obra a seco, limpa e com menos entulho que a&nbsp;alvenaria.</div>
+    </div>
+    <div class="footer">
+      <div class="cta-pill">Fale com um especialista</div>
+    </div>
+  </div>
+</body>
+</html>

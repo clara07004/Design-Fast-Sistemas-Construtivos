@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .prod { font-weight:700; color:#D21217; }
+  .body { color:#3C3C3B; }
+
+  .photo { position:absolute; left:0; top:0; width:430px; height:1350px; z-index:1; clip-path:polygon(0 0,100% 0,78% 100%,0 100%); }
+  .photo img { width:100%; height:100%; object-fit:cover; object-position:30% center; }
+  .content { position:absolute; left:470px; right:56px; top:250px; z-index:3; }
+  .title { font-size:68px; line-height:1.3; }
+  .dash { margin:24px 0 28px; }
+  .body { font-size:29px; line-height:1.45; }
+  .spec { margin-top:18px; background:#191A1A; border-radius:14px; padding:26px 30px; }
+  .spec .k { font-family:"Anton",sans-serif; font-size:46px; letter-spacing:0.02em; color:#fff; line-height:1.2; }
+  .spec .v { font-weight:600; font-size:26px; color:#FFCE00; margin-top:4px; }
+  .norma { margin-top:28px; font-size:22px; font-weight:600; color:#717578; letter-spacing:0.04em; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="photo"><img src="./img-slide02.png" alt=""></div>
+<div class="content">
+  <div class="title">QUÉ CAMBIA<br>ENTRE <span class="hl">LAS CLASES</span></div>
+  <div class="dash"></div>
+  <div class="body">La argamasa adhesiva se clasifica por su adherencia. La clase correcta para el ambiente evita desprendimientos y retrabajo.</div>
+  <div class="spec" style="margin-top:38px"><div class="k">ACI y ACII</div><div class="v">uso estándar</div></div>
+  <div class="spec"><div class="k">ACIII</div><div class="v">mayor adherencia</div></div>
+</div>
+</div>
+</body>
+</html>

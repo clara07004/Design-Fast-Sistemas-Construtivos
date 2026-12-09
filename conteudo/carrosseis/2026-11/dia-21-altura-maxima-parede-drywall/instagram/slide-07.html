@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"Poppins",sans-serif;background:#F5F4F2}
+.canvas{position:relative;width:1080px;height:1350px;overflow:hidden;background:#F5F4F2}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.title{font-family:"Anton",sans-serif;letter-spacing:.015em;text-transform:uppercase;color:#191A1A;line-height:1.3}
+.hl{background:#D21217;color:#fff;padding:2px 14px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.red{color:#D21217}
+.dash{width:100px;height:8px;background:#D21217;border-radius:4px}
+.body{font-size:30px;line-height:1.42;color:#3C3C3B}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(25,26,26,.10) 2px,transparent 2.5px);background-size:34px 34px}
+.diamond{position:absolute;width:110px;height:110px;background:linear-gradient(135deg,#D21217 0%,#7D1715 100%);transform:rotate(45deg);border-radius:16px;box-shadow:0 14px 28px rgba(0,0,0,.25)}
+.logo{position:absolute;top:48px;left:64px;height:56px;z-index:6}
+
+.photo{position:absolute;left:0;right:0;top:0;height:600px;clip-path:polygon(0 0,100% 0,100% 100%,0 84%);z-index:1}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.col{position:absolute;left:64px;right:64px;top:650px;z-index:3}
+.title{font-size:78px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.it{display:flex;align-items:center;gap:18px;background:#fff;border-radius:16px;padding:22px 24px;border-left:8px solid #D21217;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.it .n{font-family:"Anton",sans-serif;font-size:56px;color:#D21217;line-height:1}
+.it .t{font-weight:700;font-size:28px;color:#191A1A;line-height:1.25}
+
+</style></head><body><div class="canvas">
+<div class="photo"><img src="./img-slide07.png" alt=""></div>
+<img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+<div class="col"><div class="title">QUATRO COISAS <span class="red">DEFINEM</span> A ALTURA</div><div class="dash" style="margin-top:14px"></div>
+<div class="grid">
+<div class="it"><span class="n">1</span><span class="t">Largura do montante</span></div>
+<div class="it"><span class="n">2</span><span class="t">Espaçamento entre montantes</span></div>
+<div class="it"><span class="n">3</span><span class="t">Número de chapas</span></div>
+<div class="it"><span class="n">4</span><span class="t">Lã na cavidade</span></div>
+</div></div>
+
+</div></body></html>

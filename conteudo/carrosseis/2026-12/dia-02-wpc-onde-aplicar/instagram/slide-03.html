@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#D21217; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#D21217; }
+  .photo { position:absolute; left:0; top:0; width:620px; height:1350px; clip-path:polygon(0 0,100% 0,82% 100%,0 100%); z-index:2; }
+  .photo img { width:100%; height:100%; object-fit:cover; object-position:30% 50%; }
+  .tex { position:absolute; inset:0; background:linear-gradient(135deg,#D21217 0%,#A91918 100%); }
+  .col { position:absolute; left:660px; right:56px; top:300px; z-index:4; color:#fff; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#fff; font-size:68px; line-height:1.3; }
+  .hly { background:#FFCE00; color:#191A1A; padding:2px 12px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .dash { width:90px; height:8px; background:#fff; border-radius:4px; margin-top:22px; }
+  .body { font-size:28px; line-height:1.45; color:#fff; margin-top:24px; }
+  .dm { position:absolute; right:-40px; bottom:-40px; width:200px; height:200px; background:#7D1715; transform:rotate(45deg); border-radius:24px; z-index:3; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="tex"></div>
+  <div class="dm"></div>
+  <div class="photo"><img src="./img-slide03.jpg" alt=""></div>
+  <div class="col">
+    <div class="title">NA PAREDE, <span class="hly" style="white-space:nowrap">A&nbsp;LUZ</span> FAZ O DESENHO</div>
+    <div class="dash"></div>
+    <div class="body">Faixas de LED entre os painéis e no contorno do nicho dão profundidade à parede de destaque.</div>
+  </div>
+</div>
+</body>
+</html>

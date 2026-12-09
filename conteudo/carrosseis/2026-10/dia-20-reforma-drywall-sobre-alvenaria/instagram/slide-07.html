@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; line-height:1.3; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .red { color:#D21217; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .body { font-size:30px; line-height:1.45; color:#3C3C3B; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .diamond { position:absolute; width:120px; height:120px; background:linear-gradient(135deg,#D21217 0%,#7D1715 100%); transform:rotate(45deg); border-radius:18px; box-shadow:0 14px 28px rgba(0,0,0,0.25); }
+
+  .bg { object-position:center 35%; }
+  .card { position:absolute; left:48px; right:48px; bottom:72px; background:rgba(25,26,26,0.93); border-radius:20px; padding:48px 52px 48px; z-index:3; }
+  .tag { display:flex; align-items:center; gap:14px; }
+  .tri { width:0; height:0; border-left:22px solid transparent; border-right:22px solid transparent; border-bottom:38px solid #FFCE00; position:relative; }
+  .tri::after { content:"!"; position:absolute; left:-5px; top:8px; font-weight:700; font-size:22px; color:#191A1A; }
+  .tagtxt { font-weight:700; font-size:22px; letter-spacing:0.14em; color:#FFCE00; text-transform:uppercase; }
+  .title { font-size:64px; color:#fff; margin-top:16px; }
+  .row { display:flex; align-items:center; gap:34px; margin-top:26px; }
+  .big { font-family:"Anton",sans-serif; font-size:180px; line-height:1.15; color:#FFCE00; letter-spacing:0.01em; white-space:nowrap; }
+  .body { color:#F5F4F2; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="bg" src="./img-slide07.jpg" alt="">
+<div class="card">
+  <div class="tag"><div class="tri"></div><div class="tagtxt">Revestimento estruturado</div></div>
+  <div class="title">ATENÇÃO À JUNTA DE DILATAÇÃO</div>
+  <div class="row"><div class="big">15 m</div><div class="body">Juntas de dilatação a cada 15 m no máximo.</div></div>
+</div>
+</div>
+</body>
+</html>

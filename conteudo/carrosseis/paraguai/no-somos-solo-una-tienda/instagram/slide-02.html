@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .a { position:absolute; }
+  .anton { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; line-height:1.2; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .hlg { background:#1E7A3D; color:#fff; padding:0 18px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .red { color:#D21217; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .swipe { position:absolute; display:flex; align-items:center; gap:12px; background:#191A1A; border:2px solid rgba(255,255,255,.35); border-radius:9999px; padding:12px 26px; z-index:6; }
+  .swipe span { font-weight:700; font-size:22px; letter-spacing:0.08em; color:#fff; text-transform:uppercase; }
+
+  body, .canvas { background:#191A1A; }
+
+  .photo { left:0; top:0; width:1080px; height:860px; object-fit:cover; object-position:50% 30%; z-index:1; }
+  .stripe { left:0; top:660px; width:1080px; height:700px; background:#D21217; clip-path:polygon(0 0,100% 12%,100% 100%,0 100%); z-index:2; }
+  .panel { left:0; top:684px; width:1080px; height:666px; background:#191A1A; clip-path:polygon(0 0,100% 12%,100% 100%,0 100%); z-index:3; }
+  .content { left:64px; top:760px; width:952px; z-index:5; }
+  .title { font-size:88px; color:#fff; line-height:1.22; }
+  .dash { margin-top:18px; background:#fff; }
+  .body { font-size:28px; line-height:1.5; color:#F5F4F2; margin-top:22px; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="a photo" src="./img-slide02.jpg" alt="">
+<div class="a stripe"></div><div class="a panel"></div>
+<div class="a content">
+  <div class="anton title">DE LA FÁBRICA<br><span class="hl">AL MOSTRADOR.</span></div>
+  <div class="dash"></div>
+  <div class="body">En la producción, Fast integra industria y logística estructurada para que el material correcto llegue sin cuellos de botella. Y en el comercio minorista, es una de las mayores redes de Brasil en steel frame y drywall, con el mix completo, del perfil al acabado.</div>
+</div>
+</div>
+</body>
+</html>

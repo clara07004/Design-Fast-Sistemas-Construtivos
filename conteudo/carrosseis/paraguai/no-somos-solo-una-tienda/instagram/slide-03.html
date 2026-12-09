@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .a { position:absolute; }
+  .anton { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; line-height:1.2; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .hlg { background:#1E7A3D; color:#fff; padding:0 18px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .red { color:#D21217; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .swipe { position:absolute; display:flex; align-items:center; gap:12px; background:#191A1A; border:2px solid rgba(255,255,255,.35); border-radius:9999px; padding:12px 26px; z-index:6; }
+  .swipe span { font-weight:700; font-size:22px; letter-spacing:0.08em; color:#fff; text-transform:uppercase; }
+
+  body, .canvas { background:#F5F4F2; }
+
+  .dots { z-index:0; }
+  .content { left:64px; top:72px; width:952px; z-index:5; }
+  .title { font-size:90px; color:#191A1A; line-height:1.2; }
+  .dash { margin-top:18px; }
+  .body { font-size:28px; line-height:1.5; color:#3C3C3B; margin-top:22px; }
+  .photo { left:0; top:600px; width:1080px; height:750px; object-fit:cover; object-position:50% 40%; clip-path:polygon(0 9%,100% 0,100% 100%,0 100%); z-index:2; }
+  .stripe { left:0; top:578px; width:1080px; height:300px; background:#D21217; clip-path:polygon(0 17%,100% 0,100% 100%,0 100%); z-index:1; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="dots"></div>
+<div class="a content">
+  <div class="anton title">DE LA OBRA<br><span class="red">A LA FRANQUICIA.</span></div>
+  <div class="dash"></div>
+  <div class="body">En Fast Obras, la ingeniería entra en las mayores obras del sector con soporte técnico de punta a punta, y en Fast Homes se vuelve casas modulares en steel frame. Con Fast Franchising, ese método se convirtió en negocio: la primera franquicia de drywall de Brasil.</div>
+</div>
+<div class="a stripe"></div>
+<img class="a photo" src="./img-slide03.jpg" alt="">
+</div>
+</body>
+</html>

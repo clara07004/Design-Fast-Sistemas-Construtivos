@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center top; }
+  .title { font-family:'Anton',sans-serif; letter-spacing:0.015em; text-transform:uppercase; }
+  .hl { background:#D21217; color:#fff; padding:2px 16px; display:inline-block; border-radius:6px; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+
+  .card { position:absolute; left:56px; right:56px; bottom:80px; z-index:3; background:rgba(245,244,242,0.95); border-radius:24px; padding:52px 56px 56px; box-shadow:0 12px 40px rgba(0,0,0,0.18); }
+  .title { font-size:84px; line-height:1.2; color:#191A1A; }
+  .dash { margin:24px 0 26px; }
+  .body { font-size:32px; line-height:1.45; color:#3C3C3B; text-wrap:balance; }
+  .body b { color:#191A1A; font-weight:700; }
+  .chips { display:flex; gap:16px; margin-top:30px; }
+  .chip { font-family:'Anton',sans-serif; font-size:38px; line-height:1.25; letter-spacing:0.03em; color:#fff; padding:2px 22px; border-radius:6px; }
+  .ru { background:#1E7A3D; }
+  .st { background:#3C3C3B; }
+  .chipt { font-size:26px; font-weight:600; color:#3C3C3B; align-self:center; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="bg" src="./img-slide06.png" alt="">
+<div class="card">
+  <div class="title">ANTES DE <span class="hl">COMPRAR</span></div>
+  <div class="dash"></div>
+  <div class="body">Contá qué ambientes tienen humedad y <b>pasale la lista al especialista</b>. Él separa los metros de RU y de ST.</div>
+  <div class="chips"><div class="chip ru">RU</div><div class="chip st">ST</div><div class="chipt">cada una donde corresponde</div></div>
+</div>
+</div>
+</body>
+</html>

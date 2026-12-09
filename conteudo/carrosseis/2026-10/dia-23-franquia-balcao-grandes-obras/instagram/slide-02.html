@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./common.css">
+<style>
+ .photo { position:absolute; left:0; top:0; width:330px; height:1350px; z-index:2; clip-path:polygon(0 0,100% 0,68% 100%,0 100%); }
+ .photo img { width:100%; height:100%; object-fit:cover; object-position:42% 50%; display:block; }
+ .bar { position:absolute; left:262px; top:0; width:16px; height:1350px; background:#D21217; z-index:3; clip-path:polygon(0 0,100% 0,68% 100%,0 100%); display:none; }
+ .head { position:absolute; left:330px; right:48px; top:84px; z-index:5; }
+ .title { font-size:72px; line-height:1.2; margin-top:18px; }
+ .dash { margin-top:16px; }
+ .list { position:absolute; left:312px; right:48px; top:470px; z-index:5; display:flex; flex-direction:column; gap:18px; }
+ .row { display:flex; align-items:center; height:186px; background:#fff; border-radius:18px; border:1px solid #E4E2DF; box-shadow:0 8px 20px rgba(0,0,0,0.07); overflow:hidden; }
+ .num { flex:0 0 108px; height:100%; display:flex; align-items:center; justify-content:center; font-family:"Anton",sans-serif; font-size:56px; color:#D21217; border-right:1px solid #E4E2DF; }
+ .info { padding:0 26px; }
+ .name { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.015em; font-size:40px; line-height:1.25; color:#191A1A; }
+ .desc { text-wrap:balance; font-size:28px; line-height:1.3; color:#3C3C3B; margin-top:4px; }
+ .row.hero { background:#191A1A; border-color:#191A1A; }
+ .row.hero .num { background:#D21217; color:#fff; border-right:none; }
+ .row.hero .name { color:#fff; }
+ .row.hero .desc { color:#E9E8E6; }
+</style></head>
+<body><div class="canvas">
+<div class="dots"></div>
+<div class="photo"><img src="./img-slide02.jpg" alt=""></div>
+<div class="head">
+  <div class="tag">Modelo comercial</div>
+  <div class="title">Uma unidade <span class="red">FAST.</span><br><span class="red">Quatro frentes</span><br>de negócio.</div>
+  <div class="dash"></div>
+</div>
+<div class="list">
+  <div class="row"><div class="num">01</div><div class="info"><div class="name">Varejo profissional</div><div class="desc">Materiais e soluções para construção a seco</div></div></div>
+  <div class="row"><div class="num">02</div><div class="info"><div class="name">B2B</div><div class="desc">Relacionamento com profissionais e empresas</div></div></div>
+  <div class="row hero"><div class="num">03</div><div class="info"><div class="name">Obras e projetos</div><div class="desc">Fornecimento de materiais por projeto</div></div></div>
+  <div class="row"><div class="num">04</div><div class="info"><div class="name">Mix de soluções</div><div class="desc">Produtos complementares e novas categorias</div></div></div>
+</div>
+</div></body></html>

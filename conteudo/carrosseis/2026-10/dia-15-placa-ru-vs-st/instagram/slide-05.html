@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:left center; }
+  .title { font-family:'Anton',sans-serif; letter-spacing:0.015em; text-transform:uppercase; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; display:inline-block; border-radius:6px; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+
+  .panel { position:absolute; right:0; top:0; bottom:0; width:740px; background:#191A1A; clip-path:polygon(18% 0,100% 0,100% 100%,0 100%); z-index:2; }
+  .content { position:absolute; left:520px; right:48px; top:0; bottom:0; z-index:3; display:flex; flex-direction:column; justify-content:center; }
+  .title { font-size:70px; line-height:1.2; color:#fff; }
+  .dash { margin:28px 0 44px; }
+  .item { display:flex; align-items:center; gap:20px; margin-bottom:34px; }
+  .ck { flex:0 0 52px; height:52px; border-radius:50%; background:#1E7A3D; color:#fff; font-weight:700; font-size:30px; display:flex; align-items:center; justify-content:center; }
+  .it { font-size:32px; line-height:1.3; color:#fff; font-weight:500; }
+  .note { margin-top:20px; font-size:32px; line-height:1.45; color:#fff; }
+  .note b { color:#FFCE00; font-weight:700; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="bg" src="./img-slide05.png" alt="">
+<div class="panel"></div>
+<div class="content">
+  <div class="title">O QUE <span class="hl">NÃO MUDA</span> ENTRE AS DUAS</div>
+  <div class="dash"></div>
+  <div class="item"><div class="ck">✓</div><div class="it">Estrutura de aço galvanizado</div></div>
+  <div class="item"><div class="ck">✓</div><div class="it">Parafusação e tratamento de junta</div></div>
+  <div class="item"><div class="ck">✓</div><div class="it">Acabamento e pintura</div></div>
+  <div class="note">Quem sustenta a parede é o <b>aço</b>. A placa é o fechamento.</div>
+</div>
+</div>
+</body>
+</html>

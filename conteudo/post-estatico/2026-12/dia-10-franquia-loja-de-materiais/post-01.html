@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"Poppins",sans-serif;background:#191A1A}
+.canvas{position:relative;width:1080px;height:1350px;overflow:hidden;background:#191A1A}
+.photo{position:absolute;left:0;right:0;bottom:0;height:760px;z-index:1}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 85%}
+.red{position:absolute;left:0;right:0;top:0;height:880px;background:#191A1A;clip-path:polygon(0 0,100% 0,100% 88%,0 100%);z-index:2}
+.red:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 2px,transparent 2.5px);background-size:34px 34px}
+.logo{position:absolute;top:48px;left:64px;height:56px;z-index:5}
+.txt{position:absolute;left:64px;right:64px;top:140px;z-index:5}
+.tag{font-weight:700;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:#D21217}
+.title{margin-top:16px;font-family:"Anton",sans-serif;font-size:84px;line-height:1.18;letter-spacing:.015em;text-transform:uppercase;color:#fff}
+.dk{display:inline-block;background:#D21217;color:#fff;line-height:1.02;padding:6px 18px 4px;margin:10px 0 12px;border-radius:6px}
+.sub{margin-top:28px;font-size:30px;line-height:1.4;color:#fff;font-weight:600;max-width:900px}
+.btn{position:absolute;left:64px;top:1100px;z-index:5;background:#D21217;color:#fff;border-radius:12px;padding:20px 42px;font-weight:700;font-size:32px;display:flex;gap:16px;align-items:center;box-shadow:0 10px 24px rgba(0,0,0,.45);}
+.foot{position:absolute;left:64px;right:64px;top:1236px;z-index:5;font-size:21px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.shade{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(to top,rgba(14,14,14,.9),rgba(14,14,14,0));z-index:3}
+</style></head><body><div class="canvas">
+<div class="photo"><img src="./img-post.png" alt=""></div>
+<div class="shade"></div>
+<div class="red"></div>
+<img class="logo" src="../../../../marca/logos/logo-branco.png" alt="Fast">
+<div class="txt">
+<div class="tag">Franquia Fast</div>
+<div class="title">QUEM ABRE UMA LOJA FAST<br>FAZ PARTE DE<br><span class="dk">CADA OBRA A SECO</span><br>DA REGIÃO.</div>
+<div class="sub">Você abastece e dá suporte técnico a quem constrói, com a estrutura da primeira franquia de drywall do Brasil.</div>
+</div>
+<div class="btn">Agende uma conversa estratégica <span>▶</span></div>
+<div class="foot">Fast Franchising: 1ª franquia de drywall do Brasil, certificada pela ABF.</div>
+</div></body></html>

@@ -16,6 +16,7 @@ Fabricante principal: **Placo** (Saint-Gobain). Aplicação: paredes internas, f
 | **Resistente ao Fogo RF 13** | RF (rosa) | Ambientes com exigência de resistência ao fogo | Placa rosa |
 | **Safeboard** | — | Bloqueio de radiação (ex.: salas de raio-X) | Placa especial |
 | **Performa** | — | Interna resistente a impactos — áreas de alto tráfego/impacto | Placa reforçada |
+| **Performa RU** | RU | Interna, áreas úmidas com impacto e fixação de objetos: cozinhas, banheiros, lavabos, áreas de serviço, copas, lavanderias, refeitórios | Cartão azul; borda rebaixada (BR) disponível |
 | **4PRO** | — | Bordas rebaixadas nos 4 lados — acabamento superior de junta | 4 bordas rebaixadas |
 
 **Dimensão de referência:** Placa ST 13 — **1,20 m × 1,80 m** (REF DW00103, Placo); Placa RU 13 — 1,20 m × 1,80 m (REF DW00046, Placo).
@@ -80,7 +81,7 @@ Painel prensado e impermeabilizado de **cimento + celulose/fibras + fio sintéti
 
 **Fabricantes de cimentícia (cada um define seu sistema de acabamento):**
 - **Brasilit** — placa e acabamento (Massa Cimentícia Única 4/5/15 kg, Selamax, Cordão delimitador, Adesivo Selamax)
-- **Glasroc / Glasroc X** — placa e acabamento
+- **Glasroc X não entra nesta lista**: é placa de gesso "glass mat" (ver seção 3), confirmado pela usuária em 30/11/2026. Os acabamentos Glasroc (basecoat, malha) seguem o sistema da seção 3.
 - **Decorlit** — única cimentícia brasileira com impermeabilização em massa e superficial (tecnologia CRFS — celulose reforçada com fibras sintéticas)
 - **Infibra** — placa
 - **Profort** — placa e acabamento
@@ -174,6 +175,16 @@ Placa de gesso **"glass mat"** com aditivos especiais e véu de vidro nas duas f
   - **FibaLath™ (Adfors)** — tela de fibra de vidro tridimensional, alternativa à tela metálica expandida como base para argamassa (stucco) e assentamento de pedras/cerâmicas externas. Imune à corrosão, leve e não corta o instalador no manuseio.
   - Fonte: Catálogo Técnico Saint-Gobain Adfors (abr/2026).
 
+
+### Glasroc X: ficha técnica Placo REV4 (adicionado 2026-11-30)
+> Fonte: `Ficha_Técnica_Glasroc X_REV4_1.pdf` (Placo/Saint-Gobain), enviada pela usuária. Também recebidos: EPD (declaração ambiental, S-P-13649, publicada em 06/06/2024, válida até 06/06/2029, planta de Feira de Santana/BA) e FDS.
+- **Aplicação:** uso interno e externo, em áreas de alta umidade, contato frequente com água ou exposição às intempéries. Áreas internas: vestiários de uso frequente, áreas de box, subsolo, cozinhas e lavanderias industriais, spas e piscinas. Áreas protegidas: varandas, terraços, shafts, átrios, pilotis e áreas com vento e umidade elevada não expostas à intempérie. Áreas externas: fachadas (in-fill, cortina, ventilada), vedação externa em Light Steel Frame, beirais, platibandas, muros.
+- **Instalação:** áreas internas e protegidas com Massa Única, Fita Hydro Tape e parafusos Glasroc. Áreas externas com membrana hidrófuga Tyvek e Tyvek Tape, Placoplast Basecoat, Malha Glasroc X (juntas e superfícies), parafusos Glasroc e perfis PVC GRX.
+- **Dados:** espessura 12,5 mm (+0,5); largura 1.200 mm (+0/-4); comprimento 2.400 mm (+0/-5, dimensões especiais sob consulta); 2,88 m² por placa; rebaixo (BR) de 54 mm x 1,5 mm; densidade superficial 11 a 12 kg/m²; ruptura à flexão longitudinal ≥ 550 N e transversal ≥ 210 N; dureza superficial ≤ 15 mm; **absorção total de água ≤ 5%**; absorção superficial ≤ 180 g/m² (EN 520); variação dimensional por umidade 0,3%; deflexão à úmido ≤ 6 mm; condutividade térmica 0,22 W/m·K; **incombustível, Classe I (ISO 1189)**; classificação NBR 16831:2020 GM tipos E, F, H e I.
+- **Tempo máximo de exposição das placas instaladas sem basecoat: 12 meses.**
+- **Fogo e acústico:** a ficha diz que dependem do sistema completo, não do produto isolado. Não citar número.
+- Véu na cor branco e azul. Embalagem: palete de 30 placas. Armazenagem em local seco, empilhamento máximo de 6 paletes na embalagem original e 3 sem pontaletes.
+
 ---
 
 ## 4. OSB — descontinuada (regra de nomenclatura por contexto) ⚠️
@@ -198,3 +209,7 @@ Ver [acessorios-fixacoes-ferramentas.md](acessorios-fixacoes-ferramentas.md): pa
 | Placa RU 13 - 1,20×1,80 - Placo | DW00046 |
 
 > [PENDENTE: completar tabela de SKUs de todas as placas com REF, e valores de desempenho ensaiado (isolamento acústico em dB, TRRF ao fogo, etc.) — buscar em fichas técnicas dos fabricantes.]
+
+
+### Placa Performa RU — ficha técnica (Placo do Brasil, REV4, dez/2024; FDS jun/2025)
+Chapa de gesso de alta densidade com aditivos hidrofugantes, entre duas lâminas de cartão (azul). Espessura 12,5 mm, largura 1.200 mm, comprimento 1.800–3.000 mm, densidade superficial 11–12 kg/m², absorção total de água <5%, comportamento ao fogo classe II-A (ABNT NBR 16831:2020, tipos D, I e H). **Pode citar:** resistência à umidade; reduz ruído em até 50% (+3 dB) vs. placa ST; 50% mais resistente a impactos vs. convencionais; suporta até 50 kg direto na placa (carga de cisalhamento), dispensando reforço em alguns casos. **Não citar:** "à prova d'água", uso em box com contato direto com água (a ficha não cita), fogo e acústica do sistema (a ficha diz que dependem do sistema completo). Dados do produto isolado, não do sistema montado.

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; line-height:1.3; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .red { color:#D21217; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .body { font-size:29px; line-height:1.45; color:#3C3C3B; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .diamond { position:absolute; width:110px; height:110px; background:linear-gradient(135deg,#D21217 0%,#7D1715 100%); transform:rotate(45deg); border-radius:16px; box-shadow:0 14px 28px rgba(0,0,0,0.25); }
+  .logo { position:absolute; top:48px; left:64px; height:56px; z-index:8; }
+
+  .head { position:absolute; left:64px; right:64px; top:150px; z-index:3; }
+  .title { font-size:90px; }
+  .col { position:absolute; left:64px; top:500px; width:400px; z-index:3; }
+  .body { margin-top:22px; font-size:28px; }
+  .frame { position:absolute; right:64px; top:500px; width:500px; height:720px; z-index:2; }
+  .frame .back { position:absolute; left:-20px; top:20px; right:20px; bottom:-20px; background:#D21217; border-radius:28px; }
+  .frame img { position:relative; width:100%; height:100%; object-fit:cover; object-position:40% 50%; border-radius:28px; }
+
+</style>
+</head>
+<body>
+<div class="canvas" style="background:#F5F4F2">
+<div class="dots"></div>
+<img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+<div class="head"><div class="title">NA FAST VOCÊ ENCONTRA <span class="hl">MAIS QUE MATERIAL.</span></div></div>
+<div class="col">
+  <div class="dash"></div>
+  <div class="body">Perfis, placas, isolamento, fixações, massas e acabamento: o mix completo para a obra a seco. E, na hora de especificar ou de avaliar quem vai executar, a orientação técnica da Fast baseada nas normas&nbsp;ABNT.</div>
+</div>
+<div class="frame"><div class="back"></div><img src="./img-slide06.jpg" alt=""></div>
+</div>
+</body>
+</html>

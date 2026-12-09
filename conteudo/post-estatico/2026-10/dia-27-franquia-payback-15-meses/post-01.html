@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 55%; }
+  .scrim-top { position:absolute; inset:0; background:linear-gradient(to bottom, rgba(10,12,16,0.94) 0%, rgba(10,12,16,0.86) 22%, rgba(10,12,16,0.55) 38%, rgba(10,12,16,0) 54%); }
+  .scrim-bottom { position:absolute; inset:0; background:linear-gradient(to top, rgba(10,12,16,0.98) 0%, rgba(10,12,16,0.94) 26%, rgba(10,12,16,0.0) 50%); }
+  .logo { position:absolute; top:56px; left:64px; height:48px; z-index:5; }
+  .content { position:absolute; left:64px; right:64px; top:136px; z-index:5; }
+  .label { font-weight:700; font-size:24px; letter-spacing:0.18em; color:#FFCE00; text-transform:uppercase; margin-bottom:14px; }
+  .headline { font-family:'Anton',sans-serif; font-size:84px; line-height:1.3; letter-spacing:0.01em; color:#fff; text-transform:uppercase; }
+  .big { display:inline-block; font-size:150px; line-height:1.2; background:#D21217; color:#fff; padding:0 28px; border-radius:10px; margin-top:6px; }
+  .bottom { position:absolute; left:64px; right:64px; bottom:56px; z-index:5; }
+  .sub { font-weight:600; font-size:30px; line-height:1.4; color:#F5F4F2; max-width:920px; }
+  .rule { width:80px; height:8px; background:#D21217; margin:20px 0 22px; border-radius:2px; }
+  .note { font-weight:400; font-size:20px; color:#D9D9D9; max-width:900px; line-height:1.4; }
+  .cta-pill { display:inline-block; margin-top:22px; font-weight:700; font-size:22px; color:#fff; border:2px solid #fff; border-radius:9999px; padding:14px 34px; white-space:nowrap; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="./img-post.jpg" alt="">
+    <div class="scrim-top"></div>
+    <div class="scrim-bottom"></div>
+    <img class="logo" src="../../../../marca/logos/logo-branco.png" alt="Fast">
+    <div class="content">
+      <div class="label">Franquia Fast</div>
+      <div class="headline">PAYBACK MÉDIO<br>DA REDE FAST:<br><span class="big">15 MESES.</span></div>
+    </div>
+    <div class="bottom">
+      <div class="sub">Casos registrados em 6 meses. Investimento inicial de R$&nbsp;300&nbsp;mil, com marca, método e fornecimento da maior rede do setor certificada pela ABF.</div>
+      <div class="rule"></div>
+      <div class="note">Payback médio e casos registrados informados pela franqueadora. Não é garantia de resultado. Condições completas na Circular de Oferta de Franquia.</div>
+      <div class="cta-pill">Agende uma conversa estratégica</div>
+    </div>
+  </div>
+</body>
+</html>

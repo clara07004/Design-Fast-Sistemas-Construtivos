@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#191A1A; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .logo-box { position:absolute; top:48px; left:48px; z-index:5; background:rgba(8,8,8,0.82); border-radius:16px; padding:12px 18px; }
+  .logo { display:block; height:56px; }
+  .title { font-family:'Anton',sans-serif; letter-spacing:0.015em; text-transform:uppercase; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; display:inline-block; border-radius:6px; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+
+ .shade { position:absolute; inset:0; background:linear-gradient(to right, rgba(8,8,8,0.86) 0%, rgba(8,8,8,0.66) 55%, rgba(8,8,8,0.30) 100%); }
+ .content { position:absolute; left:64px; right:64px; top:360px; z-index:3; }
+ .title { font-size:78px; line-height:1.2; color:#fff; }
+ .dash { margin:26px 0 44px; }
+ .row { display:flex; gap:28px; align-items:flex-start; margin-bottom:40px; }
+ .num { flex:0 0 76px; height:76px; border-radius:50%; background:#D21217; color:#fff; font-family:'Anton',sans-serif; font-size:44px; display:flex; align-items:center; justify-content:center; }
+ .txt { font-size:31px; line-height:1.42; color:#fff; padding-top:2px; }
+ .txt b { color:#FFCE00; font-weight:700; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="bg" src="./img-slide05.jpg" alt="">
+<div class="shade"></div><div class="logo-box"><img class="logo" src="../../../../../marca/logos/logo-branco.png" alt="Fast"></div>
+<div class="content"><div class="title">ANTES DE <span class="hl">ESPECIFICAR</span></div><div class="dash"></div>
+<div class="row"><div class="num">1</div><div class="txt"><b>Absorção</b> trata o som dentro da sala. Isolamento entre salas é outra grandeza, o Rw.</div></div>
+<div class="row"><div class="num">2</div><div class="txt">Na <b>Focus</b>, as variantes de fixação direta (B, F e SQ) são classe C. Confira a ficha da variante.</div></div></div>
+</div>
+</body>
+</html>

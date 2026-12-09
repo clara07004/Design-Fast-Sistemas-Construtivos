@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"Poppins",sans-serif;background:#191A1A}
+.canvas{position:relative;width:1080px;height:1350px;overflow:hidden}
+.bg{position:absolute;left:0;top:-40px;width:1080px;height:1440px;object-fit:cover}
+.shadeTop{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(to bottom,rgba(8,8,8,.7) 0%,rgba(8,8,8,0) 100%);z-index:1}
+.panel{position:absolute;left:0;right:0;bottom:0;height:760px;background:rgba(14,14,14,.94);clip-path:polygon(0 8%,100% 0,100% 100%,0 100%);z-index:2}
+.stripe{position:absolute;right:0;bottom:0;width:230px;height:690px;z-index:3;clip-path:polygon(70% 0,100% 0,100% 100%,0 100%);background:linear-gradient(120deg,transparent 0%,transparent 45%,#D21217 45%,#D21217 62%,transparent 62%)}
+.logo{position:absolute;top:48px;left:64px;height:56px;z-index:4;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.content{position:absolute;left:64px;right:64px;top:742px;z-index:4}
+.tag{font-weight:700;font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:#FFCE00}
+.title{margin-top:12px;font-family:"Anton",sans-serif;font-size:72px;line-height:1.22;letter-spacing:.015em;text-transform:uppercase;color:#fff}
+.hl{background:#D21217;color:#fff;padding:0 12px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.dash{margin-top:22px;width:100px;height:8px;background:#D21217;border-radius:4px}
+.chips{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:2px solid rgba(255,255,255,.75);color:#fff;border-radius:9999px;padding:6px 20px;font-weight:600;font-size:24px}
+.sub{margin-top:20px;font-size:27px;line-height:1.32;color:#F5F4F2;max-width:620px}
+.btn{position:absolute;right:64px;top:1172px;z-index:5;background:#D21217;color:#fff;border-radius:12px;padding:18px 40px;font-weight:700;font-size:30px;display:flex;gap:14px;align-items:center;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.foot{position:absolute;left:64px;right:64px;top:1288px;z-index:4;font-size:20px;color:#BCBCBC}
+</style></head><body><div class="canvas">
+<img class="bg" src="./img-post.jpg" alt="">
+<div class="shadeTop"></div>
+<div class="panel"></div>
+<img class="logo" src="../../../../marca/logos/logo-branco.png" alt="Fast">
+<div class="content">
+<div class="tag">Loja Fast</div>
+<div class="title">ONDE COMPRAR <span class="hl">MATERIAL PARA DRYWALL E STEEL FRAME?</span></div>
+<div class="dash"></div>
+<div class="chips"><span>Placas</span><span>Perfis de aço</span><span>Parafusos</span><span>Massa</span><span>Fita</span><span>Lã</span></div>
+<div class="sub">Leve a lista da obra e confira o material com quem entende do sistema.</div>
+</div>
+<div class="btn">Ver na loja <span>▶</span></div>
+<div class="foot">Consulte a disponibilidade de produtos na loja mais próxima.</div>
+</div></body></html>

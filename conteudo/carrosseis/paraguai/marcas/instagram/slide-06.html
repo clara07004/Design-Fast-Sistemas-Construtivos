@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; line-height:1.2; }
+  .red { color:#D21217; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .body { font-size:30px; line-height:1.45; color:#3C3C3B; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .swipe { position:absolute; display:flex; align-items:center; gap:12px; background:#191A1A; border-radius:9999px; padding:12px 26px; z-index:6; }
+  .swipe span { font-weight:700; font-size:20px; letter-spacing:0.1em; color:#fff; text-transform:uppercase; }
+  .tile { background:#fff; border-radius:22px; box-shadow:0 14px 34px rgba(0,0,0,0.18); display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .tile img { width:100%; height:100%; object-fit:contain; display:block; }
+
+  .title { position:absolute; left:64px; top:80px; width:940px; font-size:86px; z-index:3; }
+  .dash { position:absolute; left:64px; top:300px; z-index:3; }
+  .body { position:absolute; left:64px; right:64px; top:336px; z-index:3; }
+  .ph { position:absolute; top:560px; width:468px; height:600px; object-fit:cover; border-radius:24px; z-index:2; box-shadow:0 18px 40px rgba(0,0,0,0.22); }
+  .sh { position:absolute; top:584px; width:468px; height:600px; background:#D21217; border-radius:24px; z-index:1; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="dots"></div>
+<div class="title">Y TODO LO QUE<br><span class="red">COMPLETA</span> LA OBRA</div>
+<div class="dash"></div>
+<div class="body">Norton en cintas y abrasivos, Tekbond en selladores y adhesivos, y otras marcas del sector, para que no tengas que buscar en varios lugares.</div>
+<div class="sh" style="left:76px;"></div><img class="ph" src="./img-norton.png" style="left:48px;object-position:35% 50%;" alt="">
+<div class="sh" style="left:592px;"></div><img class="ph" src="./img-tekbond.png" style="left:564px;object-position:30% 50%;" alt="">
+<div class="tile" style="position:absolute;z-index:4;width:300px;height:150px;left:132px;top:1090px;"><img src="./logos/norton.png" alt="norton"></div>
+<div class="tile" style="position:absolute;z-index:4;width:300px;height:150px;left:648px;top:1090px;"><img src="./logos/tekbond.png" alt="tekbond"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; line-height:1.2; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .red { color:#D21217; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .body { font-size:30px; line-height:1.45; color:#3C3C3B; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .swipe { position:absolute; display:flex; align-items:center; gap:12px; background:#191A1A; border-radius:9999px; padding:12px 26px; z-index:6; }
+  .swipe span { font-weight:700; font-size:20px; letter-spacing:0.1em; color:#fff; text-transform:uppercase; }
+
+  .stripe { position:absolute; left:0; top:588px; width:1080px; height:762px; background:#D21217; clip-path:polygon(0 12%,100% 0,100% 100%,0 100%); z-index:1; }
+  .photo { position:absolute; left:0; top:618px; width:1080px; height:732px; object-fit:cover; object-position:50% 50%; clip-path:polygon(0 12%,100% 0,100% 100%,0 100%); z-index:2; }
+  .logo { position:absolute; top:56px; left:64px; height:64px; z-index:5; }
+  .content { position:absolute; left:64px; top:150px; width:952px; z-index:5; }
+  .title { font-size:128px; line-height:1.2; }
+  .dash { margin-top:22px; }
+  .sub { font-size:30px; line-height:1.4; color:#3C3C3B; margin-top:22px; width:900px; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="dots"></div>
+<div class="stripe"></div>
+<img class="photo" src="./img-slide01-loja.jpg" alt="">
+<img class="logo" src="../../../../../marca/logos/logo-cor.png" alt="Fast">
+<div class="content">
+  <div class="title">FAST LLEGA<br><span class="red">A PARAGUAY</span></div>
+  <div class="dash"></div>
+  <div class="sub">El mayor ecosistema de construcción en seco de Brasil, ahora también aquí.</div>
+</div>
+<div class="swipe" style="right:48px; bottom:64px;"><span>Deslizá</span><span>▶</span></div>
+</div>
+</body>
+</html>

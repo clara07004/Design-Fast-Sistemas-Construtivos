@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; color:#191A1A; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:linear-gradient(180deg,#F7F6F4 0%,#EFEEEC 100%); }
+  .red { color:#D21217; }
+  .tick { position:absolute; width:76px; height:7px; background:#D21217; border-radius:3px; z-index:4; }
+  .h { font-family:"Poppins",sans-serif; font-weight:700; letter-spacing:-0.01em; }
+  .anton { font-family:"Anton",sans-serif; text-transform:uppercase; letter-spacing:0.012em; }
+  .abs { position:absolute; }
+  .pill { position:absolute; display:flex; align-items:center; gap:12px; border-radius:9999px; padding:12px 18px 12px 28px; z-index:6; font-weight:700; font-size:28px; }
+  .pill i { display:flex; width:42px; height:42px; border-radius:50%; align-items:center; justify-content:center; font-style:normal; font-size:18px; }
+
+
+  .grid { position:absolute; right:60px; top:60px; width:480px; height:440px; opacity:0.28; z-index:1;
+          background-image:linear-gradient(90deg,rgba(150,155,160,0.55) 3px,transparent 3px); background-size:60px 100%; }
+  .t1 { position:absolute; left:84px; top:225px; font-size:84px; line-height:1.12; z-index:4; }
+  .t2 { position:absolute; left:84px; top:298px; font-size:150px; line-height:1.1; z-index:4; }
+  .t3 { position:absolute; left:84px; top:442px; font-size:150px; line-height:1.1; color:#D21217; z-index:4; }
+  .t4 { position:absolute; left:84px; top:592px; font-size:70px; line-height:1.12; color:#D21217; z-index:4; }
+  .it { position:absolute; left:84px; width:290px; height:58px; display:flex; align-items:center; gap:26px; border-bottom:2px solid #D21217; z-index:4; }
+  .ci { flex:none; width:58px; height:58px; border-radius:50%; background:#E3E2E0; display:flex; align-items:center; justify-content:center; margin-bottom:-2px; }
+  .tx { font-size:28px; font-weight:500; color:#191A1A; }
+  .foot { position:absolute; left:84px; top:1150px; width:440px; font-size:25px; line-height:1.4; color:#3C3C3B; z-index:4; }
+  .foot b { color:#D21217; }
+  .img { position:absolute; right:0; bottom:20px; width:560px; height:855px; object-fit:cover; z-index:2;
+         -webkit-mask-image:linear-gradient(to right,transparent 0,#000 70px); mask-image:linear-gradient(to right,transparent 0,#000 70px); }
+  .redbar { position:absolute; left:0; right:0; bottom:0; height:22px; background:#D21217; border-radius:22px 22px 0 0; z-index:5; }
+
+</style>
+</head>
+<body>
+<div class="canvas">
+<div class="grid"></div>
+<img class="img" src="./img-slide02.jpg" alt="">
+<div class="t1 anton">Todo lo que el</div>
+<div class="t2 anton">instalador</div>
+<div class="t3 anton">necesita</div>
+<div class="t4 anton">en un solo lugar</div>
+<div class="it" style="top:690px;"><span class="ci"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="#6B6F78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="14" width="24" height="10" rx="2"/><path d="M6 20l6-6"/></svg></span><span class="tx">Placas</span></div><div class="it" style="top:746px;"><span class="ci"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="#6B6F78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h16v6H12v8h12"/></svg></span><span class="tx">Perfiles</span></div><div class="it" style="top:802px;"><span class="ci"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="#6B6F78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h18v14H8z"/><path d="M8 18h18"/></svg></span><span class="tx">Guías</span></div><div class="it" style="top:858px;"><span class="ci"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="#6B6F78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8l14 6v14l-14-6z"/></svg></span><span class="tx">Montantes</span></div><div class="it" style="top:914px;"><span class="ci"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="#6B6F78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6l4 6-10 14-4-6z"/><path d="M12 14l6 4"/></svg></span><span class="tx">Tornillos</span></div><div class="it" style="top:970px;"><span class="ci"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="#6B6F78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h20l-3 16H11z"/><path d="M8 12c2-4 18-4 20 0"/></svg></span><span class="tx">Masillas</span></div><div class="it" style="top:1026px;"><span class="ci"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="#6B6F78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="11"/><circle cx="18" cy="18" r="4"/></svg></span><span class="tx">Cintas</span></div><div class="it" style="top:1082px;"><span class="ci"><svg viewBox="0 0 36 36" width="34" height="34" fill="none" stroke="#6B6F78" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6v10M18 16l-9 10M18 16l9 10"/></svg></span><span class="tx">Accesorios</span></div>
+<div class="foot">Acá comprás el <b>sistema completo</b>, con orientación para llevar el material correcto para cada tipo de servicio.</div>
+<div class="redbar"></div>
+</div>
+</body>
+</html>

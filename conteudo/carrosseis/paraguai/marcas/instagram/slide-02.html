@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:"Poppins",sans-serif; background:#F5F4F2; }
+  .canvas { position:relative; width:1080px; height:1350px; overflow:hidden; background:#F5F4F2; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .title { font-family:"Anton",sans-serif; letter-spacing:0.015em; text-transform:uppercase; color:#191A1A; line-height:1.2; }
+  .red { color:#D21217; }
+  .hl { background:#D21217; color:#fff; padding:2px 14px; border-radius:6px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .dash { width:100px; height:8px; background:#D21217; border-radius:4px; }
+  .body { font-size:30px; line-height:1.45; color:#3C3C3B; }
+  .dots { position:absolute; inset:0; background-image:radial-gradient(rgba(25,26,26,0.10) 2px, transparent 2.5px); background-size:34px 34px; }
+  .swipe { position:absolute; display:flex; align-items:center; gap:12px; background:#191A1A; border-radius:9999px; padding:12px 26px; z-index:6; }
+  .swipe span { font-weight:700; font-size:20px; letter-spacing:0.1em; color:#fff; text-transform:uppercase; }
+  .tile { background:#fff; border-radius:22px; box-shadow:0 14px 34px rgba(0,0,0,0.18); display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .tile img { width:100%; height:100%; object-fit:contain; display:block; }
+
+  .tex { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.14; }
+  .corner { position:absolute; right:0; top:0; width:260px; height:260px; background:#D21217; clip-path:polygon(0 0,100% 0,100% 100%); z-index:1; }
+  .corner2 { position:absolute; left:0; bottom:0; width:220px; height:220px; background:#D21217; clip-path:polygon(0 0,100% 100%,0 100%); z-index:1; }
+  .title { position:absolute; left:66px; top:62px; width:850px; font-size:80px; line-height:1.15; z-index:3; }
+  .dash { position:absolute; left:66px; top:262px; z-index:3; }
+  .grid { position:absolute; left:96px; top:330px; width:888px; display:grid; grid-template-columns:repeat(3,280px); gap:24px; z-index:3; }
+  .r4 { position:absolute; left:248px; top:822px; display:flex; gap:24px; z-index:3; }
+  .r5 { position:absolute; left:96px; top:986px; display:flex; gap:24px; z-index:3; }
+  .cap2 { width:280px; height:170px; flex-direction:column; justify-content:flex-start; padding-top:12px; }
+  .cap2 img { width:100%; height:104px; object-fit:contain; flex:none; }
+  .cap { margin-top:4px; text-align:center; font-weight:600; font-size:23px; line-height:1.2; color:#3C3C3B; }
+  .foot { position:absolute; left:0; right:0; top:1240px; text-align:center; font-weight:600; font-size:26px; letter-spacing:0.18em; color:#3C3C3B; text-transform:uppercase; z-index:3; }
+</style>
+</head>
+<body>
+<div class="canvas">
+<img class="tex" src="./img-s2.jpg" alt="">
+<div class="corner"></div><div class="corner2"></div>
+<div class="title">TRABAJAMOS CON MARCAS <span class="red">RECONOCIDAS</span> DEL SECTOR</div>
+<div class="dash"></div>
+<div class="grid"><div class="tile" style="width:280px;height:140px;"><img src="./logos/isover.png" alt="isover"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/placo.png" alt="placo"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/ecophon.png" alt="ecophon"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/norton.png" alt="norton"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/ruffino.png" alt="ruffino"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/framecad.png" style="width:80%;height:auto;" alt="framecad"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/drylevis.png" alt="drylevis"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/brasilit.png" alt="brasilit"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/quartzolit.png" alt="quartzolit"></div></div>
+<div class="r4"><div class="tile" style="width:280px;height:140px;"><img src="./logos/adfors.png" alt="adfors"></div><div class="tile" style="width:280px;height:140px;"><img src="./logos/tekbond.png" alt="tekbond"></div></div>
+<div class="r5"><div class="tile cap2"><img src="./logos/gesla.png" alt="gesla"><div class="cap">Lana de roca</div></div><div class="tile cap2"><img src="./logos/maxsteel.png" alt="maxsteel"><div class="cap">Drywall y steel frame</div></div><div class="tile cap2"><img src="./logos/cristal.png" alt="cristal"><div class="cap">Texturas y pinturas</div></div></div>
+<div class="foot">Soluciones para la construcción en seco</div>
+</div>
+</body>
+</html>
