@@ -47,24 +47,24 @@ S['02']=head(`
 .title{font-size:92px;line-height:1.2}
 .dash{margin-top:16px}
 .body{margin-top:20px;font-size:31px;max-width:940px}
-.photo{position:absolute;left:0;right:0;bottom:0;height:700px;clip-path:polygon(0 14%,100% 0,100% 100%,0 100%);z-index:1}
+.photo{position:absolute;left:0;right:0;bottom:0;height:1030px;clip-path:polygon(0 9%,100% 0,100% 100%,0 100%);z-index:1}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.d1{right:-46px;top:520px;z-index:3}
+.d1{right:-46px;top:300px;z-index:3}
 `)+`<div class="dots"></div><div class="photo"><img src="./img-slide02.jpg" alt=""></div><div class="diamond d1"></div>
 <div class="col"><div class="title">ISOLA DE <span class="red">34 A 60 <span style="text-transform:none">dB</span></span></div><div class="dash"></div>
 <div class="body">Conforme a montagem, a parede de drywall isola de cerca de 34 a 60 dB (referência de projeto).</div></div>
 `+tail;
 
-// 3 faixa vertical a direita
+// 3 faixa de foto no alto + texto embaixo
 S['03']=head(`
-.strip{position:absolute;top:0;right:0;width:500px;height:1350px;clip-path:polygon(22% 0,100% 0,100% 100%,0 100%);z-index:1}
-.strip img{width:100%;height:100%;object-fit:cover;object-position:40% 55%}
-.col{position:absolute;left:64px;width:520px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;z-index:3}
-.title{font-size:84px;line-height:1.2}
+.band{position:absolute;left:0;right:0;top:0;height:860px;clip-path:polygon(0 0,100% 0,100% 100%,0 88%);z-index:1}
+.band img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.col{position:absolute;left:64px;right:64px;top:930px;z-index:3}
+.title{font-size:100px;line-height:1.2}
 .dash{margin-top:16px}
-.body{margin-top:24px;font-size:31px;line-height:1.42}
-.d1{left:430px;top:1110px;z-index:4}
-`)+`<div class="dots"></div><div class="strip"><img src="./img-slide03.jpg" alt=""></div><div class="diamond d1"></div>
+.body{margin-top:22px;font-size:33px;line-height:1.42;max-width:900px}
+.d1{right:-46px;top:790px;z-index:4}
+`)+`<div class="dots"></div><div class="band"><img src="./img-slide03.jpg" alt=""></div><div class="diamond d1"></div>
 <div class="col"><div class="title"><span class="red">LÃ</span> DENTRO DA PAREDE</div><div class="dash"></div>
 <div class="body">Colocar lã de vidro no vão da parede soma de 6 a 12 dB de isolamento.</div></div>
 `+tail;
@@ -87,7 +87,7 @@ S['05']=head(`
 .frame{position:absolute;left:64px;top:64px;width:952px;height:620px;border-radius:30px;overflow:hidden;z-index:1;box-shadow:0 18px 40px rgba(0,0,0,.22)}
 .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
 .d1{right:40px;top:626px;z-index:3}
-.col{position:absolute;left:64px;right:64px;top:790px;z-index:3}
+.col{position:absolute;left:64px;right:64px;top:930px;z-index:3}
 .title{font-size:88px;line-height:1.18}
 .dash{margin-top:14px}
 .body{margin-top:20px;font-size:33px;max-width:940px;line-height:1.42}
