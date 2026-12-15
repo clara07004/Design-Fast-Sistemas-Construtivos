@@ -1,0 +1,13 @@
+# Aprovação | 16/12/2026 | Fixação de TV, armário e pedra no drywall
+- Capa aprovada (15/12): "SUA PAREDE DE DRYWALL AGUENTA UMA TV?"
+- "Pedra" = bancada ou tampo de pedra.
+- Origem das imagens: mista (IA: slides 1, 3, 4, 6 · Drive: slides 2, 5, 7).
+- Tom informal e informativo, sem jargão.
+- CTA: `cta-educativo (2).png`.
+- Briefing aguardando aprovação final antes dos prompts de imagem.
+- 15/12: incluída a Placa Performa (50 kg direto na placa, ficha Placo REV3/2023) no slide 4, a pedido da usuária. Reforço vira slide 5 (acima de 50 kg ou parede sem Performa).
+- 15/12: Performa RU citada no slide 6 (área úmida), sem número de peso da pedra. Aprovado pela usuária.
+- 15/12: imagens e fotos aprovadas. IA: slides 1, 3, 4, 6. Drive: slide 2 = 1167 (recorte x1700-4032), slide 5 = 1741 (x290-1560,y330-1918), slide 7 = 934 (x1250-2448,y650-2148). Slides renderizados em instagram/posts prontos/ (CTA = cta-educativo (2).png no slide 8). Legenda em _legenda.md aguardando aprovação.
+- 15/12 (troca a pedido): slides 5 e 7 trocados de foto do Drive (1741 e 934, sem contexto/feias) para IA limpa: slide 5 = montantes com travessas de madeira e cantoneiras; slide 7 = parede metade fechada com reforço metálico entre montantes. Alternativas geradas em instagram/_ia/ (s5-b metal, s7-a madeira). Mapa final: IA slides 1, 3, 4, 5, 6, 7 · Drive slide 2 (1167).
+- 15/12: decisão da usuária: indicar reforço apenas de metal (sem madeira). Slide 5 = IA s5-b (chapa metálica entre montantes), texto sem madeira. Slide 7 já mostrava reforço metálico.
+- 15/12: slides e legenda APROVADOS pela usuária. Publicação não autorizada ainda.
